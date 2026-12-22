@@ -49,4 +49,3 @@
 | [Vitaly Gariev](https://unsplash.com/photos/team-brainstorming-ideas-on-a-glass-wall-with-sticky-notes-2kHqlCwj35E) | 유리판 위 색색의 메모지를 보며 팀원들이 의견을 주고받는 장면이다. | 1920×1080 |
 | [Adomas Aleno](https://unsplash.com/photos/people-collaborating-on-workspace-wireframe-sketches--ySLeov8m_8) | 밝은 벽에 붙인 화면 설계도를 중심으로 양쪽에서 뻗은 두 사람의 손이 보인다. | 1920×1281 |
 | [Dylan Gillis](https://unsplash.com/photos/people-sitting-on-chair-in-front-of-table-while-holding-pens-during-daytime-KdeqA3aTnBY) | 왼쪽 아래 필기하는 손에서 햇볕이 비치는 오른쪽 빈 탁자로 시선이 이어진다. | 1920×1280 |
-
