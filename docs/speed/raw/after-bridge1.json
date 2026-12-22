@@ -1,0 +1,248 @@
+{
+  "mode": "creative",
+  "startTime": "2026-12-21T06:19:32.460Z",
+  "calls": [
+    {
+      "role": "plan",
+      "promptBytes": 2464,
+      "attachments": 0,
+      "tools": {},
+      "usage": {
+        "input_tokens": 7612,
+        "cached_input_tokens": 4864,
+        "output_tokens": 459,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 1804,
+      "ms": 12266.63
+    },
+    {
+      "role": "curation",
+      "promptBytes": 1993,
+      "attachments": 1,
+      "tools": {},
+      "usage": {
+        "input_tokens": 8571,
+        "cached_input_tokens": 4992,
+        "output_tokens": 125,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 263,
+      "ms": 7567.85
+    },
+    {
+      "role": "review",
+      "promptBytes": 1604,
+      "attachments": 1,
+      "tools": {},
+      "usage": {
+        "input_tokens": 8707,
+        "cached_input_tokens": 4864,
+        "output_tokens": 422,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 1499,
+      "ms": 13231.36
+    }
+  ],
+  "spans": [
+    {
+      "stage": "resolveInputs",
+      "atMs": 0.65,
+      "ms": 0
+    },
+    {
+      "stage": "prepareVisuals",
+      "atMs": 0.9,
+      "ms": 0.03
+    },
+    {
+      "stage": "codex",
+      "atMs": 1.4,
+      "ms": 12266.63
+    },
+    {
+      "stage": "parse",
+      "atMs": 12268.04,
+      "ms": 0.02
+    },
+    {
+      "stage": "commons",
+      "atMs": 12269.64,
+      "ms": 3402.36
+    },
+    {
+      "stage": "metadataFilter",
+      "atMs": 15672.02,
+      "ms": 0.16
+    },
+    {
+      "stage": "codex",
+      "atMs": 15803.25,
+      "ms": 7567.85
+    },
+    {
+      "stage": "curation",
+      "atMs": 15675.03,
+      "ms": 7696.23
+    },
+    {
+      "stage": "layout",
+      "atMs": 23371.27,
+      "ms": 9.3
+    },
+    {
+      "stage": "localRepair",
+      "atMs": 23384.13,
+      "ms": 0.5
+    },
+    {
+      "stage": "geometry",
+      "atMs": 23385.11,
+      "ms": 0.04
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 23385.15,
+      "ms": 197.72
+    },
+    {
+      "stage": "render",
+      "atMs": 23582.88,
+      "ms": 499.18
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 24082.06,
+      "ms": 0.33
+    },
+    {
+      "stage": "designReview",
+      "atMs": 24137.61,
+      "ms": 17.34
+    },
+    {
+      "stage": "codex",
+      "atMs": 24473.88,
+      "ms": 13231.33
+    },
+    {
+      "stage": "visualReview",
+      "atMs": 24158.91,
+      "ms": 13547.15
+    },
+    {
+      "stage": "patchLayout",
+      "atMs": 37708.76,
+      "ms": 9.7
+    },
+    {
+      "stage": "geometry",
+      "atMs": 37719.8,
+      "ms": 0.1
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 37719.97,
+      "ms": 204.9
+    },
+    {
+      "stage": "render",
+      "atMs": 37924.88,
+      "ms": 118.24
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 38043.12,
+      "ms": 0.16
+    },
+    {
+      "stage": "saveAssets",
+      "atMs": 38059.5,
+      "ms": 3.04
+    },
+    {
+      "stage": "publish",
+      "atMs": 38062.57,
+      "ms": 28.18
+    }
+  ],
+  "passes": [
+    {
+      "searches": [
+        {
+          "count": 0,
+          "failed": true
+        },
+        {
+          "count": 0,
+          "failed": true
+        },
+        {
+          "count": 4,
+          "hit": false
+        },
+        {
+          "count": 0,
+          "failed": true
+        },
+        {
+          "count": 0,
+          "failed": true
+        },
+        {
+          "count": 0,
+          "failed": true
+        },
+        {
+          "count": 0,
+          "failed": true
+        }
+      ],
+      "beforeFilter": 4,
+      "candidates": 4,
+      "repairs": [],
+      "technical": 0,
+      "rendered": true,
+      "tightened": [],
+      "design": 5,
+      "revise": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "flags": [
+        "시각 자료",
+        "화면 검수",
+        "화면 검수",
+        "화면 검수",
+        "화면 검수"
+      ],
+      "proposed": 4,
+      "patchTargets": [
+        1,
+        2,
+        4
+      ],
+      "patched": [
+        1,
+        2,
+        4
+      ],
+      "finalDesign": 5
+    }
+  ],
+  "photoCacheHits": 0,
+  "candidates": 4,
+  "selectedPass": 1,
+  "totalMs": 38090.77,
+  "callCount": 3,
+  "usage": {
+    "input_tokens": 24890,
+    "cached_input_tokens": 14720,
+    "output_tokens": 1006
+  },
+  "state": "completed"
+}

@@ -1,0 +1,126 @@
+{
+  "style": "nature",
+  "reference": "specimen",
+  "reason": "어두운 심해의 실제 환경과 생물의 구조를 선명하게 보여주기에 적합하다",
+  "series": "깊은 바다의 생태",
+  "audience": "중학생",
+  "goal": "심해 환경과 생물의 생존 방식을 연결해 이해한다",
+  "pages": [
+    {
+      "title": "심해에는 어떤 생물이 살고 있을까?",
+      "lead": "어둠 속 생존의 비밀",
+      "query": "심해 아귀 어둠 발광",
+      "visual": "photo",
+      "search": "anglerfish",
+      "purpose": "concept",
+      "alternative": "deep sea anglerfish",
+      "kind": "cover",
+      "points": []
+    },
+    {
+      "title": "빛이 닿지 않는 바다",
+      "lead": "심해 탐사정의 조명이 닿는 곳만 어둠 속에서 모습을 드러낸다",
+      "query": "심해 탐사정 조명 해저",
+      "visual": "photo",
+      "search": "deep sea submersible",
+      "purpose": "concept",
+      "alternative": "research submersible",
+      "kind": "focus",
+      "points": []
+    },
+    {
+      "title": "어둠과 먹이 부족에 적응",
+      "lead": "심해 생물은 빛과 먹이가 부족한 환경에서 서로 다른 방식으로 살아간다",
+      "query": "초롱아귀 펠리컨장어 심해",
+      "paths": [
+        [
+          "빛 부족",
+          "발광 미끼",
+          "먹이 유인"
+        ],
+        [
+          "먹이 부족",
+          "커다란 입",
+          "큰 먹이 섭취"
+        ]
+      ],
+      "visual": "diagram",
+      "purpose": "concept",
+      "kind": "list",
+      "points": [
+        [
+          "발광 미끼",
+          "초롱아귀는 빛으로 먹이를 유인한다"
+        ],
+        [
+          "커다란 입",
+          "펠리컨장어는 큰 먹이도 삼킨다"
+        ]
+      ]
+    },
+    {
+      "title": "빛으로 먹이를 부르는 아귀",
+      "lead": "초롱아귀는 머리 앞에서 빛나는 돌기를 미끼처럼 흔들어 먹이를 유인한다",
+      "query": "초롱아귀 발광 돌기 먹이",
+      "visual": "photo",
+      "search": "deep sea anglerfish",
+      "purpose": "case",
+      "alternative": "ceratioid anglerfish",
+      "sequence": [
+        "미끼 발광",
+        "먹이 접근",
+        "먹이 포획"
+      ],
+      "kind": "scene",
+      "points": []
+    },
+    {
+      "title": "서로 다른 먹이 찾기",
+      "lead": "흡혈오징어는 가라앉는 찌꺼기를 모으고 대왕오징어는 먹이를 붙잡는다",
+      "query": "흡혈오징어 대왕오징어 촉수",
+      "visual": "photo",
+      "search": "vampire squid",
+      "purpose": "case",
+      "alternative": "Vampyroteuthis infernalis",
+      "second": "giant squid",
+      "kind": "compare",
+      "points": [
+        [
+          "흡혈오징어",
+          "긴 실로 떠다니는 찌꺼기를 모은다"
+        ],
+        [
+          "대왕오징어",
+          "긴 촉수로 물고기 등을 붙잡는다"
+        ]
+      ]
+    },
+    {
+      "title": "뜨거운 샘 곁의 관벌레",
+      "lead": "열수 분출공 곁의 관벌레는 붉은 아가미로 물질을 받아 몸속 세균에 전달한다",
+      "query": "열수 분출공 관벌레 붉은 아가미",
+      "visual": "photo",
+      "search": "giant tube worm",
+      "purpose": "conclusion",
+      "alternative": "Riftia pachyptila",
+      "kind": "scene",
+      "points": []
+    },
+    {
+      "title": "바닥에 내리는 먹이",
+      "lead": "위쪽 바다에서 가라앉은 사체는 심해 바닥 생물에게 먹이가 된다",
+      "query": "고래 사체 심해 먹이",
+      "visual": "photo",
+      "search": "whale fall",
+      "purpose": "conclusion",
+      "alternative": "whale carcass",
+      "sequence": [
+        "사체 침강",
+        "바닥 도착",
+        "생물 섭식"
+      ],
+      "kind": "scene",
+      "points": []
+    }
+  ]
+}

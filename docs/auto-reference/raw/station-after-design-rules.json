@@ -1,0 +1,59 @@
+{
+  "mode": "creative",
+  "preset": "교육",
+  "audience": "도시의 변화에 관심 있는 중·고등학생",
+  "goal": "기차역이 교통과 상업, 주거 공간에 미친 영향을 구체적인 사례로 이해한다",
+  "autoReference": {
+    "title": "History Report",
+    "key": "archive",
+    "source": "https://www.slidescarnival.com/template/history-report-presentation/343235",
+    "reason": "철도역을 중심으로 도시 공간이 변화한 과정을 역사와 사회의 관점에서 설명하기에 적합하다",
+    "typography": "문장형 대제목과 작은 색인, 먹색 본문과 종이 질감 대비",
+    "pages": [
+      {
+        "id": "6-0",
+        "composition": "상단 넓은 유물 장면과 아래 지면의 중앙 제목"
+      },
+      {
+        "id": "6-4",
+        "composition": "넓은 지면에 낮은 시점의 풍경과 왼쪽 짧은 표제"
+      },
+      {
+        "id": "6-1",
+        "composition": "왼쪽 제목과 자료, 오른쪽 간격 넓은 번호 목차"
+      },
+      {
+        "id": "6-9",
+        "composition": "왼쪽 단일 자료와 오른쪽 분류별 주석"
+      },
+      {
+        "id": "6-1",
+        "composition": "왼쪽 제목과 자료, 오른쪽 간격 넓은 번호 목차"
+      }
+    ]
+  },
+  "palette": [
+    "#F2E8D9",
+    "#282721",
+    "#9C3723",
+    "#E5B197"
+  ],
+  "typography": "Apple SD Gothic Neo / Apple SD Gothic Neo 128 / 84 / 46px",
+  "layout": [
+    "banner",
+    "left",
+    "index",
+    "paths",
+    "index"
+  ],
+  "margin": 132,
+  "density": 3,
+  "imagery": "구체적인 사물과 짧은 단계별 도해",
+  "messages": [
+    "기차역은 도시를 어떻게 바꿨을까?",
+    "도시의 새 관문이 된 역",
+    "역 앞에 모여든 상점들",
+    "철길이 나눈 도시의 이동",
+    "옛 고가 철로의 변신"
+  ]
+}

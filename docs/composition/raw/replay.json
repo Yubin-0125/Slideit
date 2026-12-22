@@ -1,0 +1,23 @@
+{
+  "audit": {
+    "issues": [],
+    "rendered": true
+  },
+  "layout": [
+    "full-bleed",
+    "quote",
+    "paths",
+    "cutout",
+    "editorial-grid",
+    "annotated",
+    "asymmetric"
+  ],
+  "ms": 4114.203167000001,
+  "issues": [
+    {
+      "page": 1,
+      "category": "시각 자료",
+      "message": "관찰할 사진이 없습니다. 더 널리 쓰이는 영어 검색어나 구체적 설명 도식을 제안해 주세요."
+    }
+  ]
+}

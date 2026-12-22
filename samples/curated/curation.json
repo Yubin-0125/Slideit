@@ -1,0 +1,636 @@
+{
+  "references": [
+    {
+      "file": "../references/simple.png",
+      "sha256": "3ab7a1c4bda6d3eab4c9bd410d0e3267937c48aff6da50a80a347ae0745e12bc",
+      "regions": [
+        [
+          57,
+          72,
+          490,
+          315
+        ],
+        [
+          728,
+          72,
+          945,
+          315
+        ],
+        [
+          535,
+          383,
+          620,
+          585
+        ],
+        [
+          77,
+          711,
+          470,
+          842
+        ],
+        [
+          512,
+          612,
+          727,
+          856
+        ],
+        [
+          875,
+          653,
+          925,
+          729
+        ],
+        [
+          280,
+          923,
+          470,
+          1126
+        ],
+        [
+          179,
+          1192,
+          273,
+          1396
+        ],
+        [
+          512,
+          1307,
+          944,
+          1396
+        ],
+        [
+          79,
+          1461,
+          179,
+          1664
+        ],
+        [
+          680,
+          1504,
+          776,
+          1599
+        ],
+        [
+          206,
+          1851,
+          490,
+          1932
+        ],
+        [
+          643,
+          1688,
+          721,
+          1932
+        ]
+      ]
+    }
+  ],
+  "blockedSources": [
+    "9489sFfgk4c"
+  ],
+  "pages": [
+    {
+      "slideId": "s1",
+      "message": "AI가 작성한 코드를 어디까지 믿을 수 있을까?",
+      "keywords": [
+        "코드 검토",
+        "개발자",
+        "집중"
+      ],
+      "composition": "흑백 사진 위 큰 제목과 작은 질문으로 같은 장면에 두 번 시선이 머물게 한다.",
+      "slots": [
+        {
+          "id": "s1-1",
+          "name": "코드를 읽는 사람의 어깨 너머",
+          "queries": [
+            "developer reviewing code in dark room",
+            "laptop code review over the shoulder",
+            "young programmer laptop dark room"
+          ],
+          "candidates": [
+            {
+              "file": "fdGTi4IcaJc.jpg",
+              "sha256": "532b0255e52ab8794202de416b33284aeda9d62ba065e00aff6973e05c85b15e",
+              "author": "Abu Saeid",
+              "url": "https://unsplash.com/photos/a-man-sitting-in-front-of-three-computer-monitors-fdGTi4IcaJc",
+              "imageUrl": "https://images.unsplash.com/photo-1719400471588-575b23e27bd7?w=1920&h=1080&fit=crop&sat=-100&bri=-5&con=-14&q=94&fm=jpg",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": false,
+              "scores": {
+                "topic": 4,
+                "style": 3,
+                "aesthetics": 4,
+                "clarity": 5,
+                "placement": 3,
+                "consistency": 4
+              },
+              "note": "원본 4032×3024. 모니터 빛에 비친 옆얼굴과 손이 선명하고 개발 장면을 한눈에 알아볼 수 있다. 다만 모니터 세 대의 밝은 경계가 왼쪽 흰 제목과 겹쳐, 여백이 넓은 다른 장보다 복잡해 보인다."
+            },
+            {
+              "file": "Zi0GmYPm88M.jpg",
+              "sha256": "b1d0a68fee1cbe13e01cc1352b6da1b2ddc3baaf7e38f258b6f99c12e7489386",
+              "author": "Compagnons (@sigmund)",
+              "url": "https://unsplash.com/photos/woman-working-on-a-laptop-with-code-on-screen-Zi0GmYPm88M",
+              "imageUrl": "https://images.unsplash.com/photo-1759884247381-d7222dd72dec?w=1920&h=1080&fit=crop&sat=-100&bri=-17&con=-12&q=94&fm=jpg",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": false,
+              "scores": {
+                "topic": 5,
+                "style": 5,
+                "aesthetics": 5,
+                "clarity": 5,
+                "placement": 5,
+                "consistency": 5
+              },
+              "note": "원본 4147×2765. 안경과 머리카락은 또렷하고 화면의 코드는 흐려서, 왼쪽에 흰 제목을 얹어도 시선이 분산되지 않는다. 어깨 너머로 코드를 읽는 모습이 ‘어디까지 믿어도 될까?’라는 질문을 살린다. 흑백의 큰 명암 면과 오른쪽 인물 구도가 표지에 잘 맞는다."
+            },
+            {
+              "file": "SUJu6bTIBhE.jpg",
+              "sha256": "905fc52dd8c78e03ebc030d80beb209c31b05c681d00e0037814db13421a14d0",
+              "author": "Faizi Sheikh",
+              "url": "https://unsplash.com/photos/a-man-sitting-in-front-of-a-laptop-computer-in-a-dark-room-SUJu6bTIBhE",
+              "imageUrl": "https://images.unsplash.com/photo-1724190168156-e93ba2bfd041?w=1920&h=1080&fit=crop&crop=focalpoint&fp-x=0.50&fp-y=0.508&sat=-100&bri=5&q=94&fm=jpg",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": false,
+              "scores": {
+                "topic": 4,
+                "style": 4,
+                "aesthetics": 4,
+                "clarity": 3,
+                "placement": 3,
+                "consistency": 4
+              },
+              "note": "원본 3072×4096. 안경을 쓴 인물의 시선과 실제 편집기가 연결돼 코드 검토를 표현하기 좋다. 다만 세로 사진을 가로로 자르면 머리와 화면 일부가 잘리고 암부에 입자가 보인다. 화면 속 흰 코드가 제목 둘째 줄과 경쟁한다."
+            }
+          ],
+          "choice": "Zi0GmYPm88M.jpg",
+          "rationale": "시선이 노트북으로 향해 코드 검토라는 주제가 드러난다. 왼쪽의 흐린 화면과 오른쪽의 선명한 옆얼굴이 두 문구의 위계를 유지한다."
+        }
+      ],
+      "adjustments": [
+        {
+          "id": "s1-2",
+          "opacity": 0.28
+        },
+        {
+          "id": "s1-4",
+          "x": 1436.74390334559,
+          "y": 429.99695167279503
+        },
+        {
+          "id": "s1-5",
+          "x": 1502,
+          "y": 449,
+          "width": 396
+        }
+      ]
+    },
+    {
+      "slideId": "s2",
+      "message": "동아리 정원이 30명일 때 신청을 언제 막아야 할까?",
+      "keywords": [
+        "정원",
+        "실습실",
+        "빈자리"
+      ],
+      "composition": "왼쪽에는 정원 숫자, 오른쪽에는 수가 한정된 빈자리를 보여 준다.",
+      "slots": [
+        {
+          "id": "s2-1",
+          "name": "빈자리가 줄지어 있는 컴퓨터 실습실",
+          "queries": [
+            "empty computer lab rows of monitors",
+            "classroom chairs room computers",
+            "empty classroom computer desks"
+          ],
+          "candidates": [
+            {
+              "file": "NrDZJ9oWV_Y.jpg",
+              "sha256": "69e7a6ab063454ac4696d73ce1330c95bbc2da340581b2b2894e9fa7eac9bce9",
+              "author": "Suryadhityas",
+              "url": "https://unsplash.com/photos/a-room-filled-with-lots-of-desks-and-computers-NrDZJ9oWV_Y",
+              "imageUrl": "https://images.unsplash.com/photo-1681366099753-f904192f17bb?w=960&h=1080&fit=crop&sat=-68&q=93",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": false,
+              "scores": {
+                "topic": 4,
+                "style": 3,
+                "aesthetics": 4,
+                "clarity": 3,
+                "placement": 4,
+                "consistency": 4
+              },
+              "note": "모니터와 좌석이 줄지어 있고 왼쪽 흰 벽에 검은 글자를 놓기 좋다. 앞줄이 흐릿하고 칸막이와 탕비실이 학교 실습실보다 사무실을 연상시킨다. 원본 6000×3376, 후보 960×1080. 워터마크 없음."
+            },
+            {
+              "file": "HhPl2nm5mKg.jpg",
+              "sha256": "01e675738c2f435bebf2e19036f643fbbb1041f8e40e0f56f15df87091f84f60",
+              "author": "开心 就",
+              "url": "https://unsplash.com/photos/a-room-filled-with-lots-of-computers-and-desks-HhPl2nm5mKg",
+              "imageUrl": "https://images.unsplash.com/photo-1702967426797-cff3054fa6c0?w=960&h=1080&fit=crop&sat=-68&q=93",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": false,
+              "scores": {
+                "topic": 3,
+                "style": 4,
+                "aesthetics": 4,
+                "clarity": 5,
+                "placement": 3,
+                "consistency": 4
+              },
+              "note": "창가 자연광과 목재의 베이지색이 슬라이드 왼쪽 배경과 어울린다. 책상과 모니터의 윤곽은 또렷하지만 밝은 창과 천장 경계가 숫자에 가까워지며 프린터와 서랍에 시선이 분산된다. 원본 4000×5328, 후보 960×1080. 워터마크 없음."
+            },
+            {
+              "file": "Y6hwl3U1oiU.jpg",
+              "sha256": "cc3b33d6578f6bbcc4c31e3c5247581cedaf708ad6ead89bd82d138eba6c4ca3",
+              "author": "RUT MIIT",
+              "url": "https://unsplash.com/photos/a-room-filled-with-lots-of-computer-monitors-Y6hwl3U1oiU",
+              "imageUrl": "https://images.unsplash.com/photo-1643199187247-b3b6009bf0bb?w=960&h=1080&fit=crop&sat=-68&q=93",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": false,
+              "scores": {
+                "topic": 5,
+                "style": 5,
+                "aesthetics": 5,
+                "clarity": 5,
+                "placement": 5,
+                "consistency": 5
+              },
+              "note": "실제 대학 컴퓨터 실습실이다. 빈 자리와 모니터가 반복되어 동아리 신청 인원과 자리 수의 관계가 바로 보인다. 회백색 바탕에 의자와 화면의 윤곽이 선명하고 왼쪽 위 영사막이 검은 글자를 받쳐 준다. 사진 속 좌석 수 자체가 정원을 뜻하지는 않는다. 원본 5937×3958, 후보 960×1080. 워터마크 없음."
+            }
+          ],
+          "choice": "Y6hwl3U1oiU.jpg",
+          "rationale": "같은 모양의 빈자리가 이어져 정원의 의미를 보여 준다. 화면 왼쪽의 밝은 영사막에 질문을 놓고 사진 속 실제 자리 수와 정원 숫자는 구분한다."
+        }
+      ],
+      "adjustments": [
+        {
+          "id": "s2-2",
+          "name": "실습실 사진 명암",
+          "opacity": 0.15
+        },
+        {
+          "id": "s2-5",
+          "x": 987,
+          "y": 263,
+          "width": 330,
+          "height": 120,
+          "fontSize": 35
+        },
+        {
+          "id": "s2-6",
+          "color": "#454647"
+        }
+      ]
+    },
+    {
+      "slideId": "s3",
+      "message": "count가 30일 때 count > 30의 결과를 예측해 본다.",
+      "keywords": [
+        "조건식",
+        "코드 한 줄",
+        "값 대입"
+      ],
+      "composition": "왼쪽은 검토할 한 줄을 찾는 장면, 오른쪽은 학생이 실제로 읽을 식과 질문이다.",
+      "slots": [
+        {
+          "id": "s3-1",
+          "name": "코드 한 줄을 가리키는 커서",
+          "queries": [
+            "dark screen lines of code editor monitor",
+            "programming code dark screen macro",
+            "source code line numbers cursor"
+          ],
+          "candidates": [
+            {
+              "file": "5sLNGV2EFRM.jpg",
+              "sha256": "68bdff0c4eec9cf835ae24194b6b58be39cf4850cddd3b3eb76f6e726b9e429c",
+              "author": "Harshit Katiyar",
+              "url": "https://unsplash.com/photos/computer-screen-displaying-lines-of-code-5sLNGV2EFRM",
+              "imageUrl": "https://images.unsplash.com/photo-1770734360042-676ef707d022?w=960&h=1080&fit=crop&sat=-100&q=92",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": false,
+              "scores": {
+                "topic": 4,
+                "style": 3,
+                "aesthetics": 4,
+                "clarity": 5,
+                "placement": 3,
+                "consistency": 3
+              },
+              "note": "편집기 전체와 파일 목록이 선명해 개발 환경은 분명하다. 메뉴와 코드가 빽빽해 제목 아래에서 시선이 여러 곳으로 갈린다."
+            },
+            {
+              "file": "QJl_FJviaRA.jpg",
+              "sha256": "9088911fb68969aa7380212d9fe50f8b23ce3ec34f0100b1adfc56a503e8f932",
+              "author": "Lazar Stankovic",
+              "url": "https://unsplash.com/photos/programming-code-on-dark-screen-QJl_FJviaRA",
+              "imageUrl": "https://images.unsplash.com/photo-1791486531215-54a15bf1bc17?w=960&h=1080&fit=crop&sat=-100&q=92",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": false,
+              "scores": {
+                "topic": 4,
+                "style": 4,
+                "aesthetics": 4,
+                "clarity": 4,
+                "placement": 4,
+                "consistency": 4
+              },
+              "note": "기울어진 코드 줄이 프레임 안쪽으로 모인다. 초점이 맞은 부분이 제목에 가려지고 문제의 한 줄을 가리킬 단서가 없다."
+            },
+            {
+              "file": "CxOPZszqCQ0.jpg",
+              "sha256": "5f516a42ab2a6580176c5a5ea36ccb65765a8689b7ffb68f4729520461698ff0",
+              "author": "Harshit Katiyar",
+              "url": "https://unsplash.com/photos/computer-code-on-a-dark-screen-with-line-numbers-CxOPZszqCQ0",
+              "imageUrl": "https://images.unsplash.com/photo-1767817099805-d79e31fb968c?w=960&h=1080&fit=crop&sat=-100&q=92",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": false,
+              "scores": {
+                "topic": 5,
+                "style": 5,
+                "aesthetics": 5,
+                "clarity": 5,
+                "placement": 5,
+                "consistency": 5
+              },
+              "note": "커서와 줄 번호의 미세한 픽셀까지 드러난다. 오른쪽의 흐린 코드가 밝은 글자 뒤에서 덜 두드러지며 흑백 표지와 이어진다."
+            }
+          ],
+          "choice": "CxOPZszqCQ0.jpg",
+          "rationale": "줄 번호 옆 커서가 코드 한 줄을 확인하는 동작을 보여 준다. 주변 문법은 흐려서 오른쪽 조건식만 선명하게 읽힌다."
+        },
+        {
+          "id": "s3-4",
+          "name": "숫자를 대입하는 장면",
+          "queries": [
+            "enter key number pad keyboard close up",
+            "greater than symbol keyboard macro",
+            "input return key close up"
+          ],
+          "candidates": [
+            {
+              "file": "FNLlGqPhbgQ.jpg",
+              "sha256": "fcb1ec4bdec117843cf52d8c5dec2052be830e5033336d5ed717be9e54547e93",
+              "author": "Carson P.",
+              "url": "https://unsplash.com/photos/a-close-up-of-a-keyboard-FNLlGqPhbgQ",
+              "imageUrl": "https://images.unsplash.com/photo-1659149548386-af21077156c6?w=612&h=486&fit=crop&sat=-100&q=92",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": true,
+              "scores": {
+                "topic": 1,
+                "style": 2,
+                "aesthetics": 3,
+                "clarity": 4,
+                "placement": 2,
+                "consistency": 2
+              },
+              "note": "비스듬한 문자 키가 반복된다. 흰 테두리가 강하고 숫자와 비교 연산자가 보이지 않는다."
+            },
+            {
+              "file": "J-uKXzGEbDA.jpg",
+              "sha256": "f919cef9bee73e755125a4c57d09c39d288d3788d5575bebe720d7e4e946925b",
+              "author": "Gavin Phillips",
+              "url": "https://unsplash.com/photos/a-close-up-of-a-calculator-J-uKXzGEbDA",
+              "imageUrl": "https://images.unsplash.com/photo-1656711111035-e9a5d6fb3c29?w=612&h=486&fit=crop&sat=-100&q=92",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": true,
+              "scores": {
+                "topic": 3,
+                "style": 3,
+                "aesthetics": 4,
+                "clarity": 5,
+                "placement": 3,
+                "consistency": 3
+              },
+              "note": "숫자 키와 Enter는 선명하지만, 눌러서 제출하는 키가 마감 기준처럼 읽힐 수 있다. 숫자가 여럿 보여 30이라는 경계값이 묻힌다."
+            },
+            {
+              "file": "IlsN218WQEg.jpg",
+              "sha256": "9c76970b67d612aaa2fb8ba26fee32917866e63d80979feceada89e172726480",
+              "author": "Austris Augusts",
+              "url": "https://unsplash.com/photos/a-close-up-of-a-keyboard-IlsN218WQEg",
+              "imageUrl": "https://images.unsplash.com/photo-1669656486800-1dc2768219ae?w=612&h=486&fit=crop&sat=-100&q=92",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": true,
+              "scores": {
+                "topic": 2,
+                "style": 2,
+                "aesthetics": 3,
+                "clarity": 4,
+                "placement": 2,
+                "consistency": 3
+              },
+              "note": "초점이 Enter에 가 있지만 작은 영역에서 기호가 잘 읽히지 않는다. 버튼 활성화 조건을 설명하지 못한다."
+            }
+          ],
+          "choice": null,
+          "rationale": "입력 키는 누르는 동작만 보여 준다. 숫자 30에서 비교식의 참과 거짓을 묻는 데 도움이 되지 않아 이 영역을 비우고 기존 조건식과 질문을 세로 중앙에 모았다.",
+          "fallback": {
+            "mode": "typography"
+          }
+        }
+      ],
+      "adjustments": [
+        {
+          "id": "s3-2",
+          "name": "코드 사진 명암",
+          "opacity": 0.31
+        },
+        {
+          "id": "s3-3",
+          "y": 140
+        },
+        {
+          "id": "s3-5",
+          "x": 1050,
+          "y": 362
+        },
+        {
+          "id": "s3-6",
+          "x": 1054,
+          "y": 556
+        }
+      ]
+    },
+    {
+      "slideId": "s4",
+      "message": "등호를 추가하고 29명, 30명, 31명에서의 신청 결과를 확인한다.",
+      "keywords": [
+        "경계값 비교",
+        "이상과 초과",
+        "세 값 테스트"
+      ],
+      "composition": "세 입력값과 결과 자체가 비교 도식이다. 같은 기준선에 놓인 세 열을 유지하며 사진 검색 대상은 두지 않는다.",
+      "slots": [],
+      "adjustments": []
+    },
+    {
+      "slideId": "s5",
+      "message": "개발 전에 조건을 쓰고, 경계값을 시험하고, 변경 이유를 기록한다.",
+      "keywords": [
+        "앱 동작 설계",
+        "테스트 계획",
+        "기록"
+      ],
+      "composition": "세로 사진 속 버튼과 화면 연결선을 세 가지 실천 항목 옆에 둔다.",
+      "slots": [
+        {
+          "id": "s5-2",
+          "name": "펜으로 화면과 버튼의 동작을 연결하는 손",
+          "queries": [
+            "developer notes handwritten programming code",
+            "notebook wireframe sketch app design",
+            "UI wireframes on paper pencil"
+          ],
+          "candidates": [
+            {
+              "file": "TEemXOpR3cQ.jpg",
+              "sha256": "b8b7f97daab4ba00d228322b51534a21c2e4dac24010c2ee0940e375916f02a6",
+              "author": "Tracy Adams",
+              "url": "https://unsplash.com/photos/white-notebook-TEemXOpR3cQ",
+              "imageUrl": "https://images.unsplash.com/photo-1543013309-0d1f4edeb868?w=962&h=1804&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&sat=-50&q=91",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": false,
+              "scores": {
+                "topic": 4,
+                "style": 3,
+                "aesthetics": 4,
+                "clarity": 3,
+                "placement": 3,
+                "consistency": 4
+              },
+              "note": "코드와 노트가 한 화면 안에 있어 구현과 기록을 함께 나타낸다. 밝은 창이 시선을 빼앗고 초점이 모니터에 맞아 손으로 쓰는 행동과 메모는 흐릿하다."
+            },
+            {
+              "file": "ml1IgjV8OvY.jpg",
+              "sha256": "1c1d83e0e7308a0a3c1ec6ad3604676cfbb03cdfdbe1ad6663d07279de91eadd",
+              "author": "Kelly Sikkema",
+              "url": "https://unsplash.com/photos/a-person-writing-on-a-piece-of-paper-next-to-a-keyboard-ml1IgjV8OvY",
+              "imageUrl": "https://images.unsplash.com/photo-1634245482394-1bcf5ccffcc0?w=962&h=1804&fit=crop&crop=focalpoint&fp-x=0.444&fp-y=0.5&sat=-50&q=91",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": false,
+              "scores": {
+                "topic": 5,
+                "style": 4,
+                "aesthetics": 4,
+                "clarity": 5,
+                "placement": 3,
+                "consistency": 4
+              },
+              "note": "분홍 메모와 화면 흐름도가 계획을 기록하는 과정을 보여 준다. 색감이 잘 맞지만 작은 영문 메모와 키보드가 겹겹이 보여 오른쪽의 세 가지 실습 항목과 시선이 분산된다."
+            },
+            {
+              "file": "gcHFXsdcmJE.jpg",
+              "sha256": "bf034dc7494a624888392fdf56cafe4d6894caff56ff57da131bba06f4d4a1df",
+              "author": "Kelly Sikkema",
+              "url": "https://unsplash.com/photos/yellow-click-pen-on-white-printer-paper-gcHFXsdcmJE",
+              "imageUrl": "https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=962&h=1804&fit=crop&crop=focalpoint&fp-x=0.608&fp-y=0.5&sat=-50&q=91",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": false,
+              "scores": {
+                "topic": 5,
+                "style": 5,
+                "aesthetics": 5,
+                "clarity": 5,
+                "placement": 5,
+                "consistency": 5
+              },
+              "note": "펜 끝이 가리키는 버튼과 손으로 연결한 화면을 따라가며 구현 전에 앱의 동작을 적는 과정을 볼 수 있다. 위쪽 배경이 흐려 모서리를 잘라도 초점이 유지된다. 왼쪽 도안은 일부 잘리지만 주 동작은 선명하고 손과 종이의 온화한 색조가 여백과 어울린다."
+            },
+            {
+              "file": "Cg60_WXjvC4.jpg",
+              "sha256": "4d2dfa06c26c3be6b8467db9ee529a7f3c8ab18f4cec79661e7afc4548f2c915",
+              "author": "Kelly Sikkema",
+              "url": "https://unsplash.com/photos/a-person-writing-on-a-piece-of-paper-next-to-a-keyboard-Cg60_WXjvC4",
+              "imageUrl": "https://images.unsplash.com/photo-1634245482486-01004231a957?w=962&h=1804&fit=crop&crop=focalpoint&fp-x=0.385&fp-y=0.5&sat=-50&q=91",
+              "licenseUrl": "https://unsplash.com/license",
+              "rights": "permitted",
+              "referenceCheck": "distinct",
+              "watermark": false,
+              "staged": false,
+              "decorativeOnly": false,
+              "scores": {
+                "topic": 5,
+                "style": 4,
+                "aesthetics": 4,
+                "clarity": 5,
+                "placement": 4,
+                "consistency": 4
+              },
+              "note": "대각선으로 놓인 노트 위에 화면 전환을 그리는 손이 보여 요구사항을 정리하는 의미가 잘 살아난다. 세로로 자르면 키보드와 검은 책상의 비중이 커지고 화면 간 연결선이 가늘어 작게 보인다."
+            }
+          ],
+          "choice": "gcHFXsdcmJE.jpg",
+          "rationale": "펜이 가리키는 버튼에서 연결선을 따라가면 앱의 동작을 정리하는 과정이 보인다. 세로로 좁게 잘라도 초점이 남고 따뜻한 색감이 마지막 장에 어울린다."
+        }
+      ],
+      "adjustments": [
+        {
+          "id": "s5-3",
+          "opacity": 0.14
+        }
+      ]
+    }
+  ]
+}

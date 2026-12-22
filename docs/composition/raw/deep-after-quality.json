@@ -1,0 +1,196 @@
+{
+  "mode": "creative",
+  "preset": "자연 및 과학",
+  "issues": [
+    {
+      "page": 4,
+      "category": "화면 검수",
+      "message": "두 종 가운데 흡혈오징어만 그림이 있어 대왕오징어 촉수는 글로 설명합니다."
+    },
+    {
+      "page": 5,
+      "category": "화면 검수",
+      "message": "관찰 부위를 확대한 사진과 표지의 피사체가 유사합니다."
+    }
+  ],
+  "pages": [
+    {
+      "page": 0,
+      "form": "3.2.2:0.0.3:0:4",
+      "coverage": 0.3,
+      "characters": 38,
+      "images": 1,
+      "shapes": 0,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 1,
+      "form": "0.1.2::0:10",
+      "coverage": 0.77,
+      "characters": 107,
+      "images": 0,
+      "shapes": 3,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 2,
+      "form": "0.1.4::4:12",
+      "coverage": 0.72,
+      "characters": 94,
+      "images": 0,
+      "shapes": 0,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 3,
+      "form": "4.3.1:0.1.2/4.1.1:0:5",
+      "coverage": 0.79,
+      "characters": 55,
+      "images": 2,
+      "shapes": 3,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 4,
+      "form": "0.1.4:0.2.2:0:8",
+      "coverage": 0.74,
+      "characters": 90,
+      "images": 1,
+      "shapes": 1,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 5,
+      "form": "4.3.1:0.1.2/4.1.1:0:5",
+      "coverage": 0.79,
+      "characters": 52,
+      "images": 2,
+      "shapes": 3,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 6,
+      "form": "0.1.2:3.2.2:0:10",
+      "coverage": 0.78,
+      "characters": 77,
+      "images": 1,
+      "shapes": 0,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    }
+  ],
+  "revise": [
+    4,
+    5
+  ],
+  "credits": [
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\n\nVers tubicoles géants (Riftia pachyptila) (Ifremer 00568-67973 - 32842).jpg\nnull\nhttps://commons.wikimedia.org/?curid=157799416\nCC BY 4.0\nhttps://creativecommons.org/licenses/by/4.0\nSlideit · adapted for layout (sizing, cropping, tonal overlay or masking)",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\nNOAA · https://oceanservice.noaa.gov/facts/light_travel.html",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\nhttps://www.mbari.org/animal/deep-sea-anglerfish/\nhttps://fishesofaustralia.net.au/home/species/3300",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\n\nMelanocetus murrayi (Murrays abyssal anglerfish).jpg\nR. Mintern\nhttps://commons.wikimedia.org/?curid=762761\nPublic domain\nhttps://creativecommons.org/publicdomain/mark/1.0/\nSlideit · adapted for layout (sizing, cropping, tonal overlay or masking)\nMBARI · https://www.mbari.org/animal/deep-sea-anglerfish/",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\n\nVampyroteuthis infernalis.jpg\nCarl Chun\nhttps://commons.wikimedia.org/?curid=10269249\nPublic domain\nhttps://creativecommons.org/publicdomain/mark/1.0/\nSlideit · adapted for layout (sizing, cropping, tonal overlay or masking)\nhttps://www.mbari.org/animal/vampire-squid/\nhttps://ocean.si.edu/ocean-life/invertebrates/giant-squid",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\n\nVers tubicoles géants (Riftia pachyptila) (Ifremer 00568-67973 - 25086).jpg\nnull\nhttps://commons.wikimedia.org/?curid=157799403\nCC BY 4.0\nhttps://creativecommons.org/licenses/by/4.0\nSlideit · adapted for layout (sizing, cropping, tonal overlay or masking)\nWHOI · https://www.whoi.edu/oceanus/feature/deep-sea-tubeworms-get-versatile-inside-help/",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\n\nWhalefall hires.jpg\nCraig Smith NOAA\nhttps://commons.wikimedia.org/?curid=16243613\nPublic domain\nhttps://creativecommons.org/publicdomain/mark/1.0/\nSlideit · adapted for layout (sizing, cropping, tonal overlay or masking)\nNOAA · https://oceanservice.noaa.gov/facts/whale-fall.html"
+  ],
+  "autoReference": {
+    "title": "Dark Simple Traumatic Brain Injury",
+    "key": "specimen",
+    "source": "https://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659",
+    "reason": "어두운 심해의 실제 환경과 생물의 구조를 선명하게 보여주기에 적합하다",
+    "typography": "암부 위 밝은 모노스페이스 레이블, 큰 백색 제목과 주황 숫자",
+    "pages": [
+      {
+        "id": "13-0",
+        "composition": "검은 배경 중앙에 피사체를 크게 놓고 위아래 제목과 작은 주석"
+      },
+      {
+        "id": "13-5",
+        "composition": "사진과 설명이 교차하는 관찰 그리드"
+      },
+      {
+        "id": "13-7",
+        "composition": "주황 번호와 연결선 아래 단계 해설을 균등 배치"
+      },
+      {
+        "id": "13-3",
+        "composition": "왼쪽 표본 확대 사진과 오른쪽 관찰 해설"
+      },
+      {
+        "id": "13-5",
+        "composition": "사진과 설명이 교차하는 관찰 그리드"
+      },
+      {
+        "id": "13-3",
+        "composition": "왼쪽 표본 확대 사진과 오른쪽 관찰 해설"
+      },
+      {
+        "id": "13-6",
+        "composition": "가운데 확대 자료와 가장자리의 짧은 번호 주석"
+      }
+    ]
+  },
+  "observation": "자동 생성 뒤 편집한 버전입니다. 수심 구간은 개념 비교용이며 실제 두께를 나타내지 않습니다.",
+  "revision": "b4446261bee7b20b2c70569db677ac249c28385f4065b25a1c9103ef6267a4e1"
+}

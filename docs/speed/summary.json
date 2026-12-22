@@ -1,0 +1,609 @@
+{
+  "before": {
+    "seconds": {
+      "count": 10,
+      "sum": 766.69,
+      "mean": 76.669,
+      "min": 56.26,
+      "median": 77.39,
+      "max": 94.77,
+      "populationSD": 11.619
+    },
+    "calls": {
+      "count": 10,
+      "sum": 52,
+      "mean": 5.2,
+      "min": 4,
+      "median": 5,
+      "max": 6,
+      "populationSD": 0.748
+    },
+    "input": {
+      "count": 10,
+      "sum": 701038,
+      "mean": 70103.8,
+      "min": 52901,
+      "median": 68007,
+      "max": 82990,
+      "populationSD": 10618.22
+    },
+    "output": {
+      "count": 10,
+      "sum": 21992,
+      "mean": 2199.2,
+      "min": 1478,
+      "median": 2123.5,
+      "max": 3047,
+      "populationSD": 463.798
+    },
+    "tokens": {
+      "count": 10,
+      "sum": 723030,
+      "mean": 72303,
+      "min": 54379,
+      "median": 70465,
+      "max": 85685,
+      "populationSD": 10929.308
+    },
+    "cli": {
+      "count": 10,
+      "sum": 649.67,
+      "mean": 64.967,
+      "min": 45.73,
+      "median": 64.815,
+      "max": 84.22,
+      "populationSD": 11.499
+    },
+    "search": {
+      "count": 10,
+      "sum": 84.17,
+      "mean": 8.417,
+      "min": 6.04,
+      "median": 8.355,
+      "max": 10.81,
+      "populationSD": 1.432
+    },
+    "compose": {
+      "count": 10,
+      "sum": 3.06,
+      "mean": 0.306,
+      "min": 0,
+      "median": 0.25,
+      "max": 0.95,
+      "populationSD": 0.286
+    },
+    "browser": {
+      "count": 10,
+      "sum": 22.16,
+      "mean": 2.216,
+      "min": 1.54,
+      "median": 2.135,
+      "max": 3.21,
+      "populationSD": 0.539
+    },
+    "queries": {
+      "count": 10,
+      "sum": 80,
+      "mean": 8,
+      "min": 5,
+      "median": 8,
+      "max": 12,
+      "populationSD": 2.366
+    },
+    "failed": {
+      "count": 10,
+      "sum": 53,
+      "mean": 5.3,
+      "min": 0,
+      "median": 6,
+      "max": 10,
+      "populationSD": 2.968
+    },
+    "cache": {
+      "count": 10,
+      "sum": 5,
+      "mean": 0.5,
+      "min": 0,
+      "median": 0,
+      "max": 3,
+      "populationSD": 0.922
+    },
+    "photos": {
+      "count": 10,
+      "sum": 22,
+      "mean": 2.2,
+      "min": 0,
+      "median": 2,
+      "max": 5,
+      "populationSD": 1.536
+    },
+    "layouts": {
+      "count": 10,
+      "sum": 49,
+      "mean": 4.9,
+      "min": 3,
+      "median": 5,
+      "max": 7,
+      "populationSD": 1.044
+    },
+    "technical": {
+      "count": 10,
+      "sum": 0,
+      "mean": 0,
+      "min": 0,
+      "median": 0,
+      "max": 0,
+      "populationSD": 0
+    },
+    "flags": {
+      "count": 10,
+      "sum": 42,
+      "mean": 4.2,
+      "min": 1,
+      "median": 4.5,
+      "max": 7,
+      "populationSD": 2.04
+    },
+    "patches": {
+      "count": 10,
+      "sum": 0,
+      "mean": 0,
+      "min": 0,
+      "median": 0,
+      "max": 0,
+      "populationSD": 0
+    },
+    "passed": 0,
+    "exceptions": [
+      "deep1",
+      "deep2",
+      "clay1",
+      "clay2",
+      "violin1",
+      "violin2",
+      "salt1",
+      "salt2",
+      "bridge1",
+      "bridge2"
+    ],
+    "tools": 0,
+    "styles": {
+      "specimen": 8,
+      "folio": 2
+    },
+    "available": null,
+    "filtered": 105,
+    "byCall": {
+      "position1": {
+        "ms": {
+          "count": 10,
+          "sum": 189323.91,
+          "mean": 18932.391,
+          "min": 14594.69,
+          "median": 18588.15,
+          "max": 23092.56,
+          "populationSD": 2508.085
+        },
+        "input": {
+          "count": 10,
+          "sum": 128706,
+          "mean": 12870.6,
+          "min": 12861,
+          "median": 12868,
+          "max": 12892,
+          "populationSD": 10.385
+        },
+        "output": {
+          "count": 10,
+          "sum": 7857,
+          "mean": 785.7,
+          "min": 587,
+          "median": 752,
+          "max": 1027,
+          "populationSD": 129.734
+        }
+      },
+      "position2": {
+        "ms": {
+          "count": 10,
+          "sum": 128325.99,
+          "mean": 12832.599,
+          "min": 8230.54,
+          "median": 10859.41,
+          "max": 23563.63,
+          "populationSD": 4873.633
+        },
+        "input": {
+          "count": 10,
+          "sum": 139543,
+          "mean": 13954.3,
+          "min": 13132,
+          "median": 13330,
+          "max": 15898,
+          "populationSD": 972.912
+        },
+        "output": {
+          "count": 10,
+          "sum": 4157,
+          "mean": 415.7,
+          "min": 194,
+          "median": 330.5,
+          "max": 918,
+          "populationSD": 238.227
+        }
+      },
+      "position3": {
+        "ms": {
+          "count": 10,
+          "sum": 102869.24,
+          "mean": 10286.924,
+          "min": 6336.1,
+          "median": 10085.16,
+          "max": 14936.38,
+          "populationSD": 2237.515
+        },
+        "input": {
+          "count": 10,
+          "sum": 133767,
+          "mean": 13376.7,
+          "min": 13120,
+          "median": 13141.5,
+          "max": 14076,
+          "populationSD": 377.045
+        },
+        "output": {
+          "count": 10,
+          "sum": 3132,
+          "mean": 313.2,
+          "min": 91,
+          "median": 282.5,
+          "max": 584,
+          "populationSD": 133.824
+        }
+      },
+      "position4": {
+        "ms": {
+          "count": 10,
+          "sum": 109131.91,
+          "mean": 10913.191,
+          "min": 6516.03,
+          "median": 11618.415,
+          "max": 14605.79,
+          "populationSD": 2809.204
+        },
+        "input": {
+          "count": 10,
+          "sum": 136056,
+          "mean": 13605.6,
+          "min": 13135,
+          "median": 13699,
+          "max": 14170,
+          "populationSD": 365.383
+        },
+        "output": {
+          "count": 10,
+          "sum": 3532,
+          "mean": 353.2,
+          "min": 104,
+          "median": 372.5,
+          "max": 566,
+          "populationSD": 157.707
+        }
+      },
+      "position5": {
+        "ms": {
+          "count": 8,
+          "sum": 80546.16,
+          "mean": 10068.27,
+          "min": 7974.96,
+          "median": 9508.125,
+          "max": 14036.65,
+          "populationSD": 1827.352
+        },
+        "input": {
+          "count": 8,
+          "sum": 110433,
+          "mean": 13804.125,
+          "min": 13124,
+          "median": 13554,
+          "max": 15753,
+          "populationSD": 849.851
+        },
+        "output": {
+          "count": 8,
+          "sum": 2198,
+          "mean": 274.75,
+          "min": 170,
+          "median": 232.5,
+          "max": 486,
+          "populationSD": 101.919
+        }
+      },
+      "position6": {
+        "ms": {
+          "count": 4,
+          "sum": 39461.71,
+          "mean": 9865.427,
+          "min": 8055.61,
+          "median": 10165.985,
+          "max": 11074.13,
+          "populationSD": 1108.987
+        },
+        "input": {
+          "count": 4,
+          "sum": 52533,
+          "mean": 13133.25,
+          "min": 13120,
+          "median": 13131.5,
+          "max": 13150,
+          "populationSD": 10.756
+        },
+        "output": {
+          "count": 4,
+          "sum": 1116,
+          "mean": 279,
+          "min": 177,
+          "median": 297,
+          "max": 345,
+          "populationSD": 62.466
+        }
+      }
+    }
+  },
+  "final": {
+    "seconds": {
+      "count": 10,
+      "sum": 478.51,
+      "mean": 47.851,
+      "min": 39.71,
+      "median": 44.75,
+      "max": 70.08,
+      "populationSD": 8.919
+    },
+    "calls": {
+      "count": 10,
+      "sum": 32,
+      "mean": 3.2,
+      "min": 3,
+      "median": 3,
+      "max": 4,
+      "populationSD": 0.4
+    },
+    "input": {
+      "count": 10,
+      "sum": 293953,
+      "mean": 29395.3,
+      "min": 26684,
+      "median": 27408.5,
+      "max": 38401,
+      "populationSD": 4312.102
+    },
+    "output": {
+      "count": 10,
+      "sum": 13321,
+      "mean": 1332.1,
+      "min": 956,
+      "median": 1242.5,
+      "max": 2009,
+      "populationSD": 294.474
+    },
+    "tokens": {
+      "count": 10,
+      "sum": 307274,
+      "mean": 30727.4,
+      "min": 27853,
+      "median": 28658,
+      "max": 39979,
+      "populationSD": 4544.615
+    },
+    "cli": {
+      "count": 10,
+      "sum": 405.89,
+      "mean": 40.589,
+      "min": 32.96,
+      "median": 37.645,
+      "max": 58.78,
+      "populationSD": 7.477
+    },
+    "search": {
+      "count": 10,
+      "sum": 48.54,
+      "mean": 4.854,
+      "min": 1.69,
+      "median": 5.115,
+      "max": 6.86,
+      "populationSD": 1.686
+    },
+    "compose": {
+      "count": 10,
+      "sum": 2.25,
+      "mean": 0.225,
+      "min": 0.08,
+      "median": 0.19,
+      "max": 0.68,
+      "populationSD": 0.159
+    },
+    "browser": {
+      "count": 10,
+      "sum": 15.1,
+      "mean": 1.51,
+      "min": 1.12,
+      "median": 1.325,
+      "max": 2.64,
+      "populationSD": 0.44
+    },
+    "queries": {
+      "count": 10,
+      "sum": 55,
+      "mean": 5.5,
+      "min": 4,
+      "median": 5,
+      "max": 11,
+      "populationSD": 2.156
+    },
+    "failed": {
+      "count": 10,
+      "sum": 15,
+      "mean": 1.5,
+      "min": 0,
+      "median": 1,
+      "max": 6,
+      "populationSD": 1.803
+    },
+    "cache": {
+      "count": 10,
+      "sum": 6,
+      "mean": 0.6,
+      "min": 0,
+      "median": 0,
+      "max": 2,
+      "populationSD": 0.8
+    },
+    "photos": {
+      "count": 10,
+      "sum": 34,
+      "mean": 3.4,
+      "min": 2,
+      "median": 4,
+      "max": 4,
+      "populationSD": 0.8
+    },
+    "layouts": {
+      "count": 10,
+      "sum": 47,
+      "mean": 4.7,
+      "min": 4,
+      "median": 4.5,
+      "max": 7,
+      "populationSD": 0.9
+    },
+    "technical": {
+      "count": 10,
+      "sum": 0,
+      "mean": 0,
+      "min": 0,
+      "median": 0,
+      "max": 0,
+      "populationSD": 0
+    },
+    "flags": {
+      "count": 10,
+      "sum": 21,
+      "mean": 2.1,
+      "min": 0,
+      "median": 2.5,
+      "max": 5,
+      "populationSD": 1.513
+    },
+    "patches": {
+      "count": 10,
+      "sum": 19,
+      "mean": 1.9,
+      "min": 0,
+      "median": 2,
+      "max": 5,
+      "populationSD": 1.578
+    },
+    "passed": 8,
+    "exceptions": [
+      "deep1",
+      "deep2"
+    ],
+    "tools": 0,
+    "styles": {
+      "specimen": 9,
+      "folio": 1
+    },
+    "available": 140,
+    "filtered": 137,
+    "byCall": {
+      "plan": {
+        "ms": {
+          "count": 10,
+          "sum": 172574.35,
+          "mean": 17257.435,
+          "min": 13048.82,
+          "median": 16865.15,
+          "max": 24266.71,
+          "populationSD": 2952.661
+        },
+        "input": {
+          "count": 10,
+          "sum": 78276,
+          "mean": 7827.6,
+          "min": 7814,
+          "median": 7824.5,
+          "max": 7847,
+          "populationSD": 9.604
+        },
+        "output": {
+          "count": 10,
+          "sum": 7065,
+          "mean": 706.5,
+          "min": 492,
+          "median": 664.5,
+          "max": 1059,
+          "populationSD": 151.869
+        }
+      },
+      "curation": {
+        "ms": {
+          "count": 12,
+          "sum": 140077.53,
+          "mean": 11673.128,
+          "min": 8577,
+          "median": 11462.245,
+          "max": 16641.14,
+          "populationSD": 2491.995
+        },
+        "input": {
+          "count": 12,
+          "sum": 127082,
+          "mean": 10590.167,
+          "min": 9330,
+          "median": 10858.5,
+          "max": 10987,
+          "populationSD": 484.511
+        },
+        "output": {
+          "count": 12,
+          "sum": 3929,
+          "mean": 327.417,
+          "min": 124,
+          "median": 328,
+          "max": 617,
+          "populationSD": 140.226
+        }
+      },
+      "review": {
+        "ms": {
+          "count": 10,
+          "sum": 93236.07,
+          "mean": 9323.607,
+          "min": 5755.54,
+          "median": 9066.085,
+          "max": 14151.44,
+          "populationSD": 2367.365
+        },
+        "input": {
+          "count": 10,
+          "sum": 88595,
+          "mean": 8859.5,
+          "min": 8685,
+          "median": 8722.5,
+          "max": 9430,
+          "populationSD": 280.397
+        },
+        "output": {
+          "count": 10,
+          "sum": 2327,
+          "mean": 232.7,
+          "min": 45,
+          "median": 236.5,
+          "max": 491,
+          "populationSD": 123.9
+        }
+      }
+    }
+  }
+}

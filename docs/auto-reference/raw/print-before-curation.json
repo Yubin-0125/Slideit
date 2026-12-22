@@ -1,0 +1,169 @@
+{
+  "decisions": [
+    {
+      "page": 0,
+      "message": "인쇄술의 발명과 지식의 확산",
+      "query": "금속활자 인쇄기 고서",
+      "choice": null,
+      "fallback": "타이포그래피",
+      "reason": "충분한 관련 후보 없음"
+    },
+    {
+      "page": 1,
+      "message": "손으로 베껴 쓰던 책",
+      "query": "중세 수도원 필경사 양피지",
+      "choice": null,
+      "fallback": "타이포그래피",
+      "reason": "충분한 관련 후보 없음"
+    },
+    {
+      "page": 2,
+      "message": "활자로 책을 찍는 과정",
+      "query": "금속활자 조판 인쇄기",
+      "choice": null,
+      "fallback": "단계 도식",
+      "reason": "순서 관계를 직접 표시"
+    },
+    {
+      "page": 3,
+      "message": "필사본과 인쇄본의 차이",
+      "query": "중세 필사본 구텐베르크 성서",
+      "choice": null,
+      "fallback": "항목 비교",
+      "reason": "충분한 관련 후보 없음"
+    },
+    {
+      "page": 4,
+      "query": "종교 개혁 전단 중세 도시 광장",
+      "message": "도시로 퍼져 나간 생각",
+      "choice": "metro",
+      "rationale": "지하철 일러스트 일치하는 시각 단서 도시 구체적인 사물과 짧은 단계별 도해",
+      "candidates": [
+        {
+          "id": "metro",
+          "keywords": [
+            "지하철",
+            "대중교통",
+            "도시"
+          ],
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Metro/3D/metro_3d.png",
+          "sha256": "a886509a8344ca2f74d05849c081873c7bc6e1f4de47b02dcdd7d5345a0a83cb",
+          "file": "metro.png",
+          "author": "Microsoft",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+          "width": 256,
+          "height": 256,
+          "kind": "illustration",
+          "quality": 5,
+          "focus": "center",
+          "tone": "mixed",
+          "description": "지하철 일러스트",
+          "score": 33,
+          "scores": {
+            "relevance": 4,
+            "composition": 3,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 4
+          },
+          "tags": [
+            "도시"
+          ]
+        },
+        {
+          "id": "airplane",
+          "keywords": [
+            "비행기",
+            "여행",
+            "항공"
+          ],
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Airplane/3D/airplane_3d.png",
+          "sha256": "dda8d8e9ccaca71973f4ee75fcab085dcffbb89f3987a9d2cc5401f186268fa1",
+          "file": "airplane.png",
+          "author": "Microsoft",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+          "width": 256,
+          "height": 256,
+          "kind": "illustration",
+          "quality": 5,
+          "focus": "center",
+          "tone": "mixed",
+          "description": "비행기 일러스트",
+          "score": 21,
+          "scores": {
+            "relevance": 0,
+            "composition": 3,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 4
+          },
+          "tags": []
+        },
+        {
+          "id": "alarm_clock",
+          "keywords": [
+            "기상",
+            "아침",
+            "시간",
+            "수면"
+          ],
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Alarm%20clock/3D/alarm_clock_3d.png",
+          "sha256": "1aa6929e1baa440db535fd321868dc76ddd888bf3e4f4333d37800ff2ec41c74",
+          "file": "alarm_clock.png",
+          "author": "Microsoft",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+          "width": 256,
+          "height": 256,
+          "kind": "illustration",
+          "quality": 5,
+          "focus": "center",
+          "tone": "mixed",
+          "description": "기상 일러스트",
+          "score": 21,
+          "scores": {
+            "relevance": 0,
+            "composition": 3,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 4
+          },
+          "tags": []
+        },
+        {
+          "id": "ant",
+          "keywords": [
+            "개미",
+            "곤충",
+            "개미집",
+            "일개미"
+          ],
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Ant/3D/ant_3d.png",
+          "sha256": "6c567df5af574862b30ad67f03133546089d4d5ad47db37670e01c62ece6e383",
+          "file": "ant.png",
+          "author": "Microsoft",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+          "width": 256,
+          "height": 256,
+          "kind": "illustration",
+          "quality": 5,
+          "focus": "center",
+          "tone": "mixed",
+          "description": "개미 일러스트",
+          "score": 21,
+          "scores": {
+            "relevance": 0,
+            "composition": 3,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 4
+          },
+          "tags": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "mode": "creative",
+  "preset": "자연 및 과학",
+  "audience": "중학생",
+  "goal": "심해 환경과 생물의 생존 방식을 연결해 이해한다",
+  "autoReference": {
+    "title": "Dark Simple Traumatic Brain Injury",
+    "key": "specimen",
+    "source": "https://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659",
+    "reason": "어두운 심해의 실제 환경과 생물의 구조를 선명하게 보여주기에 적합하다",
+    "typography": "암부 위 밝은 모노스페이스 레이블, 큰 백색 제목과 주황 숫자",
+    "pages": [
+      {
+        "id": "13-0",
+        "composition": "검은 배경 중앙에 피사체를 크게 놓고 위아래 제목과 작은 주석"
+      },
+      {
+        "id": "13-5",
+        "composition": "사진과 설명이 교차하는 관찰 그리드"
+      },
+      {
+        "id": "13-7",
+        "composition": "주황 번호와 연결선 아래 단계 해설을 균등 배치"
+      },
+      {
+        "id": "13-3",
+        "composition": "왼쪽 표본 확대 사진과 오른쪽 관찰 해설"
+      },
+      {
+        "id": "13-5",
+        "composition": "사진과 설명이 교차하는 관찰 그리드"
+      },
+      {
+        "id": "13-3",
+        "composition": "왼쪽 표본 확대 사진과 오른쪽 관찰 해설"
+      },
+      {
+        "id": "13-6",
+        "composition": "가운데 확대 자료와 가장자리의 짧은 번호 주석"
+      }
+    ]
+  },
+  "palette": [
+    "#0B1016",
+    "#F2F6F7",
+    "#FF884B",
+    "#16232F"
+  ],
+  "typography": "Apple SD Gothic Neo / Apple SD Gothic Neo 144 / 86 / 42px",
+  "layout": [
+    "full-bleed",
+    "bands",
+    "paths",
+    "annotated",
+    "editorial-grid",
+    "annotated",
+    "asymmetric"
+  ],
+  "directions": [
+    {
+      "key": "full-bleed",
+      "why": "세로로 긴 장면을 자르지 않고 글 쪽에만 명암 그라데이션 적용",
+      "score": 109,
+      "side": "left",
+      "role": "cover"
+    },
+    {
+      "role": "concept",
+      "key": "bands"
+    },
+    {
+      "role": "concept",
+      "key": "paths"
+    },
+    {
+      "key": "annotated",
+      "why": "관찰 지점을 원본에서 확대해 구조와 설명을 연결",
+      "score": 96,
+      "side": "left",
+      "role": "case",
+      "detail": [
+        0.49022252191503707,
+        0,
+        0.7053270397842212,
+        0.3596392333709132
+      ]
+    },
+    {
+      "key": "editorial-grid",
+      "why": "본문과 항목을 사진 옆의 공통 열에 정렬",
+      "score": 88,
+      "side": "left",
+      "role": "compare"
+    },
+    {
+      "key": "annotated",
+      "why": "관찰 지점을 원본에서 확대해 구조와 설명을 연결",
+      "score": 84,
+      "side": "left",
+      "role": "case",
+      "detail": [
+        0.1421875,
+        0.2675507020280811,
+        0.30833333333333335,
+        0.516380655226209
+      ]
+    },
+    {
+      "key": "asymmetric",
+      "why": "가로 사진과 짧은 문장을 서로 다른 축으로 배치",
+      "score": 76,
+      "side": "right",
+      "role": "conclusion",
+      "crop": [
+        0,
+        0.09653916211293267,
+        1,
+        1
+      ]
+    }
+  ],
+  "margin": 112,
+  "density": 3,
+  "imagery": "실제 관찰 장면과 일치하는 근접 사진",
+  "messages": [
+    "심해에는 어떤 생물이 살고 있을까?",
+    "빛이 닿지 않는 바다",
+    "어둠과 먹이 부족을 견디는 법",
+    "빛으로 먹이를 부르는 아귀",
+    "줍는 먹이와 붙잡는 먹이",
+    "뜨거운 샘 곁의 관벌레",
+    "한 마리의 고래가 남긴 먹이"
+  ]
+}

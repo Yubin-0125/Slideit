@@ -1,0 +1,193 @@
+{
+  "mode": "creative",
+  "startTime": "2026-12-21T06:27:12.974Z",
+  "calls": [
+    {
+      "role": "plan",
+      "promptBytes": 3189,
+      "attachments": 0,
+      "tools": {},
+      "usage": {
+        "input_tokens": 7814,
+        "cached_input_tokens": 4864,
+        "output_tokens": 625,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 2229,
+      "ms": 15850.87
+    },
+    {
+      "role": "curation",
+      "promptBytes": 2483,
+      "attachments": 1,
+      "tools": {},
+      "usage": {
+        "input_tokens": 10834,
+        "cached_input_tokens": 4992,
+        "output_tokens": 431,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 1019,
+      "ms": 14062.27
+    },
+    {
+      "role": "review",
+      "promptBytes": 1511,
+      "attachments": 1,
+      "tools": {},
+      "usage": {
+        "input_tokens": 8685,
+        "cached_input_tokens": 4864,
+        "output_tokens": 85,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 313,
+      "ms": 6684.56
+    }
+  ],
+  "spans": [
+    {
+      "stage": "resolveInputs",
+      "atMs": 0.36,
+      "ms": 0.03
+    },
+    {
+      "stage": "prepareVisuals",
+      "atMs": 0.58,
+      "ms": 0.03
+    },
+    {
+      "stage": "codex",
+      "atMs": 0.97,
+      "ms": 15850.81
+    },
+    {
+      "stage": "parse",
+      "atMs": 15851.91,
+      "ms": 0.52
+    },
+    {
+      "stage": "commons",
+      "atMs": 15856.92,
+      "ms": 3983.49
+    },
+    {
+      "stage": "metadataFilter",
+      "atMs": 19840.42,
+      "ms": 0.09
+    },
+    {
+      "stage": "codex",
+      "atMs": 20140.28,
+      "ms": 14062.21
+    },
+    {
+      "stage": "curation",
+      "atMs": 19841.76,
+      "ms": 14362.44
+    },
+    {
+      "stage": "layout",
+      "atMs": 34204.39,
+      "ms": 233.86
+    },
+    {
+      "stage": "localRepair",
+      "atMs": 34439.78,
+      "ms": 0.75
+    },
+    {
+      "stage": "geometry",
+      "atMs": 34440.62,
+      "ms": 0.08
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 34440.72,
+      "ms": 320.07
+    },
+    {
+      "stage": "render",
+      "atMs": 34760.8,
+      "ms": 905.76
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 35666.56,
+      "ms": 0.13
+    },
+    {
+      "stage": "designReview",
+      "atMs": 35683.01,
+      "ms": 0.5
+    },
+    {
+      "stage": "codex",
+      "atMs": 35871.97,
+      "ms": 6684.55
+    },
+    {
+      "stage": "visualReview",
+      "atMs": 35684.21,
+      "ms": 6873.07
+    },
+    {
+      "stage": "saveAssets",
+      "atMs": 42557.32,
+      "ms": 2.09
+    },
+    {
+      "stage": "publish",
+      "atMs": 42559.43,
+      "ms": 36.59
+    }
+  ],
+  "passes": [
+    {
+      "searches": [
+        {
+          "count": 4,
+          "hit": false
+        },
+        {
+          "count": 4,
+          "hit": true
+        },
+        {
+          "count": 4,
+          "hit": false
+        },
+        {
+          "count": 4,
+          "hit": true
+        }
+      ],
+      "beforeFilter": 16,
+      "candidates": 16,
+      "repairs": [],
+      "technical": 0,
+      "rendered": true,
+      "tightened": [],
+      "design": 1,
+      "revise": [
+        3
+      ],
+      "flags": [
+        "화면 검수"
+      ],
+      "proposed": 0,
+      "finalDesign": 1
+    }
+  ],
+  "photoCacheHits": 0,
+  "candidates": 16,
+  "selectedPass": 1,
+  "totalMs": 42596.12,
+  "callCount": 3,
+  "usage": {
+    "input_tokens": 27333,
+    "cached_input_tokens": 14720,
+    "output_tokens": 1141
+  },
+  "state": "completed"
+}

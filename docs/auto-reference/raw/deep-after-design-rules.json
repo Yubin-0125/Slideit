@@ -1,0 +1,71 @@
+{
+  "mode": "creative",
+  "preset": "자연 및 과학",
+  "audience": "중학생",
+  "goal": "심해 환경의 특징과 생물들이 그곳에서 살아가는 방식을 이해한다",
+  "autoReference": {
+    "title": "Dark Simple Traumatic Brain Injury",
+    "key": "specimen",
+    "source": "https://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659",
+    "reason": "빛이 부족한 심해와 생물의 구조 및 생존 원리를 어두운 화면에서 선명하게 보여 주기에 적합하다",
+    "typography": "암부 위 밝은 모노스페이스 레이블, 큰 백색 제목과 주황 숫자",
+    "pages": [
+      {
+        "id": "13-0",
+        "composition": "검은 배경 중앙에 피사체를 크게 놓고 위아래 제목과 작은 주석"
+      },
+      {
+        "id": "13-3",
+        "composition": "왼쪽 표본 확대 사진과 오른쪽 관찰 해설"
+      },
+      {
+        "id": "13-5",
+        "composition": "사진과 설명이 교차하는 관찰 그리드"
+      },
+      {
+        "id": "13-6",
+        "composition": "가운데 확대 자료와 가장자리의 짧은 번호 주석"
+      },
+      {
+        "id": "13-5",
+        "composition": "사진과 설명이 교차하는 관찰 그리드"
+      },
+      {
+        "id": "13-3",
+        "composition": "왼쪽 표본 확대 사진과 오른쪽 관찰 해설"
+      },
+      {
+        "id": "13-7",
+        "composition": "주황 번호와 연결선 아래 단계 해설을 균등 배치"
+      }
+    ]
+  },
+  "palette": [
+    "#0B1016",
+    "#F2F6F7",
+    "#FF884B",
+    "#16232F"
+  ],
+  "typography": "Apple SD Gothic Neo / Apple SD Gothic Neo 144 / 86 / 42px",
+  "layout": [
+    "specimen",
+    "left",
+    "matrix",
+    "right",
+    "paths",
+    "left",
+    "index"
+  ],
+  "margin": 112,
+  "density": 3,
+  "imagery": "실제 관찰 장면과 일치하는 근접 사진",
+  "messages": [
+    "심해에는 어떤 생물이 살고 있을까?",
+    "햇빛이 닿지 않는 바다",
+    "어둠 속 빛의 두 쓰임",
+    "큰 입으로 잡는 한 끼",
+    "심해 먹이의 두 가지 출처",
+    "뜨거운 샘 곁의 군락",
+    "해저의 흙을 먹는 해삼"
+  ]
+}

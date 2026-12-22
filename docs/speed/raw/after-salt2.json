@@ -1,0 +1,236 @@
+{
+  "mode": "creative",
+  "startTime": "2026-12-21T06:20:27.036Z",
+  "calls": [
+    {
+      "role": "plan",
+      "promptBytes": 2457,
+      "attachments": 0,
+      "tools": {},
+      "usage": {
+        "input_tokens": 7621,
+        "cached_input_tokens": 4864,
+        "output_tokens": 682,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 2435,
+      "ms": 16310.07
+    },
+    {
+      "role": "curation",
+      "promptBytes": 2098,
+      "attachments": 1,
+      "tools": {},
+      "usage": {
+        "input_tokens": 9378,
+        "cached_input_tokens": 4992,
+        "output_tokens": 438,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 1020,
+      "ms": 12642.96
+    },
+    {
+      "role": "review",
+      "promptBytes": 1563,
+      "attachments": 1,
+      "tools": {},
+      "usage": {
+        "input_tokens": 8725,
+        "cached_input_tokens": 4864,
+        "output_tokens": 211,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 755,
+      "ms": 8729.06
+    }
+  ],
+  "spans": [
+    {
+      "stage": "resolveInputs",
+      "atMs": 0.34,
+      "ms": 0
+    },
+    {
+      "stage": "prepareVisuals",
+      "atMs": 0.55,
+      "ms": 0.03
+    },
+    {
+      "stage": "codex",
+      "atMs": 1.21,
+      "ms": 16310.06
+    },
+    {
+      "stage": "parse",
+      "atMs": 16311.3,
+      "ms": 0.05
+    },
+    {
+      "stage": "commons",
+      "atMs": 16312.75,
+      "ms": 3295.84
+    },
+    {
+      "stage": "metadataFilter",
+      "atMs": 19608.61,
+      "ms": 0.12
+    },
+    {
+      "stage": "codex",
+      "atMs": 19755.93,
+      "ms": 12642.95
+    },
+    {
+      "stage": "curation",
+      "atMs": 19610.54,
+      "ms": 12788.6
+    },
+    {
+      "stage": "layout",
+      "atMs": 32399.14,
+      "ms": 113.17
+    },
+    {
+      "stage": "localRepair",
+      "atMs": 32513.34,
+      "ms": 0.92
+    },
+    {
+      "stage": "geometry",
+      "atMs": 32514.37,
+      "ms": 0.03
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 32514.42,
+      "ms": 169.48
+    },
+    {
+      "stage": "render",
+      "atMs": 32683.9,
+      "ms": 769.62
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 33453.53,
+      "ms": 0.14
+    },
+    {
+      "stage": "designReview",
+      "atMs": 33467.73,
+      "ms": 0.69
+    },
+    {
+      "stage": "codex",
+      "atMs": 33639.72,
+      "ms": 8729.03
+    },
+    {
+      "stage": "visualReview",
+      "atMs": 33469,
+      "ms": 8901.1
+    },
+    {
+      "stage": "patchLayout",
+      "atMs": 42374.09,
+      "ms": 124.8
+    },
+    {
+      "stage": "geometry",
+      "atMs": 42499.9,
+      "ms": 0.04
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 42499.97,
+      "ms": 184.77
+    },
+    {
+      "stage": "render",
+      "atMs": 42684.75,
+      "ms": 295.37
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 42980.12,
+      "ms": 0.33
+    },
+    {
+      "stage": "saveAssets",
+      "atMs": 43002.56,
+      "ms": 3.3
+    },
+    {
+      "stage": "publish",
+      "atMs": 43005.87,
+      "ms": 62.4
+    }
+  ],
+  "passes": [
+    {
+      "searches": [
+        {
+          "count": 0,
+          "failed": true
+        },
+        {
+          "count": 4,
+          "hit": true
+        },
+        {
+          "count": 4,
+          "hit": true
+        },
+        {
+          "count": 0,
+          "failed": true
+        },
+        {
+          "count": 0,
+          "failed": true
+        },
+        {
+          "count": 0,
+          "failed": true
+        }
+      ],
+      "beforeFilter": 8,
+      "candidates": 8,
+      "repairs": [],
+      "technical": 0,
+      "rendered": true,
+      "tightened": [],
+      "design": 2,
+      "revise": [
+        3,
+        4
+      ],
+      "flags": [
+        "화면 검수",
+        "화면 검수"
+      ],
+      "proposed": 2,
+      "patchTargets": [
+        3,
+        4
+      ],
+      "patched": [
+        3,
+        4
+      ],
+      "finalDesign": 2
+    }
+  ],
+  "photoCacheHits": 0,
+  "candidates": 8,
+  "selectedPass": 1,
+  "totalMs": 43068.29,
+  "callCount": 3,
+  "usage": {
+    "input_tokens": 25724,
+    "cached_input_tokens": 14720,
+    "output_tokens": 1331
+  },
+  "state": "completed"
+}

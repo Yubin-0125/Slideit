@@ -1,0 +1,213 @@
+{
+  "mode": "creative",
+  "preset": "자연 및 과학",
+  "issues": [
+    {
+      "page": 1,
+      "category": "시각 자료",
+      "message": "관찰할 사진이 없습니다. 더 널리 쓰이는 영어 검색어나 구체적 설명 도식을 제안해 주세요."
+    },
+    {
+      "page": 1,
+      "category": "화면 검수",
+      "message": "제목과 부제만 중앙에 놓여 심해 환경의 특징을 시각적으로 보여주지 못하므로 어둠이나 수심을 나타내는 시각 자료를 추가한다."
+    },
+    {
+      "page": 2,
+      "category": "화면 검수",
+      "message": "두 행이 원인과 결과를 화살표로 나열하지만 발광 미끼와 큰 입의 작동 방식이 드러나지 않으므로 각 적응을 알아볼 수 있는 간단한 생물 그림을 더한다."
+    },
+    {
+      "page": 3,
+      "category": "화면 검수",
+      "message": "확대 원 안에서 발광 미끼가 작게 보여 주석과 실제 부위의 대응이 불분명하므로 미끼 끝을 더 크게 확대하고 연결선을 해당 부위에 정확히 맞춘다."
+    },
+    {
+      "page": 6,
+      "category": "화면 검수",
+      "message": "관벌레 사진을 1장에서도 크게 사용해 시각적 반복이 생기므로 6장에는 관벌레 군집이나 열수 분출구의 다른 모습을 보여주는 사진을 사용한다."
+    }
+  ],
+  "pages": [
+    {
+      "page": 0,
+      "form": "0.1.2:1.2.2:0:4",
+      "coverage": 0.84,
+      "characters": 35,
+      "images": 1,
+      "shapes": 1,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 1,
+      "form": "0.1.4::0:4",
+      "coverage": 0.45,
+      "characters": 45,
+      "images": 0,
+      "shapes": 0,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": false,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 2,
+      "form": "0.1.4::4:12",
+      "coverage": 0.7,
+      "characters": 83,
+      "images": 0,
+      "shapes": 0,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 3,
+      "form": "4.3.1:0.1.2/4.1.1:0:5",
+      "coverage": 0.79,
+      "characters": 57,
+      "images": 2,
+      "shapes": 3,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 4,
+      "form": "0.1.4:0.2.2:0:8",
+      "coverage": 0.77,
+      "characters": 87,
+      "images": 1,
+      "shapes": 0,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 5,
+      "form": "4.2.1:0.1.2:0:4",
+      "coverage": 0.69,
+      "characters": 52,
+      "images": 1,
+      "shapes": 0,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 6,
+      "form": "0.1.2:2.2.2:0:4",
+      "coverage": 0.84,
+      "characters": 46,
+      "images": 1,
+      "shapes": 1,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    }
+  ],
+  "revise": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "autoReference": {
+    "title": "Dark Simple Traumatic Brain Injury",
+    "key": "specimen",
+    "source": "https://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659",
+    "reason": "어두운 심해의 실제 환경과 생물의 구조를 선명하게 보여주기에 적합하다",
+    "typography": "암부 위 밝은 모노스페이스 레이블, 큰 백색 제목과 주황 숫자",
+    "pages": [
+      {
+        "id": "13-0",
+        "composition": "검은 배경 중앙에 피사체를 크게 놓고 위아래 제목과 작은 주석"
+      },
+      {
+        "id": "13-6",
+        "composition": "가운데 확대 자료와 가장자리의 짧은 번호 주석"
+      },
+      {
+        "id": "13-5",
+        "composition": "사진과 설명이 교차하는 관찰 그리드"
+      },
+      {
+        "id": "13-3",
+        "composition": "왼쪽 표본 확대 사진과 오른쪽 관찰 해설"
+      },
+      {
+        "id": "13-5",
+        "composition": "사진과 설명이 교차하는 관찰 그리드"
+      },
+      {
+        "id": "13-3",
+        "composition": "왼쪽 표본 확대 사진과 오른쪽 관찰 해설"
+      },
+      {
+        "id": "13-6",
+        "composition": "가운데 확대 자료와 가장자리의 짧은 번호 주석"
+      }
+    ]
+  },
+  "observation": "짙은 남색 바탕과 주황색 강조를 일관되게 사용하고 사진과 도식을 교차 배치해 심해 생태를 차분하게 전달하는 구도다.",
+  "credits": [
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\n\nVers tubicoles géants (Riftia pachyptila) (Ifremer 00568-67973 - 32842).jpg\nnull\nhttps://commons.wikimedia.org/?curid=157799416\nCC BY 4.0\nhttps://creativecommons.org/licenses/by/4.0\nSlideit · adapted for layout (sizing, cropping, tonal overlay or masking)",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\n\nMelanocetus murrayi (Murrays abyssal anglerfish).jpg\nR. Mintern\nhttps://commons.wikimedia.org/?curid=762761\nPublic domain\nhttps://creativecommons.org/publicdomain/mark/1.0/\nSlideit · adapted for layout (sizing, cropping, tonal overlay or masking)",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\n\nVampyroteuthis infernalis.jpg\nCarl Chun\nhttps://commons.wikimedia.org/?curid=10269249\nPublic domain\nhttps://creativecommons.org/publicdomain/mark/1.0/\nSlideit · adapted for layout (sizing, cropping, tonal overlay or masking)",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\n\nVers tubicoles géants (Riftia pachyptila) (Ifremer 00568-67973 - 25086).jpg\nnull\nhttps://commons.wikimedia.org/?curid=157799403\nCC BY 4.0\nhttps://creativecommons.org/licenses/by/4.0\nSlideit · adapted for layout (sizing, cropping, tonal overlay or masking)",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\n\nWhalefall hires.jpg\nCraig Smith NOAA\nhttps://commons.wikimedia.org/?curid=16243613\nPublic domain\nhttps://creativecommons.org/publicdomain/mark/1.0/\nSlideit · adapted for layout (sizing, cropping, tonal overlay or masking)"
+  ],
+  "revision": "283786931c047d255873d973c889cc4c021c566958e8402a31dccecda1f9ebbe"
+}

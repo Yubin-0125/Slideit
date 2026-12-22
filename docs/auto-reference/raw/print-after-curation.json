@@ -1,0 +1,315 @@
+{
+  "queries": [
+    {
+      "q": "printing press",
+      "count": 3,
+      "hit": false
+    },
+    {
+      "q": "Diamond Sutra",
+      "count": 3,
+      "hit": false
+    },
+    {
+      "q": "Jikji",
+      "count": 3,
+      "hit": false
+    },
+    {
+      "q": "Gutenberg Bible",
+      "count": 3,
+      "hit": false
+    }
+  ],
+  "decisions": [
+    {
+      "page": 0,
+      "query": "printing press",
+      "message": "인쇄술의 발명과 지식의 확산",
+      "choice": "wm131724864",
+      "rationale": "인쇄기가 화면 중심에 크게 보여 표지의 주제와 맞고, 1번과 2번보다 기계의 구조가 선명하다.",
+      "candidates": [
+        {
+          "id": "wm131724864",
+          "description": "Printing press 03.jpg",
+          "author": "Vis M",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Printing_press_03.jpg/1920px-Printing_press_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=131724864",
+          "provider": "Wikimedia Commons",
+          "order": 3,
+          "width": 1920,
+          "height": 1440,
+          "file": "4b39db5b94e266c77cab34b61dd81dc7f02c2f31e6b4d3587cd61edfc8da87e2.jpg",
+          "sha256": "4b39db5b94e266c77cab34b61dd81dc7f02c2f31e6b4d3587cd61edfc8da87e2",
+          "query": "printing press",
+          "keywords": [
+            "printing press"
+          ],
+          "quality": 3,
+          "rank": 1
+        },
+        {
+          "id": "wm131724841",
+          "description": "Printing press 04.jpg",
+          "author": "Vis M",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Printing_press_04.jpg/1920px-Printing_press_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=131724841",
+          "provider": "Wikimedia Commons",
+          "order": 2,
+          "width": 1920,
+          "height": 1440,
+          "file": "aabc3170747e7481b30c1fb7782d5887402580921cc285ef2b569071958c7446.jpg",
+          "sha256": "aabc3170747e7481b30c1fb7782d5887402580921cc285ef2b569071958c7446",
+          "query": "printing press",
+          "keywords": [
+            "printing press"
+          ],
+          "quality": 3,
+          "rank": 2
+        },
+        {
+          "id": "wm131724900",
+          "description": "Printing press 05.jpg",
+          "author": "Vis M",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Printing_press_05.jpg/1920px-Printing_press_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=131724900",
+          "provider": "Wikimedia Commons",
+          "order": 1,
+          "width": 1920,
+          "height": 1440,
+          "file": "f7d8c2fb85927bd91e5ce7ffd4f7579729c44e8f6fab9514decaf038cfdd3e75.jpg",
+          "sha256": "f7d8c2fb85927bd91e5ce7ffd4f7579729c44e8f6fab9514decaf038cfdd3e75",
+          "query": "printing press",
+          "keywords": [
+            "printing press"
+          ],
+          "quality": 3,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "query": "Diamond Sutra",
+      "message": "나무판에 새긴 불경",
+      "choice": "wm6925162",
+      "rationale": "금강경의 글과 불교 그림이 함께 보이는 목판 인쇄본으로, 5번의 그림 중심 화면과 6번의 티베트어 경전보다 설명에 잘 맞는다.",
+      "candidates": [
+        {
+          "id": "wm6925162",
+          "description": "Jingangjing.jpg",
+          "author": "The colophon, at the inner end, reads: Reverently [caused to be] made for universal free distribution by Wang Jie on behalf of his two parents on the 13th of the 4th moon of the 9th year of Xiantong [",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Jingangjing.jpg/1920px-Jingangjing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=6925162",
+          "provider": "Wikimedia Commons",
+          "order": 1,
+          "width": 1920,
+          "height": 1342,
+          "file": "65f0f188fcfcff4d3bacf24157456b1bba8e61a9f25373f39b7a629d4985e3e1.jpg",
+          "sha256": "65f0f188fcfcff4d3bacf24157456b1bba8e61a9f25373f39b7a629d4985e3e1",
+          "query": "Diamond Sutra",
+          "keywords": [
+            "Diamond Sutra"
+          ],
+          "quality": 3,
+          "rank": 1
+        },
+        {
+          "id": "wm179025557",
+          "description": "Diamond Sutra Rev 12-12-24.jpg",
+          "author": "Zhao Ming An",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Diamond_Sutra_Rev_12-12-24.jpg/1920px-Diamond_Sutra_Rev_12-12-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=179025557",
+          "provider": "Wikimedia Commons",
+          "order": 2,
+          "width": 1920,
+          "height": 1462,
+          "file": "cad05b3e33b9016b6b12c4d104402fbdaad0d63bf81a151eaee539b6e2a199bc.jpg",
+          "sha256": "cad05b3e33b9016b6b12c4d104402fbdaad0d63bf81a151eaee539b6e2a199bc",
+          "query": "Diamond Sutra",
+          "keywords": [
+            "Diamond Sutra"
+          ],
+          "quality": 3,
+          "rank": 2
+        },
+        {
+          "id": "wm131572591",
+          "description": "Tibetan Diamond Sutra.jpg",
+          "author": "User:CatOnMars",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Tibetan_Diamond_Sutra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "url": "https://commons.wikimedia.org/?curid=131572591",
+          "provider": "Wikimedia Commons",
+          "order": 7,
+          "width": 1822,
+          "height": 1285,
+          "file": "1ef0c66e4adcc606130cb3fc4b5a6d60c4ea622d982e0fdeb0741b9854d9771a.jpg",
+          "sha256": "1ef0c66e4adcc606130cb3fc4b5a6d60c4ea622d982e0fdeb0741b9854d9771a",
+          "query": "Diamond Sutra",
+          "keywords": [
+            "Diamond Sutra"
+          ],
+          "quality": 3,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "query": "목판 금속 활자 인쇄",
+      "message": "목판과 활자의 차이",
+      "choice": null,
+      "reason": "도식 또는 활자"
+    },
+    {
+      "page": 3,
+      "query": "Jikji",
+      "message": "금속 활자로 찍은 직지",
+      "choice": "wm190803536",
+      "rationale": "직지의 금속 활자판 복제품이 뚜렷하게 보여 활자의 조합을 설명하기 좋다. 8번과 9번은 직지 관련 모임 사진이다.",
+      "candidates": [
+        {
+          "id": "wm190803536",
+          "description": "Replica metal print plate of Jikji Shimche Yojeol.jpg",
+          "author": "Kjoonlee",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Replica_metal_print_plate_of_Jikji_Shimche_Yojeol.jpg/1920px-Replica_metal_print_plate_of_Jikji_Shimche_Yojeol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=190803536",
+          "provider": "Wikimedia Commons",
+          "width": 1920,
+          "height": 1280,
+          "file": "34fa7a367145d33d3e6c24d5e7b97bacaed57e8c31ecac62de24292b6fc0e829.jpg",
+          "sha256": "34fa7a367145d33d3e6c24d5e7b97bacaed57e8c31ecac62de24292b6fc0e829",
+          "query": "Jikji",
+          "keywords": [
+            "Jikji"
+          ],
+          "quality": 3,
+          "rank": 1
+        },
+        {
+          "id": "wm46915428",
+          "description": "Jikji planning meeting at LBC.JPG",
+          "author": "Raput76 ( talk ) ( Uploads )",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Jikji_planning_meeting_at_LBC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "url": "https://commons.wikimedia.org/?curid=46915428",
+          "provider": "Wikimedia Commons",
+          "width": 1600,
+          "height": 1200,
+          "file": "d3e05d653beed4552a1298aca6265784cf34cd5cee1bc58af1e994af5d594d63.jpg",
+          "sha256": "d3e05d653beed4552a1298aca6265784cf34cd5cee1bc58af1e994af5d594d63",
+          "query": "Jikji",
+          "keywords": [
+            "Jikji"
+          ],
+          "quality": 3,
+          "rank": 2
+        },
+        {
+          "id": "wm46915434",
+          "description": "JAN 24 LBC JIKJI.jpg",
+          "author": "Raput76 ( talk ) ( Uploads )",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/JAN_24_LBC_JIKJI.jpg/1920px-JAN_24_LBC_JIKJI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=46915434",
+          "provider": "Wikimedia Commons",
+          "width": 1920,
+          "height": 1440,
+          "file": "2847511e382b19b7ecbd3c116d4e81f213a510c8715758d82be2e079a86ab999.jpg",
+          "sha256": "2847511e382b19b7ecbd3c116d4e81f213a510c8715758d82be2e079a86ab999",
+          "query": "Jikji",
+          "keywords": [
+            "Jikji"
+          ],
+          "quality": 3,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "query": "Gutenberg Bible",
+      "message": "인쇄된 책이 넓힌 배움",
+      "choice": "wm18271603",
+      "rationale": "구텐베르크 성경의 펼친 면과 인쇄된 본문이 밝고 선명하게 보이며, 11번과 12번보다 어두운 배경과 책의 대비가 뚜렷하다.",
+      "candidates": [
+        {
+          "id": "wm18271603",
+          "description": "Gutenberg Bible Mainz Copy.jpg",
+          "author": "Antonio Zugaldia from Washington, D.C., United States",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gutenberg_Bible_Mainz_Copy.jpg/1920px-Gutenberg_Bible_Mainz_Copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=18271603",
+          "provider": "Wikimedia Commons",
+          "width": 1920,
+          "height": 1184,
+          "file": "0de1b27b75330656c28b8b990a6cb5786de34f0f608b130faf6e0035c46d74c1.jpg",
+          "sha256": "0de1b27b75330656c28b8b990a6cb5786de34f0f608b130faf6e0035c46d74c1",
+          "query": "Gutenberg Bible",
+          "keywords": [
+            "Gutenberg Bible"
+          ],
+          "quality": 3,
+          "rank": 1
+        },
+        {
+          "id": "wm45434333",
+          "description": "Loc-gutenberg-bible.jpg",
+          "author": "David Ball",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Loc-gutenberg-bible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "url": "https://commons.wikimedia.org/?curid=45434333",
+          "provider": "Wikimedia Commons",
+          "width": 1376,
+          "height": 864,
+          "file": "83ab9790e03b32869c9ac18dfbb93f8743f2647367d6245c57b88cf737263be3.jpg",
+          "sha256": "83ab9790e03b32869c9ac18dfbb93f8743f2647367d6245c57b88cf737263be3",
+          "query": "Gutenberg Bible",
+          "keywords": [
+            "Gutenberg Bible"
+          ],
+          "quality": 3,
+          "rank": 2
+        },
+        {
+          "id": "wm58968346",
+          "description": "Gutenberg Bible at Yale.jpg",
+          "author": "Karl Thomas Moore",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Gutenberg_Bible_at_Yale.jpg/1920px-Gutenberg_Bible_at_Yale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=58968346",
+          "provider": "Wikimedia Commons",
+          "width": 1920,
+          "height": 1281,
+          "file": "cac7bf05b50651bb043d52a9b7e8de256069355e491061690e6624afe83b5ec5.jpg",
+          "sha256": "cac7bf05b50651bb043d52a9b7e8de256069355e491061690e6624afe83b5ec5",
+          "query": "Gutenberg Bible",
+          "keywords": [
+            "Gutenberg Bible"
+          ],
+          "quality": 3,
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chasing Light · 디자인 비교</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:3vw 4vw 5vw;max-width:2200px;background:#f1f2f4;color:#182437;font:15px/1.6 system-ui}h1{font:normal clamp(42px,5vw,84px)/1.1 'Times New Roman',serif;letter-spacing:-.04em;margin:10px 0 16px}small{letter-spacing:.18em}header{margin-bottom:36px}section{border-top:1px solid #b9c3cf;padding:18px 0 29px}h2{font-size:18px;margin:0 0 12px}div{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3vw}img{width:100%;display:block;margin-top:8px;box-shadow:0 3px 10px #18243718}a{color:#324b68;text-decoration:none;font-weight:550;font-size:13px}a:hover img{outline:2px solid #43618b}p{margin:14px 0 0} @media(max-width:850px){div{grid-template-columns:1fr;gap:22px}}
+</style>
+<header><small>ALPINE JOURNAL &nbsp; / &nbsp; VOL. 02</small><h1>Chasing Light</h1>
+기존 Alpine Journal과 산악 사진가의 촬영 노트를 비교합니다. 각 이미지를 클릭하면 1920 × 1080 원본을 열 수 있습니다.</header>
+<main></main>
+<script>
+const rows=[
+['표지','제목을 왼쪽 운해 위로 옮겼습니다. 밝은 하늘에 걸리던 권호는 오른쪽 아래로 내렸습니다.'],
+['새벽','사진을 왼쪽에 두고 오른쪽 글의 시작점을 맞췄습니다. 긴 제목은 130px로 조정했습니다.'],
+['산길','세 시점은 유지하고 행마다 시간, 장소, 촬영 내용을 나란히 배치했습니다.'],
+['호수','호수 반영이 보이도록 원본을 가로로 잘라 상단에 두고 아래에 제목과 두 줄의 글을 배치했습니다.'],
+['밤','상단의 은하수를 비워 두고 제목과 결말을 산 아래 중앙에 모았습니다.']]
+document.querySelector('main').innerHTML=rows.map(([name,note],i)=>'<section><h2>0'+(i+1)+'　'+name+'</h2><div>'+[['reference','기존 덱 · Chromium'],['browser','새 덱 · Chromium'],['pptx','새 덱 · LibreOffice']].map(([key,title])=>{
+const url='screenshots/'+key+'/'+(i+1)+'.png'
+return '<a href="'+url+'" target="_blank">'+title+'<img src="'+url+'" alt="'+name+' '+title+'"></a>'
+}).join('')+'</div><p>'+note+'</p></section>').join('')
+</script></html>

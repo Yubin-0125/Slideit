@@ -1,0 +1,351 @@
+{
+  "queries": [
+    {
+      "q": "deep sea anglerfish",
+      "count": 3,
+      "hit": false
+    },
+    {
+      "q": "deep sea floor",
+      "count": 1,
+      "hit": false
+    },
+    {
+      "q": "fangtooth fish",
+      "count": 3,
+      "hit": false
+    },
+    {
+      "q": "hydrothermal vent tubeworm",
+      "count": 3,
+      "hit": false
+    },
+    {
+      "q": "deep sea cucumber",
+      "count": 0,
+      "failed": true
+    },
+    {
+      "q": "deep sea anglerfish",
+      "count": 3,
+      "hit": true
+    },
+    {
+      "q": "deep sea cucumber",
+      "count": 3,
+      "hit": false
+    }
+  ],
+  "decisions": [
+    {
+      "page": 0,
+      "query": "deep sea anglerfish",
+      "message": "심해에는 어떤 생물이 살고 있을까?",
+      "choice": "wm762761",
+      "rationale": "심해 아귀 Melanocetus murrayi의 유인체와 큰 입이 선명한 학술 삽화로, 1번의 보존 표본보다 표지 주제를 잘 전달한다. 2번은 조형물이다.",
+      "candidates": [
+        {
+          "id": "wm762761",
+          "description": "Melanocetus murrayi (Murrays abyssal anglerfish).jpg",
+          "author": "R. Mintern",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Melanocetus_murrayi_%28Murrays_abyssal_anglerfish%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "url": "https://commons.wikimedia.org/?curid=762761",
+          "provider": "Wikimedia Commons",
+          "order": 3,
+          "width": 1483,
+          "height": 887,
+          "file": "63f8d50b6b193070afb2a3bda152e82b9e3269063be4c411e43583ae4109dc4d.jpg",
+          "sha256": "63f8d50b6b193070afb2a3bda152e82b9e3269063be4c411e43583ae4109dc4d",
+          "query": "deep sea anglerfish",
+          "keywords": [
+            "deep sea anglerfish"
+          ],
+          "quality": 3,
+          "rank": 1
+        },
+        {
+          "id": "wm29966764",
+          "description": "Prickly anglerfish.jpg",
+          "author": "Canley",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Prickly_anglerfish.jpg/1920px-Prickly_anglerfish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=29966764",
+          "provider": "Wikimedia Commons",
+          "order": 1,
+          "width": 1920,
+          "height": 1440,
+          "file": "f556cf065c1e6aca78d70c0f30bf2102dca11dda84c9ae789514ff8dceddebbf.jpg",
+          "sha256": "f556cf065c1e6aca78d70c0f30bf2102dca11dda84c9ae789514ff8dceddebbf",
+          "query": "deep sea anglerfish",
+          "keywords": [
+            "deep sea anglerfish"
+          ],
+          "quality": 3,
+          "rank": 2
+        },
+        {
+          "id": "wm28020830",
+          "description": "Burning Man 2013 Anglerfish! (9660401914).jpg",
+          "author": "Dan Rademacher from Oakland, CA, USA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Burning_Man_2013_Anglerfish%21_%289660401914%29.jpg/1920px-Burning_Man_2013_Anglerfish%21_%289660401914%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=28020830",
+          "provider": "Wikimedia Commons",
+          "order": 2,
+          "width": 1920,
+          "height": 1440,
+          "file": "9d78426aa630164dba1b2ed72c07a93f80f0946f687be1f3e3c8f30e6f98a37c.jpg",
+          "sha256": "9d78426aa630164dba1b2ed72c07a93f80f0946f687be1f3e3c8f30e6f98a37c",
+          "query": "deep sea anglerfish",
+          "keywords": [
+            "deep sea anglerfish"
+          ],
+          "quality": 3,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "query": "deep sea floor",
+      "message": "햇빛이 닿지 않는 바다",
+      "choice": "wm194157784",
+      "rationale": "어두운 심해 해저와 탐사 장비가 함께 보여 환경을 전달한다. 8번도 해저 사진이지만 관벌레가 중심이며, 4번은 항구의 연구선이다.",
+      "candidates": [
+        {
+          "id": "wm194157784",
+          "description": "Active hydrothermal vent- Mushroom (OOI 222).jpg",
+          "author": "Ocean Observatories Initiative",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Active_hydrothermal_vent-_Mushroom_%28OOI_222%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "url": "https://commons.wikimedia.org/?curid=194157784",
+          "provider": "Wikimedia Commons",
+          "order": 2,
+          "width": 1920,
+          "height": 1280,
+          "file": "9d0af9e89964ba2bd9e997bbb2038edef3045605eecdee50ffac38f2ff462ffe.jpg",
+          "sha256": "9d0af9e89964ba2bd9e997bbb2038edef3045605eecdee50ffac38f2ff462ffe",
+          "query": "hydrothermal vent tubeworm",
+          "keywords": [
+            "hydrothermal vent tubeworm"
+          ],
+          "quality": 3,
+          "rank": 1
+        },
+        {
+          "id": "wm86926663",
+          "description": "VonDamm Tubeworms.jpg",
+          "author": "Wünderbrot",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/VonDamm_Tubeworms.jpg/1920px-VonDamm_Tubeworms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=86926663",
+          "provider": "Wikimedia Commons",
+          "order": 1,
+          "width": 1920,
+          "height": 880,
+          "file": "d4692702d546ff5ad25c6259eccff188482b83abb6c4c5d15bb8ef09efb2aaff.jpg",
+          "sha256": "d4692702d546ff5ad25c6259eccff188482b83abb6c4c5d15bb8ef09efb2aaff",
+          "query": "hydrothermal vent tubeworm",
+          "keywords": [
+            "hydrothermal vent tubeworm"
+          ],
+          "quality": 3,
+          "rank": 2
+        },
+        {
+          "id": "wm160408904",
+          "description": "Deep-sea research vessel Pourquoi Pas? (Ifremer 00655-76753).jpg",
+          "author": "Frauke Klingelhoefer / Marc-André Gutscher",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Deep-sea_research_vessel_Pourquoi_Pas%3F_%28Ifremer_00655-76753%29.jpg/1920px-Deep-sea_research_vessel_Pourquoi_Pas%3F_%28Ifremer_00655-76753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=160408904",
+          "provider": "Wikimedia Commons",
+          "order": 5,
+          "width": 1920,
+          "height": 1440,
+          "file": "665116dc5869f693ba24211d2857f8f176a555ffdabd6d18c7313074d18ddca1.jpg",
+          "sha256": "665116dc5869f693ba24211d2857f8f176a555ffdabd6d18c7313074d18ddca1",
+          "query": "deep sea floor",
+          "keywords": [
+            "deep sea floor"
+          ],
+          "quality": 3,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "query": "deep sea anglerfish",
+      "message": "어둠 속 빛의 두 쓰임",
+      "choice": null,
+      "reason": "사진 검수 결과 적합한 후보 부족"
+    },
+    {
+      "page": 3,
+      "query": "fangtooth fish",
+      "message": "큰 입으로 잡는 한 끼",
+      "choice": "wm63614521",
+      "rationale": "큰 입과 날카로운 이빨이 보이는 실제 심해어 사진이다. 7번은 Anoplogaster cornuta의 X선으로 이빨 확인에 유용하지만 외형은 보여주지 않으며, 5번은 곰치다. 6번의 정확한 종은 사진만으로 확정하기 어렵다.",
+      "candidates": [
+        {
+          "id": "wm63614521",
+          "description": "Fis01058 (27889456610).jpg",
+          "author": "NOAA Photo Library",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Fis01058_%2827889456610%29.jpg/1920px-Fis01058_%2827889456610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=63614521",
+          "provider": "Wikimedia Commons",
+          "order": 3,
+          "width": 1920,
+          "height": 1440,
+          "file": "bb5324089767cefe3ba8f0fe5310e612999d3ac0178cfcdb424ac6635f183bcd.jpg",
+          "sha256": "bb5324089767cefe3ba8f0fe5310e612999d3ac0178cfcdb424ac6635f183bcd",
+          "query": "fangtooth fish",
+          "keywords": [
+            "fangtooth fish"
+          ],
+          "quality": 3,
+          "rank": 1
+        },
+        {
+          "id": "wm53171061",
+          "description": "Anoplogaster cornuta X-ray.jpg",
+          "author": "Sandra Raredon/Smithsonian Institution",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Anoplogaster_cornuta_X-ray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "url": "https://commons.wikimedia.org/?curid=53171061",
+          "provider": "Wikimedia Commons",
+          "order": 10,
+          "width": 1500,
+          "height": 812,
+          "file": "3189b1b51e5549250397aad31626409beba0f5b0d5bc3ba9ad71f4f381699d07.jpg",
+          "sha256": "3189b1b51e5549250397aad31626409beba0f5b0d5bc3ba9ad71f4f381699d07",
+          "query": "fangtooth fish",
+          "keywords": [
+            "fangtooth fish"
+          ],
+          "quality": 3,
+          "rank": 2
+        },
+        {
+          "id": "wm157556686",
+          "description": "Enchelycore anatina 356572317.jpg",
+          "author": "Ben Jobson",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Enchelycore_anatina_356572317.jpg/1920px-Enchelycore_anatina_356572317.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=157556686",
+          "provider": "Wikimedia Commons",
+          "order": 2,
+          "width": 1920,
+          "height": 1440,
+          "file": "0b7f40764f52baf30a4909cb3bd831249c085e8a5959136e5b6991f4896cee6b.jpg",
+          "sha256": "0b7f40764f52baf30a4909cb3bd831249c085e8a5959136e5b6991f4896cee6b",
+          "query": "fangtooth fish",
+          "keywords": [
+            "fangtooth fish"
+          ],
+          "quality": 3,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "query": "바다 눈 열수 분출공 세균",
+      "message": "심해 먹이의 두 가지 출처",
+      "choice": null,
+      "reason": "도식 또는 활자"
+    },
+    {
+      "page": 5,
+      "query": "hydrothermal vent tubeworm",
+      "message": "뜨거운 샘 곁의 군락",
+      "choice": "wm157098851",
+      "rationale": "Riftia pachyptila 관벌레 군락이 선명하게 보여 주제와 일치한다. 8번은 관벌레가 작고 어두우며, 9번은 탐사 장면이 중심이다.",
+      "candidates": [
+        {
+          "id": "wm157098851",
+          "description": "Ver tubicole géant (Riftia pachyptila) (Ifremer 00401-51211).jpg",
+          "author": "null",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ver_tubicole_g%C3%A9ant_%28Riftia_pachyptila%29_%28Ifremer_00401-51211%29.jpg/1920px-Ver_tubicole_g%C3%A9ant_%28Riftia_pachyptila%29_%28Ifremer_00401-51211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=157098851",
+          "provider": "Wikimedia Commons",
+          "order": 12,
+          "width": 1920,
+          "height": 1440,
+          "file": "bd9882cbd4a925dedd679ab882277288f268c73f7880766c450b429d8718664b.jpg",
+          "sha256": "bd9882cbd4a925dedd679ab882277288f268c73f7880766c450b429d8718664b",
+          "query": "hydrothermal vent tubeworm",
+          "keywords": [
+            "hydrothermal vent tubeworm"
+          ],
+          "quality": 3,
+          "rank": 1
+        },
+        {
+          "id": "wm86926663",
+          "description": "VonDamm Tubeworms.jpg",
+          "author": "Wünderbrot",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/VonDamm_Tubeworms.jpg/1920px-VonDamm_Tubeworms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=86926663",
+          "provider": "Wikimedia Commons",
+          "order": 1,
+          "width": 1920,
+          "height": 880,
+          "file": "d4692702d546ff5ad25c6259eccff188482b83abb6c4c5d15bb8ef09efb2aaff.jpg",
+          "sha256": "d4692702d546ff5ad25c6259eccff188482b83abb6c4c5d15bb8ef09efb2aaff",
+          "query": "hydrothermal vent tubeworm",
+          "keywords": [
+            "hydrothermal vent tubeworm"
+          ],
+          "quality": 3,
+          "rank": 2
+        },
+        {
+          "id": "wm194157784",
+          "description": "Active hydrothermal vent- Mushroom (OOI 222).jpg",
+          "author": "Ocean Observatories Initiative",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Active_hydrothermal_vent-_Mushroom_%28OOI_222%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "url": "https://commons.wikimedia.org/?curid=194157784",
+          "provider": "Wikimedia Commons",
+          "order": 2,
+          "width": 1920,
+          "height": 1280,
+          "file": "9d0af9e89964ba2bd9e997bbb2038edef3045605eecdee50ffac38f2ff462ffe.jpg",
+          "sha256": "9d0af9e89964ba2bd9e997bbb2038edef3045605eecdee50ffac38f2ff462ffe",
+          "query": "hydrothermal vent tubeworm",
+          "keywords": [
+            "hydrothermal vent tubeworm"
+          ],
+          "quality": 3,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "query": "deep sea cucumber",
+      "message": "해저의 흙을 먹는 해삼",
+      "choice": null,
+      "reason": "사진 검수 결과 적합한 후보 부족",
+      "fallback": "사진 대신 주요 항목 비교"
+    }
+  ]
+}

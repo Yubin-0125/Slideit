@@ -1,0 +1,263 @@
+{
+  "threshold": 0.97,
+  "planSha256": "9b184b5db1a079ce1588360485557c4b54fdc75ff811c2e73965ec4259915321",
+  "styleSha256": "68c36542e85ca966488f77e5bf825427e6063615ade966df636611d4dbf6626e",
+  "history": [
+    {
+      "id": "s1-1",
+      "region": 1,
+      "reference": 0.71115,
+      "flagged": false
+    },
+    {
+      "id": "s2-1",
+      "region": 2,
+      "reference": 0.99792,
+      "flagged": true
+    },
+    {
+      "id": "s3-1",
+      "region": 10,
+      "reference": 0.53904,
+      "flagged": false
+    },
+    {
+      "id": "s3-4",
+      "region": 3,
+      "reference": 0.86136,
+      "flagged": false
+    },
+    {
+      "id": "s5-2",
+      "region": 2,
+      "reference": 0.56986,
+      "flagged": false
+    }
+  ],
+  "decisions": [
+    {
+      "id": "s1-1",
+      "choice": "Zi0GmYPm88M.jpg",
+      "candidates": [
+        {
+          "id": "fdGTi4IcaJc.jpg",
+          "width": 1920,
+          "height": 1080,
+          "kind": "jpeg",
+          "region": 1,
+          "reference": 0.72398,
+          "previous": 0.58794,
+          "duplicates": [],
+          "rejected": []
+        },
+        {
+          "id": "Zi0GmYPm88M.jpg",
+          "width": 1920,
+          "height": 1080,
+          "kind": "jpeg",
+          "region": 2,
+          "reference": 0.72988,
+          "previous": 0.65961,
+          "duplicates": [],
+          "rejected": []
+        },
+        {
+          "id": "SUJu6bTIBhE.jpg",
+          "width": 1920,
+          "height": 1080,
+          "kind": "jpeg",
+          "region": 2,
+          "reference": 0.74678,
+          "previous": 0.57697,
+          "duplicates": [],
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "choice": "Y6hwl3U1oiU.jpg",
+      "candidates": [
+        {
+          "id": "NrDZJ9oWV_Y.jpg",
+          "width": 960,
+          "height": 1080,
+          "kind": "jpeg",
+          "region": 13,
+          "reference": 0.70405,
+          "previous": 0.67729,
+          "duplicates": [],
+          "rejected": []
+        },
+        {
+          "id": "HhPl2nm5mKg.jpg",
+          "width": 960,
+          "height": 1080,
+          "kind": "jpeg",
+          "region": 13,
+          "reference": 0.73986,
+          "previous": 0.7082,
+          "duplicates": [],
+          "rejected": [
+            "topic"
+          ]
+        },
+        {
+          "id": "Y6hwl3U1oiU.jpg",
+          "width": 960,
+          "height": 1080,
+          "kind": "jpeg",
+          "region": 13,
+          "reference": 0.76713,
+          "previous": 0.68768,
+          "duplicates": [],
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "s3-1",
+      "choice": "CxOPZszqCQ0.jpg",
+      "candidates": [
+        {
+          "id": "5sLNGV2EFRM.jpg",
+          "width": 960,
+          "height": 1080,
+          "kind": "jpeg",
+          "region": 2,
+          "reference": 0.71412,
+          "previous": 0.72846,
+          "duplicates": [],
+          "rejected": []
+        },
+        {
+          "id": "QJl_FJviaRA.jpg",
+          "width": 960,
+          "height": 1080,
+          "kind": "jpeg",
+          "region": 1,
+          "reference": 0.76752,
+          "previous": 0.71098,
+          "duplicates": [],
+          "rejected": []
+        },
+        {
+          "id": "CxOPZszqCQ0.jpg",
+          "width": 960,
+          "height": 1080,
+          "kind": "jpeg",
+          "region": 5,
+          "reference": 0.47376,
+          "previous": 0.48335,
+          "duplicates": [],
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "s3-4",
+      "choice": null,
+      "fallback": "typography",
+      "candidates": [
+        {
+          "id": "FNLlGqPhbgQ.jpg",
+          "width": 612,
+          "height": 486,
+          "kind": "jpeg",
+          "region": 10,
+          "reference": 0.29171,
+          "previous": 0.23895,
+          "duplicates": [],
+          "rejected": [
+            "decorative",
+            "topic",
+            "style",
+            "placement",
+            "consistency"
+          ]
+        },
+        {
+          "id": "J-uKXzGEbDA.jpg",
+          "width": 612,
+          "height": 486,
+          "kind": "jpeg",
+          "region": 5,
+          "reference": 0.58569,
+          "previous": 0.38821,
+          "duplicates": [],
+          "rejected": [
+            "decorative",
+            "topic"
+          ]
+        },
+        {
+          "id": "IlsN218WQEg.jpg",
+          "width": 612,
+          "height": 486,
+          "kind": "jpeg",
+          "region": 1,
+          "reference": 0.71579,
+          "previous": 0.50645,
+          "duplicates": [],
+          "rejected": [
+            "decorative",
+            "topic",
+            "style",
+            "placement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5-2",
+      "choice": "gcHFXsdcmJE.jpg",
+      "candidates": [
+        {
+          "id": "TEemXOpR3cQ.jpg",
+          "width": 962,
+          "height": 1804,
+          "kind": "jpeg",
+          "region": 13,
+          "reference": 0.79565,
+          "previous": 0.69877,
+          "duplicates": [],
+          "rejected": []
+        },
+        {
+          "id": "ml1IgjV8OvY.jpg",
+          "width": 962,
+          "height": 1804,
+          "kind": "jpeg",
+          "region": 2,
+          "reference": 0.76245,
+          "previous": 0.8245,
+          "duplicates": [],
+          "rejected": []
+        },
+        {
+          "id": "gcHFXsdcmJE.jpg",
+          "width": 962,
+          "height": 1804,
+          "kind": "jpeg",
+          "region": 2,
+          "reference": 0.70972,
+          "previous": 0.81329,
+          "duplicates": [],
+          "rejected": []
+        },
+        {
+          "id": "Cg60_WXjvC4.jpg",
+          "width": 962,
+          "height": 1804,
+          "kind": "jpeg",
+          "region": 2,
+          "reference": 0.72897,
+          "previous": 0.78184,
+          "duplicates": [],
+          "rejected": []
+        }
+      ]
+    }
+  ],
+  "deckSha256": "12a788a954651853c6e43c30d2abc29f984f7101bc65fcc5a5a6be64c6a1077b"
+}

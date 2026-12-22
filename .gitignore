@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.DS_Store
+.verify/
+
+.slideit/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local AI agent instructions
+AGENTS.md

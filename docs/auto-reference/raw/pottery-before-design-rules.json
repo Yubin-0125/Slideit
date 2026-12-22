@@ -1,0 +1,30 @@
+{
+  "mode": "creative",
+  "preset": "교육",
+  "audience": "도자기 제작 과정을 처음 배우는 청중",
+  "goal": "흙이 도자기가 되는 순서와 각 과정의 역할을 이해한다",
+  "palette": [
+    "#FFFBF2",
+    "#212854",
+    "#5041BF",
+    "#EBE7FF"
+  ],
+  "typography": "Apple SD Gothic Neo 128 / 84 / 46px",
+  "layout": [
+    "cover",
+    "statement",
+    "steps",
+    "comparison",
+    "statement"
+  ],
+  "margin": 132,
+  "density": 3,
+  "imagery": "구체적인 사물과 짧은 단계별 도해",
+  "messages": [
+    "도자기는 어떻게 만들어질까?",
+    "물레 위에서 빚는 그릇",
+    "흙이 그릇이 되는 순서",
+    "두 번 굽는 까닭",
+    "유약으로 완성한 찻잔"
+  ]
+}

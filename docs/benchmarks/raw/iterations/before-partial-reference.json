@@ -1,0 +1,255 @@
+{
+  "mode": "reference",
+  "startTime": "2026-12-21T04:17:30.648Z",
+  "calls": [
+    {
+      "promptBytes": 5148,
+      "attachments": 2,
+      "tools": {},
+      "usage": {
+        "input_tokens": 16152,
+        "cached_input_tokens": 9216,
+        "output_tokens": 4391,
+        "reasoning_output_tokens": 50
+      },
+      "responseBytes": 11792,
+      "ms": 82498.91
+    },
+    {
+      "promptBytes": 17467,
+      "attachments": 2,
+      "tools": {},
+      "usage": {
+        "input_tokens": 20611,
+        "cached_input_tokens": 9216,
+        "output_tokens": 4852,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 13060,
+      "ms": 91825.89
+    }
+  ],
+  "spans": [
+    {
+      "stage": "resolveInputs",
+      "atMs": 6.15,
+      "ms": 0.09
+    },
+    {
+      "stage": "prepareVisuals",
+      "atMs": 6.24,
+      "ms": 240.57
+    },
+    {
+      "stage": "codex",
+      "atMs": 247.47,
+      "ms": 82498.86
+    },
+    {
+      "stage": "parse",
+      "atMs": 82746.41,
+      "ms": 0.47
+    },
+    {
+      "stage": "resolveVisuals",
+      "atMs": 82749.2,
+      "ms": 291.05
+    },
+    {
+      "stage": "localRepair",
+      "atMs": 83045.6,
+      "ms": 0.54
+    },
+    {
+      "stage": "geometry",
+      "atMs": 83046.24,
+      "ms": 0.04
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 83046.3,
+      "ms": 187.75
+    },
+    {
+      "stage": "render",
+      "atMs": 83234.05,
+      "ms": 488.33
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 83722.39,
+      "ms": 0.16
+    },
+    {
+      "stage": "designReview",
+      "atMs": 83737.89,
+      "ms": 0.4
+    },
+    {
+      "stage": "codex",
+      "atMs": 83738.93,
+      "ms": 91825.81
+    },
+    {
+      "stage": "parse",
+      "atMs": 175564.91,
+      "ms": 0.9
+    },
+    {
+      "stage": "resolveVisuals",
+      "atMs": 175566.8,
+      "ms": 345.32
+    },
+    {
+      "stage": "localRepair",
+      "atMs": 175918.02,
+      "ms": 0.7
+    },
+    {
+      "stage": "geometry",
+      "atMs": 175918.76,
+      "ms": 0.16
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 175918.95,
+      "ms": 579.71
+    },
+    {
+      "stage": "render",
+      "atMs": 176498.66,
+      "ms": 525.54
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 177024.2,
+      "ms": 0.2
+    },
+    {
+      "stage": "designReview",
+      "atMs": 177045.78,
+      "ms": 0.51
+    },
+    {
+      "stage": "publish",
+      "atMs": 177046.32,
+      "ms": 19.52
+    }
+  ],
+  "passes": [
+    {
+      "repairs": [
+        {
+          "page": 1,
+          "action": "글자 대비 조정"
+        },
+        {
+          "page": 1,
+          "action": "글자 대비 조정"
+        },
+        {
+          "page": 2,
+          "action": "글자 대비 조정"
+        },
+        {
+          "page": 2,
+          "action": "글자 대비 조정"
+        },
+        {
+          "page": 2,
+          "action": "글자 대비 조정"
+        },
+        {
+          "page": 2,
+          "action": "글자 대비 조정"
+        },
+        {
+          "page": 3,
+          "action": "글자 대비 조정"
+        }
+      ],
+      "technical": 0,
+      "rendered": true,
+      "tightened": [],
+      "design": 2,
+      "revise": [
+        1,
+        4
+      ],
+      "flags": [
+        "시각 자료",
+        "시각 자료"
+      ]
+    },
+    {
+      "repairs": [
+        {
+          "page": 1,
+          "action": "글자 대비 조정"
+        },
+        {
+          "page": 1,
+          "action": "글자 대비 조정"
+        },
+        {
+          "page": 2,
+          "action": "글자 대비 조정"
+        },
+        {
+          "page": 2,
+          "action": "글자 대비 조정"
+        },
+        {
+          "page": 2,
+          "action": "글자 대비 조정"
+        },
+        {
+          "page": 2,
+          "action": "글자 대비 조정"
+        },
+        {
+          "page": 3,
+          "action": "글자 대비 조정"
+        },
+        {
+          "page": 4,
+          "action": "글자 대비 조정"
+        }
+      ],
+      "technical": 4,
+      "rendered": true,
+      "tightened": [
+        1
+      ],
+      "design": 2,
+      "revise": [
+        1
+      ],
+      "flags": [
+        "시각 자료",
+        "장식 과다"
+      ]
+    }
+  ],
+  "totalMs": 177072.48,
+  "callCount": 2,
+  "usage": {
+    "input_tokens": 36763,
+    "cached_input_tokens": 18432,
+    "output_tokens": 9243
+  },
+  "state": "completed",
+  "slug": "reference",
+  "requirements": {
+    "topic": "개미의 생활",
+    "details": "직접 생성",
+    "slideCount": 5,
+    "designNotes": "진하면서도 밝은 톤의 블루 컬러",
+    "references": [
+      {
+        "file": "references/01.png"
+      }
+    ]
+  },
+  "method": "Slideit Jobs.enqueue with Chromium and local dist. End to end including project and request file. Up to two concurrent benchmarks."
+}

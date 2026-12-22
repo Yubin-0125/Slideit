@@ -1,0 +1,30 @@
+{
+  "mode": "creative",
+  "preset": "에디토리얼",
+  "audience": "도시와 건축에 관심 있는 일반 시민",
+  "goal": "건축과 공간 배치가 도시의 풍경과 시민의 일상을 어떻게 바꾸는지 이해한다",
+  "palette": [
+    "#F7F3E9",
+    "#27221D",
+    "#A3381B",
+    "#E9DDCF"
+  ],
+  "typography": "Apple SD Gothic Neo 138 / 86 / 42px",
+  "layout": [
+    "cover-photo",
+    "spread",
+    "plate",
+    "aside",
+    "plate"
+  ],
+  "margin": 108,
+  "density": 3,
+  "imagery": "이미지와 본문을 비대칭으로 편집",
+  "messages": [
+    "도시를 바꾸는 건축",
+    "건물 사이에 놓인 광장",
+    "높이가 만드는 거리 풍경",
+    "녹지가 이어 주는 길",
+    "계단에서 만나는 움직임"
+  ]
+}

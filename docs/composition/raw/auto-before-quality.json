@@ -1,0 +1,196 @@
+{
+  "mode": "creative",
+  "preset": "자연 및 과학",
+  "issues": [
+    {
+      "page": 2,
+      "category": "화면 검수",
+      "message": "빛의 두 쓰임을 텍스트만으로 설명해 발광 생물의 행동이 바로 떠오르지 않는다. 먹이 유인과 탈출 방어를 보여 주는 작은 시각 자료를 추가한다."
+    },
+    {
+      "page": 6,
+      "category": "화면 검수",
+      "message": "해삼과 해저 퇴적물의 관계가 텍스트로만 제시되어 먹이 섭취 과정이 잘 드러나지 않는다. 해삼이 퇴적물을 삼키는 모습이나 간단한 과정 그림을 추가한다."
+    }
+  ],
+  "pages": [
+    {
+      "page": 0,
+      "form": "0.1.1:3.1.2:0:4",
+      "coverage": 0.67,
+      "characters": 37,
+      "images": 1,
+      "shapes": 0,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 1,
+      "form": "3.1.2:0.1.2:0:4",
+      "coverage": 0.69,
+      "characters": 44,
+      "images": 1,
+      "shapes": 0,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 2,
+      "form": "0.1.4::0:8",
+      "coverage": 0.62,
+      "characters": 81,
+      "images": 0,
+      "shapes": 0,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 3,
+      "form": "0.1.2:3.1.2:0:4",
+      "coverage": 0.74,
+      "characters": 48,
+      "images": 1,
+      "shapes": 0,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 4,
+      "form": "0.1.4::4:12",
+      "coverage": 0.7,
+      "characters": 87,
+      "images": 0,
+      "shapes": 0,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 5,
+      "form": "3.1.2:0.1.2:0:4",
+      "coverage": 0.72,
+      "characters": 46,
+      "images": 1,
+      "shapes": 0,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 6,
+      "form": "0.1.1::0:10",
+      "coverage": 0.6,
+      "characters": 86,
+      "images": 0,
+      "shapes": 0,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    }
+  ],
+  "revise": [
+    2,
+    6
+  ],
+  "autoReference": {
+    "title": "Dark Simple Traumatic Brain Injury",
+    "key": "specimen",
+    "source": "https://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659",
+    "reason": "빛이 부족한 심해와 생물의 구조 및 생존 원리를 어두운 화면에서 선명하게 보여 주기에 적합하다",
+    "typography": "암부 위 밝은 모노스페이스 레이블, 큰 백색 제목과 주황 숫자",
+    "pages": [
+      {
+        "id": "13-0",
+        "composition": "검은 배경 중앙에 피사체를 크게 놓고 위아래 제목과 작은 주석"
+      },
+      {
+        "id": "13-3",
+        "composition": "왼쪽 표본 확대 사진과 오른쪽 관찰 해설"
+      },
+      {
+        "id": "13-5",
+        "composition": "사진과 설명이 교차하는 관찰 그리드"
+      },
+      {
+        "id": "13-6",
+        "composition": "가운데 확대 자료와 가장자리의 짧은 번호 주석"
+      },
+      {
+        "id": "13-5",
+        "composition": "사진과 설명이 교차하는 관찰 그리드"
+      },
+      {
+        "id": "13-3",
+        "composition": "왼쪽 표본 확대 사진과 오른쪽 관찰 해설"
+      },
+      {
+        "id": "13-7",
+        "composition": "주황 번호와 연결선 아래 단계 해설을 균등 배치"
+      }
+    ]
+  },
+  "observation": "짙은 남색 배경과 주황색 강조를 일관되게 사용하고 사진과 설명을 교차 배치해 심해 생태라는 주제를 차분하게 전달한다.",
+  "credits": [
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\n\nMelanocetus murrayi (Murrays abyssal anglerfish).jpg\nR. Mintern\nhttps://commons.wikimedia.org/?curid=762761\nPublic domain\nhttps://creativecommons.org/publicdomain/mark/1.0/\nSlideit · resized or cropped for slide layout",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\n\nActive hydrothermal vent- Mushroom (OOI 222).jpg\nOcean Observatories Initiative\nhttps://commons.wikimedia.org/?curid=194157784\nPublic domain\nhttps://creativecommons.org/publicdomain/mark/1.0/\nSlideit · resized or cropped for slide layout",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\n\nFis01058 (27889456610).jpg\nNOAA Photo Library\nhttps://commons.wikimedia.org/?curid=63614521\nCC BY 2.0\nhttps://creativecommons.org/licenses/by/2.0\nSlideit · resized or cropped for slide layout",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed.\n\nVer tubicole géant (Riftia pachyptila) (Ifremer 00401-51211).jpg\nnull\nhttps://commons.wikimedia.org/?curid=157098851\nCC BY 4.0\nhttps://creativecommons.org/licenses/by/4.0\nSlideit · resized or cropped for slide layout",
+    "Design study adapted by Slideit · Dark Simple Traumatic Brain Injury — SlidesCarnival\nhttps://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\nOriginal layout, typography and media changed."
+  ],
+  "revision": "720943c2be4342dfca5c78b717d4facb308a39d077e4361593230fc375ba5d43"
+}

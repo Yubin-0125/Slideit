@@ -1,0 +1,920 @@
+{
+  "decisions": [
+    {
+      "page": 0,
+      "query": "개발자 모니터 코드 작업",
+      "message": "코드 리뷰를 잘하는 방법",
+      "choice": "fdGTi4IcaJc",
+      "rationale": "원본 4032×3024. 모니터 빛에 비친 옆얼굴과 손이 선명하고 개발 장면을 한눈에 알아볼 수 있다. 일치하는 시각 단서 코드, 개발자, 코드리뷰 실제 작업 화면과 구체적인 전후 비교",
+      "candidates": [
+        {
+          "id": "fdGTi4IcaJc",
+          "file": "fdGTi4IcaJc.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "프로그래밍",
+            "개발자",
+            "코딩",
+            "소프트웨어",
+            "디버깅",
+            "노트북",
+            "코드리뷰",
+            "programmer",
+            "software",
+            "programming",
+            "coding"
+          ],
+          "description": "원본 4032×3024. 모니터 빛에 비친 옆얼굴과 손이 선명하고 개발 장면을 한눈에 알아볼 수 있다.",
+          "author": "Abu Saeid",
+          "url": "https://unsplash.com/photos/a-man-sitting-in-front-of-three-computer-monitors-fdGTi4IcaJc",
+          "imageUrl": "https://images.unsplash.com/photo-1719400471588-575b23e27bd7?w=1920&h=1080&fit=crop&sat=-100&bri=-5&con=-14&q=94&fm=jpg",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "532b0255e52ab8794202de416b33284aeda9d62ba065e00aff6973e05c85b15e",
+          "width": 1920,
+          "height": 1080,
+          "quality": 4,
+          "focus": "right",
+          "tone": "dark",
+          "shot": 1,
+          "score": 87,
+          "scores": {
+            "relevance": 8,
+            "composition": 5,
+            "clarity": 5,
+            "aesthetics": 4,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "개발자",
+            "코드리뷰"
+          ]
+        },
+        {
+          "id": "Zi0GmYPm88M",
+          "file": "Zi0GmYPm88M.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "프로그래밍",
+            "개발자",
+            "코딩",
+            "소프트웨어",
+            "디버깅",
+            "노트북",
+            "코드리뷰",
+            "programmer",
+            "software",
+            "programming",
+            "coding"
+          ],
+          "description": "원본 4147×2765. 안경과 머리카락은 또렷하고 화면의 코드는 흐려서, 왼쪽에 흰 제목을 얹어도 시선이 분산되지 않는다.",
+          "author": "Compagnons (@sigmund)",
+          "url": "https://unsplash.com/photos/woman-working-on-a-laptop-with-code-on-screen-Zi0GmYPm88M",
+          "imageUrl": "https://images.unsplash.com/photo-1759884247381-d7222dd72dec?w=1920&h=1080&fit=crop&sat=-100&bri=-17&con=-12&q=94&fm=jpg",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "b1d0a68fee1cbe13e01cc1352b6da1b2ddc3baaf7e38f258b6f99c12e7489386",
+          "width": 1920,
+          "height": 1080,
+          "quality": 5,
+          "focus": "right",
+          "tone": "dark",
+          "shot": 2,
+          "score": 49,
+          "scores": {
+            "relevance": 8,
+            "composition": 5,
+            "clarity": 5,
+            "aesthetics": 5,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "개발자",
+            "코드리뷰"
+          ]
+        },
+        {
+          "id": "SUJu6bTIBhE",
+          "file": "SUJu6bTIBhE.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "프로그래밍",
+            "개발자",
+            "코딩",
+            "소프트웨어",
+            "디버깅",
+            "노트북",
+            "코드리뷰",
+            "programmer",
+            "software",
+            "programming",
+            "coding"
+          ],
+          "description": "원본 3072×4096. 안경을 쓴 인물의 시선과 실제 편집기가 연결돼 코드 검토를 표현하기 좋다.",
+          "author": "Faizi Sheikh",
+          "url": "https://unsplash.com/photos/a-man-sitting-in-front-of-a-laptop-computer-in-a-dark-room-SUJu6bTIBhE",
+          "imageUrl": "https://images.unsplash.com/photo-1724190168156-e93ba2bfd041?w=1920&h=1080&fit=crop&crop=focalpoint&fp-x=0.50&fp-y=0.508&sat=-100&bri=5&q=94&fm=jpg",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "905fc52dd8c78e03ebc030d80beb209c31b05c681d00e0037814db13421a14d0",
+          "width": 1920,
+          "height": 1080,
+          "quality": 4,
+          "focus": "right",
+          "tone": "dark",
+          "shot": 3,
+          "score": 47,
+          "scores": {
+            "relevance": 8,
+            "composition": 5,
+            "clarity": 5,
+            "aesthetics": 4,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "개발자",
+            "코드리뷰"
+          ]
+        },
+        {
+          "id": "CxOPZszqCQ0",
+          "file": "CxOPZszqCQ0.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "코딩",
+            "프로그래밍",
+            "디버깅",
+            "편집기",
+            "코드리뷰",
+            "소프트웨어",
+            "테스트",
+            "개발자",
+            "code",
+            "programming"
+          ],
+          "description": "커서와 줄 번호의 미세한 픽셀까지 드러난다.",
+          "author": "Harshit Katiyar",
+          "url": "https://unsplash.com/photos/computer-code-on-a-dark-screen-with-line-numbers-CxOPZszqCQ0",
+          "imageUrl": "https://images.unsplash.com/photo-1767817099805-d79e31fb968c?w=960&h=1080&fit=crop&sat=-100&q=92",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "5f516a42ab2a6580176c5a5ea36ccb65765a8689b7ffb68f4729520461698ff0",
+          "width": 960,
+          "height": 1080,
+          "quality": 5,
+          "focus": "center",
+          "tone": "dark",
+          "shot": 6,
+          "score": 46,
+          "scores": {
+            "relevance": 8,
+            "composition": 3,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "개발자",
+            "코드리뷰"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "query": "개발자 코드 편집기 검토",
+      "message": "변경의 목적부터 확인하기",
+      "choice": "SUJu6bTIBhE",
+      "rationale": "원본 3072×4096. 안경을 쓴 인물의 시선과 실제 편집기가 연결돼 코드 검토를 표현하기 좋다. 일치하는 시각 단서 코드, 개발자 실제 작업 화면과 구체적인 전후 비교",
+      "candidates": [
+        {
+          "id": "SUJu6bTIBhE",
+          "file": "SUJu6bTIBhE.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "프로그래밍",
+            "개발자",
+            "코딩",
+            "소프트웨어",
+            "디버깅",
+            "노트북",
+            "코드리뷰",
+            "programmer",
+            "software",
+            "programming",
+            "coding"
+          ],
+          "description": "원본 3072×4096. 안경을 쓴 인물의 시선과 실제 편집기가 연결돼 코드 검토를 표현하기 좋다.",
+          "author": "Faizi Sheikh",
+          "url": "https://unsplash.com/photos/a-man-sitting-in-front-of-a-laptop-computer-in-a-dark-room-SUJu6bTIBhE",
+          "imageUrl": "https://images.unsplash.com/photo-1724190168156-e93ba2bfd041?w=1920&h=1080&fit=crop&crop=focalpoint&fp-x=0.50&fp-y=0.508&sat=-100&bri=5&q=94&fm=jpg",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "905fc52dd8c78e03ebc030d80beb209c31b05c681d00e0037814db13421a14d0",
+          "width": 1920,
+          "height": 1080,
+          "quality": 4,
+          "focus": "right",
+          "tone": "dark",
+          "shot": 3,
+          "score": 83,
+          "scores": {
+            "relevance": 7,
+            "composition": 4,
+            "clarity": 5,
+            "aesthetics": 4,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "개발자"
+          ]
+        },
+        {
+          "id": "CxOPZszqCQ0",
+          "file": "CxOPZszqCQ0.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "코딩",
+            "프로그래밍",
+            "디버깅",
+            "편집기",
+            "코드리뷰",
+            "소프트웨어",
+            "테스트",
+            "개발자",
+            "code",
+            "programming"
+          ],
+          "description": "커서와 줄 번호의 미세한 픽셀까지 드러난다.",
+          "author": "Harshit Katiyar",
+          "url": "https://unsplash.com/photos/computer-code-on-a-dark-screen-with-line-numbers-CxOPZszqCQ0",
+          "imageUrl": "https://images.unsplash.com/photo-1767817099805-d79e31fb968c?w=960&h=1080&fit=crop&sat=-100&q=92",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "5f516a42ab2a6580176c5a5ea36ccb65765a8689b7ffb68f4729520461698ff0",
+          "width": 960,
+          "height": 1080,
+          "quality": 5,
+          "focus": "center",
+          "tone": "dark",
+          "shot": 6,
+          "score": 55,
+          "scores": {
+            "relevance": 11,
+            "composition": 3,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "편집기",
+            "개발자"
+          ]
+        },
+        {
+          "id": "5sLNGV2EFRM",
+          "file": "5sLNGV2EFRM.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "코딩",
+            "프로그래밍",
+            "디버깅",
+            "편집기",
+            "코드리뷰",
+            "소프트웨어",
+            "테스트",
+            "개발자",
+            "code",
+            "programming"
+          ],
+          "description": "편집기 전체와 파일 목록이 선명해 개발 환경은 분명하다.",
+          "author": "Harshit Katiyar",
+          "url": "https://unsplash.com/photos/computer-screen-displaying-lines-of-code-5sLNGV2EFRM",
+          "imageUrl": "https://images.unsplash.com/photo-1770734360042-676ef707d022?w=960&h=1080&fit=crop&sat=-100&q=92",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "68bdff0c4eec9cf835ae24194b6b58be39cf4850cddd3b3eb76f6e726b9e429c",
+          "width": 960,
+          "height": 1080,
+          "quality": 4,
+          "focus": "center",
+          "tone": "dark",
+          "shot": 4,
+          "score": 53,
+          "scores": {
+            "relevance": 11,
+            "composition": 3,
+            "clarity": 4,
+            "aesthetics": 4,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "편집기",
+            "개발자"
+          ]
+        },
+        {
+          "id": "QJl_FJviaRA",
+          "file": "QJl_FJviaRA.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "코딩",
+            "프로그래밍",
+            "디버깅",
+            "편집기",
+            "코드리뷰",
+            "소프트웨어",
+            "테스트",
+            "개발자",
+            "code",
+            "programming"
+          ],
+          "description": "기울어진 코드 줄이 프레임 안쪽으로 모인다.",
+          "author": "Lazar Stankovic",
+          "url": "https://unsplash.com/photos/programming-code-on-dark-screen-QJl_FJviaRA",
+          "imageUrl": "https://images.unsplash.com/photo-1791486531215-54a15bf1bc17?w=960&h=1080&fit=crop&sat=-100&q=92",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "9088911fb68969aa7380212d9fe50f8b23ce3ec34f0100b1adfc56a503e8f932",
+          "width": 960,
+          "height": 1080,
+          "quality": 4,
+          "focus": "center",
+          "tone": "dark",
+          "shot": 5,
+          "score": 53,
+          "scores": {
+            "relevance": 11,
+            "composition": 3,
+            "clarity": 4,
+            "aesthetics": 4,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "편집기",
+            "개발자"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "query": "코드 편집기 파일 목록",
+      "message": "리뷰에서 확인할 세 가지",
+      "choice": "5sLNGV2EFRM",
+      "rationale": "편집기 전체와 파일 목록이 선명해 개발 환경은 분명하다. 일치하는 시각 단서 코드, 편집기 실제 작업 화면과 구체적인 전후 비교",
+      "candidates": [
+        {
+          "id": "5sLNGV2EFRM",
+          "file": "5sLNGV2EFRM.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "코딩",
+            "프로그래밍",
+            "디버깅",
+            "편집기",
+            "코드리뷰",
+            "소프트웨어",
+            "테스트",
+            "개발자",
+            "code",
+            "programming"
+          ],
+          "description": "편집기 전체와 파일 목록이 선명해 개발 환경은 분명하다.",
+          "author": "Harshit Katiyar",
+          "url": "https://unsplash.com/photos/computer-screen-displaying-lines-of-code-5sLNGV2EFRM",
+          "imageUrl": "https://images.unsplash.com/photo-1770734360042-676ef707d022?w=960&h=1080&fit=crop&sat=-100&q=92",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "68bdff0c4eec9cf835ae24194b6b58be39cf4850cddd3b3eb76f6e726b9e429c",
+          "width": 960,
+          "height": 1080,
+          "quality": 4,
+          "focus": "center",
+          "tone": "dark",
+          "shot": 4,
+          "score": 80,
+          "scores": {
+            "relevance": 6,
+            "composition": 5,
+            "clarity": 4,
+            "aesthetics": 4,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "편집기"
+          ]
+        },
+        {
+          "id": "CxOPZszqCQ0",
+          "file": "CxOPZszqCQ0.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "코딩",
+            "프로그래밍",
+            "디버깅",
+            "편집기",
+            "코드리뷰",
+            "소프트웨어",
+            "테스트",
+            "개발자",
+            "code",
+            "programming"
+          ],
+          "description": "커서와 줄 번호의 미세한 픽셀까지 드러난다.",
+          "author": "Harshit Katiyar",
+          "url": "https://unsplash.com/photos/computer-code-on-a-dark-screen-with-line-numbers-CxOPZszqCQ0",
+          "imageUrl": "https://images.unsplash.com/photo-1767817099805-d79e31fb968c?w=960&h=1080&fit=crop&sat=-100&q=92",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "5f516a42ab2a6580176c5a5ea36ccb65765a8689b7ffb68f4729520461698ff0",
+          "width": 960,
+          "height": 1080,
+          "quality": 5,
+          "focus": "center",
+          "tone": "dark",
+          "shot": 6,
+          "score": 42,
+          "scores": {
+            "relevance": 6,
+            "composition": 5,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "편집기"
+          ]
+        },
+        {
+          "id": "QJl_FJviaRA",
+          "file": "QJl_FJviaRA.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "코딩",
+            "프로그래밍",
+            "디버깅",
+            "편집기",
+            "코드리뷰",
+            "소프트웨어",
+            "테스트",
+            "개발자",
+            "code",
+            "programming"
+          ],
+          "description": "기울어진 코드 줄이 프레임 안쪽으로 모인다.",
+          "author": "Lazar Stankovic",
+          "url": "https://unsplash.com/photos/programming-code-on-dark-screen-QJl_FJviaRA",
+          "imageUrl": "https://images.unsplash.com/photo-1791486531215-54a15bf1bc17?w=960&h=1080&fit=crop&sat=-100&q=92",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "9088911fb68969aa7380212d9fe50f8b23ce3ec34f0100b1adfc56a503e8f932",
+          "width": 960,
+          "height": 1080,
+          "quality": 4,
+          "focus": "center",
+          "tone": "dark",
+          "shot": 5,
+          "score": 40,
+          "scores": {
+            "relevance": 6,
+            "composition": 5,
+            "clarity": 4,
+            "aesthetics": 4,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "편집기"
+          ]
+        },
+        {
+          "id": "Zi0GmYPm88M",
+          "file": "Zi0GmYPm88M.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "프로그래밍",
+            "개발자",
+            "코딩",
+            "소프트웨어",
+            "디버깅",
+            "노트북",
+            "코드리뷰",
+            "programmer",
+            "software",
+            "programming",
+            "coding"
+          ],
+          "description": "원본 4147×2765. 안경과 머리카락은 또렷하고 화면의 코드는 흐려서, 왼쪽에 흰 제목을 얹어도 시선이 분산되지 않는다.",
+          "author": "Compagnons (@sigmund)",
+          "url": "https://unsplash.com/photos/woman-working-on-a-laptop-with-code-on-screen-Zi0GmYPm88M",
+          "imageUrl": "https://images.unsplash.com/photo-1759884247381-d7222dd72dec?w=1920&h=1080&fit=crop&sat=-100&bri=-17&con=-12&q=94&fm=jpg",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "b1d0a68fee1cbe13e01cc1352b6da1b2ddc3baaf7e38f258b6f99c12e7489386",
+          "width": 1920,
+          "height": 1080,
+          "quality": 5,
+          "focus": "right",
+          "tone": "dark",
+          "shot": 2,
+          "score": 33,
+          "scores": {
+            "relevance": 3,
+            "composition": 4,
+            "clarity": 5,
+            "aesthetics": 5,
+            "tone": 5
+          },
+          "tags": [
+            "코드"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "query": "개발자 안경 모니터 코드",
+      "message": "판단보다 근거를 전하기",
+      "choice": "Zi0GmYPm88M",
+      "rationale": "원본 4147×2765. 안경과 머리카락은 또렷하고 화면의 코드는 흐려서, 왼쪽에 흰 제목을 얹어도 시선이 분산되지 않는다. 일치하는 시각 단서 코드, 개발자 실제 작업 화면과 구체적인 전후 비교",
+      "candidates": [
+        {
+          "id": "Zi0GmYPm88M",
+          "file": "Zi0GmYPm88M.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "프로그래밍",
+            "개발자",
+            "코딩",
+            "소프트웨어",
+            "디버깅",
+            "노트북",
+            "코드리뷰",
+            "programmer",
+            "software",
+            "programming",
+            "coding"
+          ],
+          "description": "원본 4147×2765. 안경과 머리카락은 또렷하고 화면의 코드는 흐려서, 왼쪽에 흰 제목을 얹어도 시선이 분산되지 않는다.",
+          "author": "Compagnons (@sigmund)",
+          "url": "https://unsplash.com/photos/woman-working-on-a-laptop-with-code-on-screen-Zi0GmYPm88M",
+          "imageUrl": "https://images.unsplash.com/photo-1759884247381-d7222dd72dec?w=1920&h=1080&fit=crop&sat=-100&bri=-17&con=-12&q=94&fm=jpg",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "b1d0a68fee1cbe13e01cc1352b6da1b2ddc3baaf7e38f258b6f99c12e7489386",
+          "width": 1920,
+          "height": 1080,
+          "quality": 5,
+          "focus": "right",
+          "tone": "dark",
+          "shot": 2,
+          "score": 84,
+          "scores": {
+            "relevance": 7,
+            "composition": 3,
+            "clarity": 5,
+            "aesthetics": 5,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "개발자"
+          ]
+        },
+        {
+          "id": "CxOPZszqCQ0",
+          "file": "CxOPZszqCQ0.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "코딩",
+            "프로그래밍",
+            "디버깅",
+            "편집기",
+            "코드리뷰",
+            "소프트웨어",
+            "테스트",
+            "개발자",
+            "code",
+            "programming"
+          ],
+          "description": "커서와 줄 번호의 미세한 픽셀까지 드러난다.",
+          "author": "Harshit Katiyar",
+          "url": "https://unsplash.com/photos/computer-code-on-a-dark-screen-with-line-numbers-CxOPZszqCQ0",
+          "imageUrl": "https://images.unsplash.com/photo-1767817099805-d79e31fb968c?w=960&h=1080&fit=crop&sat=-100&q=92",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "5f516a42ab2a6580176c5a5ea36ccb65765a8689b7ffb68f4729520461698ff0",
+          "width": 960,
+          "height": 1080,
+          "quality": 5,
+          "focus": "center",
+          "tone": "dark",
+          "shot": 6,
+          "score": 45,
+          "scores": {
+            "relevance": 7,
+            "composition": 5,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "개발자"
+          ]
+        },
+        {
+          "id": "5sLNGV2EFRM",
+          "file": "5sLNGV2EFRM.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "코딩",
+            "프로그래밍",
+            "디버깅",
+            "편집기",
+            "코드리뷰",
+            "소프트웨어",
+            "테스트",
+            "개발자",
+            "code",
+            "programming"
+          ],
+          "description": "편집기 전체와 파일 목록이 선명해 개발 환경은 분명하다.",
+          "author": "Harshit Katiyar",
+          "url": "https://unsplash.com/photos/computer-screen-displaying-lines-of-code-5sLNGV2EFRM",
+          "imageUrl": "https://images.unsplash.com/photo-1770734360042-676ef707d022?w=960&h=1080&fit=crop&sat=-100&q=92",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "68bdff0c4eec9cf835ae24194b6b58be39cf4850cddd3b3eb76f6e726b9e429c",
+          "width": 960,
+          "height": 1080,
+          "quality": 4,
+          "focus": "center",
+          "tone": "dark",
+          "shot": 4,
+          "score": 43,
+          "scores": {
+            "relevance": 7,
+            "composition": 5,
+            "clarity": 4,
+            "aesthetics": 4,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "개발자"
+          ]
+        },
+        {
+          "id": "QJl_FJviaRA",
+          "file": "QJl_FJviaRA.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "코딩",
+            "프로그래밍",
+            "디버깅",
+            "편집기",
+            "코드리뷰",
+            "소프트웨어",
+            "테스트",
+            "개발자",
+            "code",
+            "programming"
+          ],
+          "description": "기울어진 코드 줄이 프레임 안쪽으로 모인다.",
+          "author": "Lazar Stankovic",
+          "url": "https://unsplash.com/photos/programming-code-on-dark-screen-QJl_FJviaRA",
+          "imageUrl": "https://images.unsplash.com/photo-1791486531215-54a15bf1bc17?w=960&h=1080&fit=crop&sat=-100&q=92",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "9088911fb68969aa7380212d9fe50f8b23ce3ec34f0100b1adfc56a503e8f932",
+          "width": 960,
+          "height": 1080,
+          "quality": 4,
+          "focus": "center",
+          "tone": "dark",
+          "shot": 5,
+          "score": 43,
+          "scores": {
+            "relevance": 7,
+            "composition": 5,
+            "clarity": 4,
+            "aesthetics": 4,
+            "tone": 5
+          },
+          "tags": [
+            "코드",
+            "개발자"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "query": "코드 조건문 커서 줄 번호",
+      "message": "경계 사례를 함께 살피기",
+      "choice": "CxOPZszqCQ0",
+      "rationale": "커서와 줄 번호의 미세한 픽셀까지 드러난다. 일치하는 시각 단서 코드 실제 작업 화면과 구체적인 전후 비교",
+      "candidates": [
+        {
+          "id": "CxOPZszqCQ0",
+          "file": "CxOPZszqCQ0.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "코딩",
+            "프로그래밍",
+            "디버깅",
+            "편집기",
+            "코드리뷰",
+            "소프트웨어",
+            "테스트",
+            "개발자",
+            "code",
+            "programming"
+          ],
+          "description": "커서와 줄 번호의 미세한 픽셀까지 드러난다.",
+          "author": "Harshit Katiyar",
+          "url": "https://unsplash.com/photos/computer-code-on-a-dark-screen-with-line-numbers-CxOPZszqCQ0",
+          "imageUrl": "https://images.unsplash.com/photo-1767817099805-d79e31fb968c?w=960&h=1080&fit=crop&sat=-100&q=92",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "5f516a42ab2a6580176c5a5ea36ccb65765a8689b7ffb68f4729520461698ff0",
+          "width": 960,
+          "height": 1080,
+          "quality": 5,
+          "focus": "center",
+          "tone": "dark",
+          "shot": 6,
+          "score": 71,
+          "scores": {
+            "relevance": 3,
+            "composition": 3,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 5
+          },
+          "tags": [
+            "코드"
+          ]
+        },
+        {
+          "id": "Zi0GmYPm88M",
+          "file": "Zi0GmYPm88M.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "프로그래밍",
+            "개발자",
+            "코딩",
+            "소프트웨어",
+            "디버깅",
+            "노트북",
+            "코드리뷰",
+            "programmer",
+            "software",
+            "programming",
+            "coding"
+          ],
+          "description": "원본 4147×2765. 안경과 머리카락은 또렷하고 화면의 코드는 흐려서, 왼쪽에 흰 제목을 얹어도 시선이 분산되지 않는다.",
+          "author": "Compagnons (@sigmund)",
+          "url": "https://unsplash.com/photos/woman-working-on-a-laptop-with-code-on-screen-Zi0GmYPm88M",
+          "imageUrl": "https://images.unsplash.com/photo-1759884247381-d7222dd72dec?w=1920&h=1080&fit=crop&sat=-100&bri=-17&con=-12&q=94&fm=jpg",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "b1d0a68fee1cbe13e01cc1352b6da1b2ddc3baaf7e38f258b6f99c12e7489386",
+          "width": 1920,
+          "height": 1080,
+          "quality": 5,
+          "focus": "right",
+          "tone": "dark",
+          "shot": 2,
+          "score": 34,
+          "scores": {
+            "relevance": 3,
+            "composition": 5,
+            "clarity": 5,
+            "aesthetics": 5,
+            "tone": 5
+          },
+          "tags": [
+            "코드"
+          ]
+        },
+        {
+          "id": "fdGTi4IcaJc",
+          "file": "fdGTi4IcaJc.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "프로그래밍",
+            "개발자",
+            "코딩",
+            "소프트웨어",
+            "디버깅",
+            "노트북",
+            "코드리뷰",
+            "programmer",
+            "software",
+            "programming",
+            "coding"
+          ],
+          "description": "원본 4032×3024. 모니터 빛에 비친 옆얼굴과 손이 선명하고 개발 장면을 한눈에 알아볼 수 있다.",
+          "author": "Abu Saeid",
+          "url": "https://unsplash.com/photos/a-man-sitting-in-front-of-three-computer-monitors-fdGTi4IcaJc",
+          "imageUrl": "https://images.unsplash.com/photo-1719400471588-575b23e27bd7?w=1920&h=1080&fit=crop&sat=-100&bri=-5&con=-14&q=94&fm=jpg",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "532b0255e52ab8794202de416b33284aeda9d62ba065e00aff6973e05c85b15e",
+          "width": 1920,
+          "height": 1080,
+          "quality": 4,
+          "focus": "right",
+          "tone": "dark",
+          "shot": 1,
+          "score": 32,
+          "scores": {
+            "relevance": 3,
+            "composition": 5,
+            "clarity": 5,
+            "aesthetics": 4,
+            "tone": 5
+          },
+          "tags": [
+            "코드"
+          ]
+        },
+        {
+          "id": "SUJu6bTIBhE",
+          "file": "SUJu6bTIBhE.jpg",
+          "topic": "development",
+          "keywords": [
+            "코드",
+            "프로그래밍",
+            "개발자",
+            "코딩",
+            "소프트웨어",
+            "디버깅",
+            "노트북",
+            "코드리뷰",
+            "programmer",
+            "software",
+            "programming",
+            "coding"
+          ],
+          "description": "원본 3072×4096. 안경을 쓴 인물의 시선과 실제 편집기가 연결돼 코드 검토를 표현하기 좋다.",
+          "author": "Faizi Sheikh",
+          "url": "https://unsplash.com/photos/a-man-sitting-in-front-of-a-laptop-computer-in-a-dark-room-SUJu6bTIBhE",
+          "imageUrl": "https://images.unsplash.com/photo-1724190168156-e93ba2bfd041?w=1920&h=1080&fit=crop&crop=focalpoint&fp-x=0.50&fp-y=0.508&sat=-100&bri=5&q=94&fm=jpg",
+          "licenseUrl": "https://unsplash.com/license",
+          "license": "Unsplash License",
+          "sha256": "905fc52dd8c78e03ebc030d80beb209c31b05c681d00e0037814db13421a14d0",
+          "width": 1920,
+          "height": 1080,
+          "quality": 4,
+          "focus": "right",
+          "tone": "dark",
+          "shot": 3,
+          "score": 32,
+          "scores": {
+            "relevance": 3,
+            "composition": 5,
+            "clarity": 5,
+            "aesthetics": 4,
+            "tone": 5
+          },
+          "tags": [
+            "코드"
+          ]
+        }
+      ]
+    }
+  ]
+}

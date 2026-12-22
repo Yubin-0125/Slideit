@@ -1,0 +1,193 @@
+{
+  "mode": "creative",
+  "startTime": "2026-12-21T06:25:48.563Z",
+  "calls": [
+    {
+      "role": "plan",
+      "promptBytes": 3189,
+      "attachments": 0,
+      "tools": {},
+      "usage": {
+        "input_tokens": 7820,
+        "cached_input_tokens": 4864,
+        "output_tokens": 492,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 1845,
+      "ms": 13048.82
+    },
+    {
+      "role": "curation",
+      "promptBytes": 2573,
+      "attachments": 1,
+      "tools": {},
+      "usage": {
+        "input_tokens": 10880,
+        "cached_input_tokens": 4992,
+        "output_tokens": 419,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 966,
+      "ms": 14158.72
+    },
+    {
+      "role": "review",
+      "promptBytes": 1559,
+      "attachments": 1,
+      "tools": {},
+      "usage": {
+        "input_tokens": 8708,
+        "cached_input_tokens": 4864,
+        "output_tokens": 45,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 142,
+      "ms": 5755.54
+    }
+  ],
+  "spans": [
+    {
+      "stage": "resolveInputs",
+      "atMs": 1.34,
+      "ms": 0.06
+    },
+    {
+      "stage": "prepareVisuals",
+      "atMs": 1.63,
+      "ms": 0.09
+    },
+    {
+      "stage": "codex",
+      "atMs": 2.82,
+      "ms": 13048.8
+    },
+    {
+      "stage": "parse",
+      "atMs": 13051.65,
+      "ms": 0.13
+    },
+    {
+      "stage": "commons",
+      "atMs": 13054.81,
+      "ms": 5654.99
+    },
+    {
+      "stage": "metadataFilter",
+      "atMs": 18709.84,
+      "ms": 0.23
+    },
+    {
+      "stage": "codex",
+      "atMs": 18954.85,
+      "ms": 14158.55
+    },
+    {
+      "stage": "curation",
+      "atMs": 18712.21,
+      "ms": 14402.79
+    },
+    {
+      "stage": "layout",
+      "atMs": 33115.88,
+      "ms": 187.65
+    },
+    {
+      "stage": "localRepair",
+      "atMs": 33306.18,
+      "ms": 0.79
+    },
+    {
+      "stage": "geometry",
+      "atMs": 33307.11,
+      "ms": 0.06
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 33307.22,
+      "ms": 243.57
+    },
+    {
+      "stage": "render",
+      "atMs": 33550.8,
+      "ms": 1026.85
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 34577.65,
+      "ms": 0.16
+    },
+    {
+      "stage": "designReview",
+      "atMs": 34596.14,
+      "ms": 1.2
+    },
+    {
+      "stage": "codex",
+      "atMs": 34795.74,
+      "ms": 5755.54
+    },
+    {
+      "stage": "visualReview",
+      "atMs": 34598.41,
+      "ms": 5953.06
+    },
+    {
+      "stage": "saveAssets",
+      "atMs": 40551.5,
+      "ms": 2.26
+    },
+    {
+      "stage": "publish",
+      "atMs": 40553.78,
+      "ms": 28.86
+    }
+  ],
+  "passes": [
+    {
+      "searches": [
+        {
+          "count": 4,
+          "hit": false
+        },
+        {
+          "count": 4,
+          "hit": false
+        },
+        {
+          "count": 0,
+          "failed": true
+        },
+        {
+          "count": 4,
+          "hit": false
+        },
+        {
+          "count": 4,
+          "hit": false
+        }
+      ],
+      "beforeFilter": 16,
+      "candidates": 16,
+      "repairs": [],
+      "technical": 0,
+      "rendered": true,
+      "tightened": [],
+      "design": 0,
+      "revise": [],
+      "flags": [],
+      "proposed": 0,
+      "finalDesign": 0
+    }
+  ],
+  "photoCacheHits": 0,
+  "candidates": 16,
+  "selectedPass": 1,
+  "totalMs": 40582.66,
+  "callCount": 3,
+  "usage": {
+    "input_tokens": 27408,
+    "cached_input_tokens": 14720,
+    "output_tokens": 956
+  },
+  "state": "completed"
+}

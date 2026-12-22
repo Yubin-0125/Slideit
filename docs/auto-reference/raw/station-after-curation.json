@@ -1,0 +1,197 @@
+{
+  "queries": [
+    {
+      "q": "railway station",
+      "count": 3,
+      "hit": false
+    },
+    {
+      "q": "St Pancras station",
+      "count": 3,
+      "hit": false
+    },
+    {
+      "q": "High Line",
+      "count": 0,
+      "failed": true
+    },
+    {
+      "q": "railway station shops",
+      "count": 0,
+      "failed": true
+    },
+    {
+      "q": "High Line",
+      "count": 0,
+      "failed": true
+    }
+  ],
+  "decisions": [
+    {
+      "page": 0,
+      "query": "railway station",
+      "message": "기차역은 도시를 어떻게 바꿨을까?",
+      "choice": "wm18413522",
+      "rationale": "승강장과 기다리는 승객이 기차역이라는 주제를 보여 준다. 8번보다 사람들의 이동을 암시하는 구도가 생생하고, 11번보다 역의 분위기가 선명하다.",
+      "candidates": [
+        {
+          "id": "wm18413522",
+          "description": "Railway station Kreiensen 1963.JPG",
+          "author": "Michael Gäbler",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Railway_station_Kreiensen_1963.JPG/1920px-Railway_station_Kreiensen_1963.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=18413522",
+          "provider": "Wikimedia Commons",
+          "order": 1,
+          "width": 1920,
+          "height": 1164,
+          "file": "ae7c9087e69f054dbdf1772d6e1f85981b142c7d8f956f8b9b2e48140836fb50.jpg",
+          "sha256": "ae7c9087e69f054dbdf1772d6e1f85981b142c7d8f956f8b9b2e48140836fb50",
+          "query": "railway station",
+          "keywords": [
+            "railway station"
+          ],
+          "quality": 3,
+          "rank": 1
+        },
+        {
+          "id": "wm146757804",
+          "description": "Railway station serving village of Targaon, Maharashtra 4.jpg",
+          "author": "Contributers2020",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Railway_station_serving_village_of_Targaon%2C_Maharashtra_4.jpg/1920px-Railway_station_serving_village_of_Targaon%2C_Maharashtra_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=146757804",
+          "provider": "Wikimedia Commons",
+          "order": 2,
+          "width": 1920,
+          "height": 1440,
+          "file": "14d3954adc58bf518149a9ce86bb77dae70ede36aac45d592f3517f68e537e81.jpg",
+          "sha256": "14d3954adc58bf518149a9ce86bb77dae70ede36aac45d592f3517f68e537e81",
+          "query": "railway station",
+          "keywords": [
+            "railway station"
+          ],
+          "quality": 3,
+          "rank": 2
+        },
+        {
+          "id": "wm12515001",
+          "description": "St Pancras railway station MMB 60.jpg",
+          "author": "mattbuck ( category )",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/St_Pancras_railway_station_MMB_60.jpg/1920px-St_Pancras_railway_station_MMB_60.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=12515001",
+          "provider": "Wikimedia Commons",
+          "order": 2,
+          "width": 1920,
+          "height": 1248,
+          "file": "6322295304ac6bfc5e2324f51a238edc5a6bb8ce73ee80e6f58248637e9238f2.jpg",
+          "sha256": "6322295304ac6bfc5e2324f51a238edc5a6bb8ce73ee80e6f58248637e9238f2",
+          "query": "St Pancras station",
+          "keywords": [
+            "St Pancras station"
+          ],
+          "quality": 3,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "query": "St Pancras station",
+      "message": "도시의 새 관문이 된 역",
+      "choice": "wm20388714",
+      "rationale": "세인트판크라스역의 붉은 벽돌 외관과 역 앞 거리의 사람들이 함께 보여 장소와 주장에 가장 잘 맞는다. 11번과 12번은 선로가 중심이라 역 앞 풍경을 보여 주기 어렵다.",
+      "candidates": [
+        {
+          "id": "wm20388714",
+          "description": "St Pancras Railway Station 2012-06-23.jpg",
+          "author": "Colin",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/St_Pancras_Railway_Station_2012-06-23.jpg/1920px-St_Pancras_Railway_Station_2012-06-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=20388714",
+          "provider": "Wikimedia Commons",
+          "order": 1,
+          "width": 1920,
+          "height": 1619,
+          "file": "40c7070e530541341b92066e3073f0f3062b7ba9e8ffe548ad3849d829cea94a.jpg",
+          "sha256": "40c7070e530541341b92066e3073f0f3062b7ba9e8ffe548ad3849d829cea94a",
+          "query": "St Pancras station",
+          "keywords": [
+            "St Pancras station"
+          ],
+          "quality": 3,
+          "rank": 1
+        },
+        {
+          "id": "wm12515001",
+          "description": "St Pancras railway station MMB 60.jpg",
+          "author": "mattbuck ( category )",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/St_Pancras_railway_station_MMB_60.jpg/1920px-St_Pancras_railway_station_MMB_60.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=12515001",
+          "provider": "Wikimedia Commons",
+          "order": 2,
+          "width": 1920,
+          "height": 1248,
+          "file": "6322295304ac6bfc5e2324f51a238edc5a6bb8ce73ee80e6f58248637e9238f2.jpg",
+          "sha256": "6322295304ac6bfc5e2324f51a238edc5a6bb8ce73ee80e6f58248637e9238f2",
+          "query": "St Pancras station",
+          "keywords": [
+            "St Pancras station"
+          ],
+          "quality": 3,
+          "rank": 2
+        },
+        {
+          "id": "wm25746316",
+          "description": "St Pancras railway station MMB H0.jpg",
+          "author": "mattbuck ( category )",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/St_Pancras_railway_station_MMB_H0.jpg/1920px-St_Pancras_railway_station_MMB_H0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=25746316",
+          "provider": "Wikimedia Commons",
+          "order": 3,
+          "width": 1920,
+          "height": 1147,
+          "file": "f5c2bb141b53c869962f2f4ae87b4205cd1a0e8f2434b446d73cb4bf39b4dc5c.jpg",
+          "sha256": "f5c2bb141b53c869962f2f4ae87b4205cd1a0e8f2434b446d73cb4bf39b4dc5c",
+          "query": "St Pancras station",
+          "keywords": [
+            "St Pancras station"
+          ],
+          "quality": 3,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "query": "railway station shops",
+      "message": "역 앞에 모여든 상점들",
+      "choice": null,
+      "reason": "사진 검수 결과 적합한 후보 부족"
+    },
+    {
+      "page": 3,
+      "query": "기차역 철도 선로 육교",
+      "message": "철길이 나눈 도시의 이동",
+      "choice": null,
+      "reason": "도식 또는 활자"
+    },
+    {
+      "page": 4,
+      "query": "High Line",
+      "message": "옛 고가 철로의 변신",
+      "choice": null,
+      "reason": "사진 검수 결과 적합한 후보 부족",
+      "fallback": "사진 대신 주요 항목 비교"
+    }
+  ]
+}

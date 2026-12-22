@@ -1,0 +1,32 @@
+{
+  "name": "slideit",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node --experimental-strip-types server/index.mjs --dev",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "curate": "node --experimental-strip-types scripts/curate.mjs",
+    "curate:review": "node scripts/curation-report.mjs",
+    "start": "node --experimental-strip-types server/index.mjs",
+    "test:demo": "npm run build && node --experimental-strip-types tests/demo.mjs"
+  },
+  "dependencies": {
+    "image-size": "2.4.0",
+    "pptxgenjs": "4.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "overrides": {
+    "image-size": "2.4.0"
+  }
+}

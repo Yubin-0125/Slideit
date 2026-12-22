@@ -1,0 +1,102 @@
+{
+  "slug": "code",
+  "requirements": {
+    "topic": "코드 리뷰를 잘하는 방법",
+    "details": "",
+    "designNotes": "",
+    "slideCount": 5,
+    "references": []
+  },
+  "method": "Legacy Slideit Jobs.enqueue, CLI --sandbox read-only, up to two isolated projects in parallel, Chromium against local dist",
+  "startTime": "2026-12-21T04:09:19.255Z",
+  "totalMs": 84219.25,
+  "state": "completed",
+  "callCount": 1,
+  "usage": {
+    "input_tokens": 16044,
+    "cached_input_tokens": 8960,
+    "output_tokens": 4358
+  },
+  "calls": [
+    {
+      "promptBytes": 6852,
+      "attachments": 1,
+      "items": {
+        "agent_message": 1
+      },
+      "usage": {
+        "input_tokens": 16044,
+        "cached_input_tokens": 8960,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4358,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 16311,
+      "ms": 83007.17
+    }
+  ],
+  "spans": [
+    {
+      "stage": "initialize",
+      "ms": 1.51
+    },
+    {
+      "stage": "resolveInputs",
+      "ms": 1.07
+    },
+    {
+      "stage": "prepareVisuals",
+      "ms": 556.22
+    },
+    {
+      "stage": "promptSetup",
+      "ms": 3.2
+    },
+    {
+      "stage": "codex",
+      "ms": 83007.87
+    },
+    {
+      "stage": "parse",
+      "ms": 3.7
+    },
+    {
+      "stage": "resolveVisuals",
+      "ms": 0.34
+    },
+    {
+      "stage": "validate",
+      "ms": 1.42
+    },
+    {
+      "stage": "prepareAudit",
+      "ms": 1.74
+    },
+    {
+      "stage": "geometry",
+      "ms": 0.26
+    },
+    {
+      "stage": "browserStart",
+      "ms": 432.31
+    },
+    {
+      "stage": "render",
+      "ms": 189.25
+    },
+    {
+      "stage": "technicalReview",
+      "ms": 0.03
+    },
+    {
+      "stage": "auditEnd",
+      "ms": 18.78,
+      "rendered": true,
+      "issues": 0
+    },
+    {
+      "stage": "publish",
+      "ms": 1.53
+    }
+  ]
+}

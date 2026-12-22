@@ -1,0 +1,43 @@
+{
+  "mode": "creative",
+  "startTime": "2026-12-21T05:48:40.920Z",
+  "calls": [
+    {
+      "promptBytes": 3230,
+      "attachments": 1,
+      "tools": {},
+      "usage": {
+        "input_tokens": 14112,
+        "cached_input_tokens": 9600,
+        "output_tokens": 15,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 12,
+      "ms": 5999.85
+    }
+  ],
+  "spans": [
+    {
+      "stage": "commons",
+      "atMs": 0.88,
+      "ms": 4513.67
+    },
+    {
+      "stage": "codex",
+      "atMs": 4703.72,
+      "ms": 5999.83
+    },
+    {
+      "stage": "curation",
+      "atMs": 4517.45,
+      "ms": 6187.47
+    }
+  ],
+  "totalMs": 10706.54,
+  "callCount": 1,
+  "usage": {
+    "input_tokens": 14112,
+    "cached_input_tokens": 9600,
+    "output_tokens": 15
+  }
+}

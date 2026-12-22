@@ -1,0 +1,195 @@
+{
+  "mode": "reference",
+  "startTime": "2026-12-21T04:20:28.899Z",
+  "calls": [
+    {
+      "promptBytes": 5332,
+      "attachments": 2,
+      "tools": {},
+      "usage": {
+        "input_tokens": 16205,
+        "cached_input_tokens": 9216,
+        "output_tokens": 3722,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 10955,
+      "ms": 70649.41
+    },
+    {
+      "promptBytes": 13956,
+      "attachments": 2,
+      "tools": {},
+      "usage": {
+        "input_tokens": 19106,
+        "cached_input_tokens": 14336,
+        "output_tokens": 3177,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 9271,
+      "ms": 61513.1
+    }
+  ],
+  "spans": [
+    {
+      "stage": "resolveInputs",
+      "atMs": 1.27,
+      "ms": 0.1
+    },
+    {
+      "stage": "prepareVisuals",
+      "atMs": 1.37,
+      "ms": 183.05
+    },
+    {
+      "stage": "codex",
+      "atMs": 185.18,
+      "ms": 70649.33
+    },
+    {
+      "stage": "parse",
+      "atMs": 70834.65,
+      "ms": 0.33
+    },
+    {
+      "stage": "resolveVisuals",
+      "atMs": 70837.4,
+      "ms": 378.97
+    },
+    {
+      "stage": "localRepair",
+      "atMs": 71228.21,
+      "ms": 1.65
+    },
+    {
+      "stage": "geometry",
+      "atMs": 71230.12,
+      "ms": 0.19
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 71230.41,
+      "ms": 831.21
+    },
+    {
+      "stage": "render",
+      "atMs": 72061.63,
+      "ms": 678.32
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 72739.96,
+      "ms": 0.26
+    },
+    {
+      "stage": "designReview",
+      "atMs": 72765.3,
+      "ms": 0.7
+    },
+    {
+      "stage": "codex",
+      "atMs": 72766.82,
+      "ms": 61512.99
+    },
+    {
+      "stage": "parse",
+      "atMs": 134280.01,
+      "ms": 0.97
+    },
+    {
+      "stage": "resolveVisuals",
+      "atMs": 134282.34,
+      "ms": 305.48
+    },
+    {
+      "stage": "localRepair",
+      "atMs": 134596.08,
+      "ms": 0.55
+    },
+    {
+      "stage": "geometry",
+      "atMs": 134596.68,
+      "ms": 0.07
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 134596.78,
+      "ms": 420.85
+    },
+    {
+      "stage": "render",
+      "atMs": 135017.64,
+      "ms": 642.77
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 135660.41,
+      "ms": 0.14
+    },
+    {
+      "stage": "designReview",
+      "atMs": 135682.87,
+      "ms": 0.57
+    },
+    {
+      "stage": "publish",
+      "atMs": 135683.51,
+      "ms": 18.06
+    }
+  ],
+  "passes": [
+    {
+      "repairs": [],
+      "technical": 0,
+      "rendered": true,
+      "tightened": [
+        2
+      ],
+      "design": 4,
+      "revise": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "flags": [
+        "타이포그래피",
+        "타이포그래피",
+        "타이포그래피",
+        "타이포그래피"
+      ],
+      "requestedSlides": 4
+    },
+    {
+      "repairs": [],
+      "technical": 0,
+      "rendered": true,
+      "tightened": [
+        2
+      ],
+      "design": 0,
+      "revise": [],
+      "flags": []
+    }
+  ],
+  "totalMs": 135709.69,
+  "callCount": 2,
+  "usage": {
+    "input_tokens": 35311,
+    "cached_input_tokens": 23552,
+    "output_tokens": 6899
+  },
+  "state": "completed",
+  "slug": "reference",
+  "requirements": {
+    "topic": "개미의 생활",
+    "details": "직접 생성",
+    "slideCount": 5,
+    "designNotes": "진하면서도 밝은 톤의 블루 컬러",
+    "references": [
+      {
+        "file": "references/01.png"
+      }
+    ]
+  },
+  "method": "Slideit Jobs.enqueue with Chromium and local dist. End to end including project and request file. Up to two concurrent benchmarks."
+}

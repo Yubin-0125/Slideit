@@ -1,0 +1,14 @@
+{
+ "pages":[
+ {"lead":"어둠 속에서 먹이를 찾는 법"},
+ {"kind":"list","visual":"diagram","bands":true,"lead":"수심에 따라 달라지는 햇빛의 양을 세 구간으로 나눠 보자.","points":[["0–200 m","햇빛이 충분해 광합성이 가능하다."],["200–1,000 m","빛이 희미해 광합성이 어렵다."],["1,000 m 아래","햇빛이 거의 닿지 않는다."]]},
+ {"title":"어둠과 먹이 부족을 견디는 법","lead":"어떤 물고기는 먹이를 가까이 부르고, 어떤 물고기는 입을 크게 벌린다.","points":[["심해 아귀","빛으로 먹이를 유인한다."],["펠리컨장어","큰 입으로 먹이를 잡는다."]],"paths":[["빛나는 미끼","먹이 접근","가까이서 포획"],["입을 벌림","입 안에 먹이 포착","먹이를 삼킴"]]},
+ {"pin":[0.598,0.101,"빛을 내는 미끼"],"lead":"심해 아귀는 머리에서 뻗은 돌기 끝에 빛을 내 먹이를 유인한다."},
+ {"title":"줍는 먹이와 붙잡는 먹이","lead":"왼쪽의 흡혈오징어와 대왕오징어는 먹이를 얻는 방법이 다르다.","points":[["흡혈오징어","가는 실로 가라앉는 유기물을 모은다."],["대왕오징어","긴 촉수 두 개로 물고기를 붙잡는다."]]},
+ {"pin":[0.225,0.392,"붉은 아가미"],"purpose":"case","title":"뜨거운 샘 곁의 관벌레","lead":"열수 분출공의 관벌레는 몸속 세균이 만든 영양분을 얻어 산다."},
+ {"title":"한 마리의 고래가 남긴 먹이","lead":"바닥에 가라앉은 고래의 살과 뼈는 서로 다른 심해 생물의 먹이가 된다.","sequence":["고래 사체 침강","살을 먹는 동물","뼈에서 사는 생물"]}
+ ],
+ "sources":[[],["NOAA · https://oceanservice.noaa.gov/facts/light_travel.html"],["https://www.mbari.org/animal/deep-sea-anglerfish/","https://fishesofaustralia.net.au/home/species/3300"],["MBARI · https://www.mbari.org/animal/deep-sea-anglerfish/"],["https://www.mbari.org/animal/vampire-squid/","https://ocean.si.edu/ocean-life/invertebrates/giant-squid"],["WHOI · https://www.whoi.edu/oceanus/feature/deep-sea-tubeworms-get-versatile-inside-help/"],["NOAA · https://oceanservice.noaa.gov/facts/whale-fall.html"]],
+ "observation":"자동 생성 뒤 편집한 버전입니다. 수심 구간은 개념 비교용이며 실제 두께를 나타내지 않습니다.",
+ "issues":[{"page":4,"category":"화면 검수","message":"두 종 가운데 흡혈오징어만 그림이 있어 대왕오징어 촉수는 글로 설명합니다."},{"page":5,"category":"화면 검수","message":"관찰 부위를 확대한 사진과 표지의 피사체가 유사합니다."}]
+}

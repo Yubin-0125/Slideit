@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 시대에 개발자로 살아남는 법 · 디자인 검수</title>
+<style>
+body{font:16px/1.5 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;margin:0 auto;background:#f5f4f2;color:#181a1f;max-width:1700px;padding:4vw}header{margin-bottom:30px}h1{font-size:clamp(24px,3vw,46px);letter-spacing:-.04em;margin:10px 0}header a,section a{color:#51483e;text-decoration:none}section a{font-size:13px;font-weight:600}a:hover{text-decoration:underline}section{border-top:1px solid #d6d3cc;padding:14px 0 24px}h2{font-size:19px;margin:2px 0 12px}article{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}figure{margin:6px 0;position:relative;overflow:hidden;aspect-ratio:16/9;background:white;box-shadow:0 2px 9px #14090412}img{width:100%;height:100%;position:absolute}a:hover figure{outline:2px solid #85756b}
+@media(max-width:780px){article{grid-template-columns:1fr}}
+</style>
+<header><a href="references/simple.png">첨부 이미지</a>　<a href="AI-Developer-Simple.pptx">PPTX</a>　<a href="AI-Developer-Simple.pdf">PDF</a>
+<h1>AI 시대에 개발자로 살아남는 법</h1>첨부 레퍼런스와 새 발표의 구성을 장별로 비교했습니다. 이미지를 누르면 원본으로 열립니다.</header>
+<main></main><script>
+const rows=[
+["표지",57,72,433,243],["동아리 신청 앱",512,72,433,243],["AI의 제안 검토",512,612,433,244],["경계값 테스트",512,882,433,244],["다음 프로젝트에서 해 볼 일",57,1152,433,244]]
+document.querySelector('main').innerHTML=rows.map(([t,x,y,w,h],j)=>{
+const n=j+1
+const css='left:'+(-x*100/w)+'%;top:'+(-y*100/h)+'%;width:'+(100000/w)+'%;height:'+(201300/h)+'%'
+return '<section><h2>0'+n+'　'+t+'</h2><article>'+[['references/simple.png','첨부 레퍼런스',css],['screenshots/browser/'+n+'.png','Slideit · Chromium',''],['screenshots/pptx/'+n+'.png','PPTX · LibreOffice PDF','']].map(([url,label,sty])=>'<a href="'+url+'" target="_blank">'+label+'<figure><img src="'+url+'" alt="'+t+' '+label+'" style="'+sty+'"></figure></a>').join('')+'</article></section>'
+}).join('')
+</script></html>

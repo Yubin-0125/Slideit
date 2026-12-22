@@ -1,0 +1,30 @@
+{
+  "mode": "creative",
+  "preset": "교육",
+  "audience": "인쇄술과 지식의 역사를 배우는 학생",
+  "goal": "금속활자 인쇄술이 책의 제작과 지식의 전달을 어떻게 바꾸었는지 이해한다",
+  "palette": [
+    "#FFFBF2",
+    "#212854",
+    "#5041BF",
+    "#EBE7FF"
+  ],
+  "typography": "Apple SD Gothic Neo 128 / 84 / 46px",
+  "layout": [
+    "cover",
+    "statement",
+    "steps",
+    "comparison",
+    "statement"
+  ],
+  "margin": 132,
+  "density": 3,
+  "imagery": "구체적인 사물과 짧은 단계별 도해",
+  "messages": [
+    "인쇄술의 발명과 지식의 확산",
+    "손으로 베껴 쓰던 책",
+    "활자로 책을 찍는 과정",
+    "필사본과 인쇄본의 차이",
+    "도시로 퍼져 나간 생각"
+  ]
+}

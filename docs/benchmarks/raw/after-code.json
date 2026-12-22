@@ -1,0 +1,116 @@
+{
+  "mode": "creative",
+  "startTime": "2026-12-21T04:18:08.178Z",
+  "calls": [
+    {
+      "promptBytes": 3169,
+      "attachments": 0,
+      "tools": {},
+      "usage": {
+        "input_tokens": 12097,
+        "cached_input_tokens": 8960,
+        "output_tokens": 396,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 1562,
+      "ms": 10060.2
+    }
+  ],
+  "spans": [
+    {
+      "stage": "resolveInputs",
+      "atMs": 0.55,
+      "ms": 0.01
+    },
+    {
+      "stage": "prepareVisuals",
+      "atMs": 0.76,
+      "ms": 0.99
+    },
+    {
+      "stage": "codex",
+      "atMs": 1.91,
+      "ms": 10060.18
+    },
+    {
+      "stage": "parse",
+      "atMs": 10062.13,
+      "ms": 0.09
+    },
+    {
+      "stage": "layout",
+      "atMs": 10065.43,
+      "ms": 13.65
+    },
+    {
+      "stage": "localRepair",
+      "atMs": 10080.48,
+      "ms": 0.65
+    },
+    {
+      "stage": "geometry",
+      "atMs": 10081.29,
+      "ms": 0.06
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 10081.39,
+      "ms": 204.16
+    },
+    {
+      "stage": "render",
+      "atMs": 10285.55,
+      "ms": 519.8
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 10805.36,
+      "ms": 0.14
+    },
+    {
+      "stage": "designReview",
+      "atMs": 10817.99,
+      "ms": 0.35
+    },
+    {
+      "stage": "saveAssets",
+      "atMs": 10818.35,
+      "ms": 0.98
+    },
+    {
+      "stage": "publish",
+      "atMs": 10819.33,
+      "ms": 12.26
+    }
+  ],
+  "passes": [
+    {
+      "repairs": [],
+      "technical": 0,
+      "rendered": true,
+      "tightened": [],
+      "design": 0,
+      "revise": [],
+      "flags": []
+    }
+  ],
+  "candidates": 6,
+  "photoCacheHits": 0,
+  "totalMs": 10833.19,
+  "callCount": 1,
+  "usage": {
+    "input_tokens": 12097,
+    "cached_input_tokens": 8960,
+    "output_tokens": 396
+  },
+  "state": "completed",
+  "slug": "code",
+  "requirements": {
+    "topic": "코드 리뷰를 잘하는 방법",
+    "details": "",
+    "designNotes": "",
+    "slideCount": 5,
+    "references": []
+  },
+  "method": "Slideit Jobs.enqueue with Chromium and local dist. End to end including project and request file. Up to two concurrent benchmarks."
+}

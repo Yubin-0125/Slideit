@@ -1,0 +1,116 @@
+{
+  "mode": "creative",
+  "startTime": "2026-12-21T04:17:43.794Z",
+  "calls": [
+    {
+      "promptBytes": 3197,
+      "attachments": 0,
+      "tools": {},
+      "usage": {
+        "input_tokens": 12112,
+        "cached_input_tokens": 9216,
+        "output_tokens": 421,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 1507,
+      "ms": 10498.73
+    }
+  ],
+  "spans": [
+    {
+      "stage": "resolveInputs",
+      "atMs": 0.39,
+      "ms": 0
+    },
+    {
+      "stage": "prepareVisuals",
+      "atMs": 0.59,
+      "ms": 2.59
+    },
+    {
+      "stage": "codex",
+      "atMs": 3.37,
+      "ms": 10498.68
+    },
+    {
+      "stage": "parse",
+      "atMs": 10502.16,
+      "ms": 0.16
+    },
+    {
+      "stage": "layout",
+      "atMs": 10507.13,
+      "ms": 29.48
+    },
+    {
+      "stage": "localRepair",
+      "atMs": 10537.61,
+      "ms": 1.6
+    },
+    {
+      "stage": "geometry",
+      "atMs": 10539.35,
+      "ms": 0.06
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 10539.48,
+      "ms": 284.1
+    },
+    {
+      "stage": "render",
+      "atMs": 10823.58,
+      "ms": 867.68
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 11691.27,
+      "ms": 0.21
+    },
+    {
+      "stage": "designReview",
+      "atMs": 11711.39,
+      "ms": 0.78
+    },
+    {
+      "stage": "saveAssets",
+      "atMs": 11712.19,
+      "ms": 1.36
+    },
+    {
+      "stage": "publish",
+      "atMs": 11713.57,
+      "ms": 44.87
+    }
+  ],
+  "passes": [
+    {
+      "repairs": [],
+      "technical": 0,
+      "rendered": true,
+      "tightened": [],
+      "design": 0,
+      "revise": [],
+      "flags": []
+    }
+  ],
+  "candidates": 6,
+  "photoCacheHits": 0,
+  "totalMs": 11759.91,
+  "callCount": 1,
+  "usage": {
+    "input_tokens": 12112,
+    "cached_input_tokens": 9216,
+    "output_tokens": 421
+  },
+  "state": "completed",
+  "slug": "architecture",
+  "requirements": {
+    "topic": "도시를 바꾸는 건축",
+    "details": "",
+    "designNotes": "",
+    "slideCount": 5,
+    "references": []
+  },
+  "method": "Slideit Jobs.enqueue with Chromium and local dist. End to end including project and request file. Up to two concurrent benchmarks."
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "coffee",
+  "requirements": {
+    "topic": "커피 한 잔의 여정",
+    "details": "",
+    "designNotes": "",
+    "slideCount": 5,
+    "references": []
+  },
+  "method": "Legacy Slideit Jobs.enqueue, CLI --sandbox read-only, up to two isolated projects in parallel, Chromium against local dist",
+  "startTime": "2026-12-21T04:09:04.027Z",
+  "totalMs": 72749.41,
+  "state": "completed",
+  "callCount": 1,
+  "usage": {
+    "input_tokens": 16054,
+    "cached_input_tokens": 9216,
+    "output_tokens": 3730
+  },
+  "calls": [
+    {
+      "promptBytes": 6843,
+      "attachments": 1,
+      "items": {
+        "agent_message": 1
+      },
+      "usage": {
+        "input_tokens": 16054,
+        "cached_input_tokens": 9216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3730,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 13965,
+      "ms": 70557.07
+    }
+  ],
+  "spans": [
+    {
+      "stage": "initialize",
+      "ms": 3.19
+    },
+    {
+      "stage": "resolveInputs",
+      "ms": 1.6
+    },
+    {
+      "stage": "prepareVisuals",
+      "ms": 280.29
+    },
+    {
+      "stage": "promptSetup",
+      "ms": 0.6
+    },
+    {
+      "stage": "codex",
+      "ms": 70560.04
+    },
+    {
+      "stage": "parse",
+      "ms": 9.87
+    },
+    {
+      "stage": "resolveVisuals",
+      "ms": 0.68
+    },
+    {
+      "stage": "validate",
+      "ms": 2.63
+    },
+    {
+      "stage": "prepareAudit",
+      "ms": 5.64
+    },
+    {
+      "stage": "geometry",
+      "ms": 0.26
+    },
+    {
+      "stage": "browserStart",
+      "ms": 1259.46
+    },
+    {
+      "stage": "render",
+      "ms": 575.4
+    },
+    {
+      "stage": "technicalReview",
+      "ms": 0.16
+    },
+    {
+      "stage": "auditEnd",
+      "ms": 40.63,
+      "rendered": true,
+      "issues": 0
+    },
+    {
+      "stage": "publish",
+      "ms": 8.94
+    }
+  ]
+}

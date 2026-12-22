@@ -1,0 +1,184 @@
+{
+  "queries": [
+    {
+      "q": "ceramic pottery",
+      "count": 3,
+      "hit": false
+    },
+    {
+      "q": "pottery clay",
+      "count": 3,
+      "hit": false
+    },
+    {
+      "q": "drying pottery",
+      "count": 3,
+      "hit": false
+    }
+  ],
+  "decisions": [
+    {
+      "page": 0,
+      "query": "ceramic pottery",
+      "message": "도자기는 어떻게 만들어질까?",
+      "choice": "wm90695961",
+      "rationale": "완성된 도자기의 색과 표면 무늬가 선명하고 표지에 어울린다. 2번은 파편이고 3번은 박물관 기록표가 함께 보인다.",
+      "candidates": [
+        {
+          "id": "wm90695961",
+          "description": "Botswana Ceramic pottery.jpg",
+          "author": "USAFE AFAFRICA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Botswana_Ceramic_pottery.jpg/1920px-Botswana_Ceramic_pottery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=90695961",
+          "provider": "Wikimedia Commons",
+          "width": 1920,
+          "height": 1275,
+          "file": "c9c16534af4c03689af90dc96b65a1c40725878d07719afd3af065b86fe60ff4.jpg",
+          "sha256": "c9c16534af4c03689af90dc96b65a1c40725878d07719afd3af065b86fe60ff4",
+          "query": "ceramic pottery",
+          "keywords": [
+            "ceramic pottery"
+          ],
+          "quality": 3,
+          "rank": 1
+        },
+        {
+          "id": "wm176431627",
+          "description": "Acoma ceramic pottery, spalling due to salt.jpg",
+          "author": "Heritage Preservation Department - MNHS",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Acoma_ceramic_pottery%2C_spalling_due_to_salt.jpg/1920px-Acoma_ceramic_pottery%2C_spalling_due_to_salt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=176431627",
+          "provider": "Wikimedia Commons",
+          "width": 1920,
+          "height": 1304,
+          "file": "f56af2b3cf37038714f3fbde6ff2b66ea5f9b3e63846b4c94aa265c905b43e4a.jpg",
+          "sha256": "f56af2b3cf37038714f3fbde6ff2b66ea5f9b3e63846b4c94aa265c905b43e4a",
+          "query": "ceramic pottery",
+          "keywords": [
+            "ceramic pottery"
+          ],
+          "quality": 3,
+          "rank": 2
+        },
+        {
+          "id": "wm55608232",
+          "description": "Two Post-Medieval Ceramic Pottery Vessel Sherds (FindID 428672).jpg",
+          "author": "Cambridgeshire County Council, Helen Fowler, 2013-03-07 13:15:10",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Two_Post-Medieval_Ceramic_Pottery_Vessel_Sherds_%28FindID_428672%29.jpg/1920px-Two_Post-Medieval_Ceramic_Pottery_Vessel_Sherds_%28FindID_428672%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=55608232",
+          "provider": "Wikimedia Commons",
+          "width": 1920,
+          "height": 1710,
+          "file": "c1e2d54bca21f82353a020cfac1c7e606a078c1b0f89b84def7178586d2c8f59.jpg",
+          "sha256": "c1e2d54bca21f82353a020cfac1c7e606a078c1b0f89b84def7178586d2c8f59",
+          "query": "ceramic pottery",
+          "keywords": [
+            "ceramic pottery"
+          ],
+          "quality": 3,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "query": "pottery clay",
+      "message": "흙을 반죽해 준비하기",
+      "choice": null,
+      "reason": "사진 검수 결과 적합한 후보 부족",
+      "fallback": "사진 대신 주요 항목 비교"
+    },
+    {
+      "page": 2,
+      "query": "코일 도자기 물레 성형",
+      "message": "손과 물레로 형태 빚기",
+      "choice": null,
+      "reason": "도식 또는 활자"
+    },
+    {
+      "page": 3,
+      "query": "drying pottery",
+      "message": "천천히 말리는 까닭",
+      "choice": "wm29787021",
+      "rationale": "햇볕 아래 줄지어 놓인 그릇이 건조 과정을 명확하게 보여준다. 8번은 선반 구조물이 두드러지고 9번은 그릇이 작게 보인다.",
+      "candidates": [
+        {
+          "id": "wm29787021",
+          "description": "Onta Pottery drying in the sun.jpg",
+          "author": "STA3816",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Onta_Pottery_drying_in_the_sun.jpg/1920px-Onta_Pottery_drying_in_the_sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=29787021",
+          "provider": "Wikimedia Commons",
+          "order": 1,
+          "width": 1920,
+          "height": 1440,
+          "file": "9f4c5fe3cade0c349cdec02e59dfa47fe3dbc053bfb1e98b3a39f4c3973a4eb3.jpg",
+          "sha256": "9f4c5fe3cade0c349cdec02e59dfa47fe3dbc053bfb1e98b3a39f4c3973a4eb3",
+          "query": "drying pottery",
+          "keywords": [
+            "drying pottery"
+          ],
+          "quality": 3,
+          "rank": 1
+        },
+        {
+          "id": "wm193566955",
+          "description": "The drying process for hand-crafted stoneware bowls Taizé pottery workshop.jpg",
+          "author": "Chriewue",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_drying_process_for_hand-crafted_stoneware_bowls_Taiz%C3%A9_pottery_workshop.jpg/1920px-The_drying_process_for_hand-crafted_stoneware_bowls_Taiz%C3%A9_pottery_workshop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=193566955",
+          "provider": "Wikimedia Commons",
+          "order": 4,
+          "width": 1920,
+          "height": 1280,
+          "file": "77fd989f1d9410d8ee53d408394a1a73f2e4cb0d848be7d787d2841df39ed204.jpg",
+          "sha256": "77fd989f1d9410d8ee53d408394a1a73f2e4cb0d848be7d787d2841df39ed204",
+          "query": "drying pottery",
+          "keywords": [
+            "drying pottery"
+          ],
+          "quality": 3,
+          "rank": 2
+        },
+        {
+          "id": "wm162660279",
+          "description": "Traditional pottery being dried and fired in the sun.jpg",
+          "author": "MOHAMMAD SHAJAHAN Bangladesh",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Traditional_pottery_being_dried_and_fired_in_the_sun.jpg/1920px-Traditional_pottery_being_dried_and_fired_in_the_sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=162660279",
+          "provider": "Wikimedia Commons",
+          "order": 7,
+          "width": 1920,
+          "height": 1226,
+          "file": "1944fdaab5c4b17920bc01d6ea3de5c2a8a48653201e38a86c4c888dd31a7af1.jpg",
+          "sha256": "1944fdaab5c4b17920bc01d6ea3de5c2a8a48653201e38a86c4c888dd31a7af1",
+          "query": "drying pottery",
+          "keywords": [
+            "drying pottery"
+          ],
+          "quality": 3,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "query": "도자기 초벌 유약 가마",
+      "message": "불을 거쳐 그릇 완성",
+      "choice": null,
+      "reason": "도식 또는 활자"
+    }
+  ]
+}

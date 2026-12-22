@@ -1,0 +1,230 @@
+{
+  "before": {
+    "mode": "creative",
+    "preset": "자율 디자인",
+    "issues": [
+      {
+        "page": 0,
+        "category": "시각 자료",
+        "message": "관찰할 수 있는 주제입니다. 관련 자료를 배치하거나 관계를 보여 주는 도식으로 바꿔 주세요."
+      },
+      {
+        "page": 1,
+        "category": "시각 자료",
+        "message": "관찰할 수 있는 주제입니다. 관련 자료를 배치하거나 관계를 보여 주는 도식으로 바꿔 주세요."
+      },
+      {
+        "page": 2,
+        "category": "장식 과다",
+        "message": "장식선이 글자 영역을 가로지릅니다."
+      },
+      {
+        "page": 3,
+        "category": "시각 자료",
+        "message": "관찰할 수 있는 주제입니다. 관련 자료를 배치하거나 관계를 보여 주는 도식으로 바꿔 주세요."
+      },
+      {
+        "page": 4,
+        "category": "타이포그래피",
+        "message": "단색 배경 위 글자의 명암 대비가 낮습니다."
+      }
+    ],
+    "pages": [
+      {
+        "page": 0,
+        "form": "0.1.3::0:3",
+        "coverage": 0.41,
+        "characters": 27,
+        "images": 0,
+        "shapes": 3,
+        "checks": {
+          "주제 적합성": true,
+          "시각 자료": false,
+          "배치 다양성": true,
+          "타이포그래피": true,
+          "공간 활용": true,
+          "내용 전달": true,
+          "일관성": true,
+          "장식 과다": true
+        }
+      },
+      {
+        "page": 1,
+        "form": "0.1.3::0:5",
+        "coverage": 0.65,
+        "characters": 58,
+        "images": 0,
+        "shapes": 3,
+        "checks": {
+          "주제 적합성": true,
+          "시각 자료": false,
+          "배치 다양성": true,
+          "타이포그래피": true,
+          "공간 활용": true,
+          "내용 전달": true,
+          "일관성": true,
+          "장식 과다": true
+        }
+      },
+      {
+        "page": 2,
+        "form": "0.1.3::0:7",
+        "coverage": 0.6,
+        "characters": 47,
+        "images": 0,
+        "shapes": 1,
+        "checks": {
+          "주제 적합성": true,
+          "시각 자료": true,
+          "배치 다양성": true,
+          "타이포그래피": true,
+          "공간 활용": true,
+          "내용 전달": true,
+          "일관성": true,
+          "장식 과다": false
+        }
+      },
+      {
+        "page": 3,
+        "form": "0.1.3::0:9",
+        "coverage": 0.56,
+        "characters": 126,
+        "images": 0,
+        "shapes": 3,
+        "checks": {
+          "주제 적합성": true,
+          "시각 자료": false,
+          "배치 다양성": true,
+          "타이포그래피": true,
+          "공간 활용": true,
+          "내용 전달": true,
+          "일관성": true,
+          "장식 과다": true
+        }
+      },
+      {
+        "page": 4,
+        "form": "0.1.3::0:5",
+        "coverage": 0.58,
+        "characters": 68,
+        "images": 0,
+        "shapes": 1,
+        "checks": {
+          "주제 적합성": true,
+          "시각 자료": true,
+          "배치 다양성": true,
+          "타이포그래피": false,
+          "공간 활용": true,
+          "내용 전달": true,
+          "일관성": true,
+          "장식 과다": true
+        }
+      }
+    ],
+    "revise": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "after": {
+    "mode": "creative",
+    "preset": "자율 디자인",
+    "issues": [],
+    "pages": [
+      {
+        "page": 0,
+        "form": "4.1.1:0.1.3:0:2",
+        "coverage": 0.85,
+        "characters": 18,
+        "images": 1,
+        "shapes": 0,
+        "checks": {
+          "주제 적합성": true,
+          "시각 자료": true,
+          "배치 다양성": true,
+          "타이포그래피": true,
+          "공간 활용": true,
+          "내용 전달": true,
+          "일관성": true,
+          "장식 과다": true
+        }
+      },
+      {
+        "page": 1,
+        "form": "4.1.1:0.1.2:0:3",
+        "coverage": 0.6,
+        "characters": 37,
+        "images": 1,
+        "shapes": 0,
+        "checks": {
+          "주제 적합성": true,
+          "시각 자료": true,
+          "배치 다양성": true,
+          "타이포그래피": true,
+          "공간 활용": true,
+          "내용 전달": true,
+          "일관성": true,
+          "장식 과다": true
+        }
+      },
+      {
+        "page": 2,
+        "form": "0.1.2:0.2.2:0:7",
+        "coverage": 0.61,
+        "characters": 72,
+        "images": 1,
+        "shapes": 0,
+        "checks": {
+          "주제 적합성": true,
+          "시각 자료": true,
+          "배치 다양성": true,
+          "타이포그래피": true,
+          "공간 활용": true,
+          "내용 전달": true,
+          "일관성": true,
+          "장식 과다": true
+        }
+      },
+      {
+        "page": 3,
+        "form": "0.1.1:3.1.2:0:3",
+        "coverage": 0.6,
+        "characters": 36,
+        "images": 1,
+        "shapes": 0,
+        "checks": {
+          "주제 적합성": true,
+          "시각 자료": true,
+          "배치 다양성": true,
+          "타이포그래피": true,
+          "공간 활용": true,
+          "내용 전달": true,
+          "일관성": true,
+          "장식 과다": true
+        }
+      },
+      {
+        "page": 4,
+        "form": "0.1.2:0.2.2:0:7",
+        "coverage": 0.63,
+        "characters": 69,
+        "images": 1,
+        "shapes": 0,
+        "checks": {
+          "주제 적합성": true,
+          "시각 자료": true,
+          "배치 다양성": true,
+          "타이포그래피": true,
+          "공간 활용": true,
+          "내용 전달": true,
+          "일관성": true,
+          "장식 과다": true
+        }
+      }
+    ],
+    "revise": []
+  }
+}

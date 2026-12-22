@@ -1,0 +1,42 @@
+{
+  "deep": {
+    "webImages": true,
+    "topic": "심해에는 어떤 생물이 살고 있을까?",
+    "details": "중학생을 대상으로 심해의 환경과 생물들의 독특한 생존 방식을 소개한다.",
+    "slideCount": 7,
+    "designNotes": "",
+    "references": []
+  },
+  "clay": {
+    "webImages": true,
+    "topic": "도자기는 어떻게 만들어질까?",
+    "details": "",
+    "slideCount": 5,
+    "designNotes": "",
+    "references": []
+  },
+  "violin": {
+    "topic": "바이올린은 어떻게 소리를 낼까?",
+    "slideCount": 5,
+    "webImages": true,
+    "details": "",
+    "designNotes": "",
+    "references": []
+  },
+  "salt": {
+    "topic": "바닷물이 소금이 되는 과정",
+    "slideCount": 5,
+    "webImages": true,
+    "details": "",
+    "designNotes": "",
+    "references": []
+  },
+  "bridge": {
+    "topic": "현수교는 어떻게 무게를 견딜까?",
+    "slideCount": 5,
+    "webImages": true,
+    "details": "",
+    "designNotes": "",
+    "references": []
+  }
+}

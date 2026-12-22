@@ -1,0 +1,106 @@
+{
+  "mode": "reference",
+  "preset": "첨부 레퍼런스",
+  "issues": [],
+  "pages": [
+    {
+      "page": 0,
+      "form": "0.2.1:3.1.2:0:4",
+      "coverage": 0.67,
+      "characters": 34,
+      "images": 1,
+      "shapes": 1,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 1,
+      "form": "3.1.2:0.1.1:0:10",
+      "coverage": 0.56,
+      "characters": 86,
+      "images": 1,
+      "shapes": 1,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 2,
+      "form": "3.1.2:0.0.2:1:7",
+      "coverage": 0.81,
+      "characters": 97,
+      "images": 1,
+      "shapes": 1,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 3,
+      "form": "0.1.3::3:12",
+      "coverage": 0.75,
+      "characters": 107,
+      "images": 0,
+      "shapes": 5,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    },
+    {
+      "page": 4,
+      "form": "0.1.2:3.0.2:0:4",
+      "coverage": 0.8,
+      "characters": 55,
+      "images": 1,
+      "shapes": 1,
+      "checks": {
+        "주제 적합성": true,
+        "시각 자료": true,
+        "배치 다양성": true,
+        "타이포그래피": true,
+        "공간 활용": true,
+        "내용 전달": true,
+        "일관성": true,
+        "장식 과다": true
+      }
+    }
+  ],
+  "revise": [],
+  "credits": [
+    "흰 바탕 오른쪽에 붉은 개미 한 마리가 서 있어 더듬이와 잘록한 허리의 윤곽이 선명하다.\nPeter F. Wolf\nhttps://unsplash.com/photos/brown-ant-on-white-surface-XG8eYNYdz54\nUnsplash License\nhttps://unsplash.com/license",
+    "밝은 돌 틈 왼쪽에 여러 개미가 모여 이동하는 모습을 위에서 내려다본다.\nshraga kopstein\nhttps://unsplash.com/photos/a-group-of-black-bugs-crawling-on-a-rock-8oht0WoqD8g\nUnsplash License\nhttps://unsplash.com/license",
+    "검은 배경 아래로 개미 세 마리가 초록 잎과 줄기를 운반한다. 상단에 어두운 여백이 있다.\nJorge Coromina\nhttps://unsplash.com/photos/a-group-of-ants-crawling-on-a-tree-branch--PDt3tVgr_k\nUnsplash License\nhttps://unsplash.com/license",
+    "",
+    "흐린 녹색 배경과 대비되는 주황색 개미들이 화면 하단의 잎 가장자리에 나란히 모였다.\nPrince Patel\nhttps://unsplash.com/photos/red-ant-on-brown-stem-in-tilt-shift-lens-L-1hBbNj4Ug\nUnsplash License\nhttps://unsplash.com/license"
+  ],
+  "revision": "cc577d0c5efea8e4a3576e52ab6132a520da6822262d8609bff6ad530e1c3735"
+}

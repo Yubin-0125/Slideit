@@ -1,0 +1,116 @@
+{
+  "mode": "creative",
+  "startTime": "2026-12-21T04:17:55.584Z",
+  "calls": [
+    {
+      "promptBytes": 3622,
+      "attachments": 0,
+      "tools": {},
+      "usage": {
+        "input_tokens": 12236,
+        "cached_input_tokens": 9216,
+        "output_tokens": 445,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 1499,
+      "ms": 11287.03
+    }
+  ],
+  "spans": [
+    {
+      "stage": "resolveInputs",
+      "atMs": 1.65,
+      "ms": 0.01
+    },
+    {
+      "stage": "prepareVisuals",
+      "atMs": 1.86,
+      "ms": 2.65
+    },
+    {
+      "stage": "codex",
+      "atMs": 4.96,
+      "ms": 11287.02
+    },
+    {
+      "stage": "parse",
+      "atMs": 11291.99,
+      "ms": 0.02
+    },
+    {
+      "stage": "layout",
+      "atMs": 11293.67,
+      "ms": 10.04
+    },
+    {
+      "stage": "localRepair",
+      "atMs": 11304.42,
+      "ms": 0.46
+    },
+    {
+      "stage": "geometry",
+      "atMs": 11304.98,
+      "ms": 0.02
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 11305.03,
+      "ms": 494.43
+    },
+    {
+      "stage": "render",
+      "atMs": 11799.47,
+      "ms": 738.24
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 12537.72,
+      "ms": 0.11
+    },
+    {
+      "stage": "designReview",
+      "atMs": 12558.86,
+      "ms": 0.48
+    },
+    {
+      "stage": "saveAssets",
+      "atMs": 12559.36,
+      "ms": 1.1
+    },
+    {
+      "stage": "publish",
+      "atMs": 12560.46,
+      "ms": 19.15
+    }
+  ],
+  "passes": [
+    {
+      "repairs": [],
+      "technical": 0,
+      "rendered": true,
+      "tightened": [],
+      "design": 0,
+      "revise": [],
+      "flags": []
+    }
+  ],
+  "candidates": 10,
+  "photoCacheHits": 0,
+  "totalMs": 12582.12,
+  "callCount": 1,
+  "usage": {
+    "input_tokens": 12236,
+    "cached_input_tokens": 9216,
+    "output_tokens": 445
+  },
+  "state": "completed",
+  "slug": "coffee",
+  "requirements": {
+    "topic": "커피 한 잔의 여정",
+    "details": "",
+    "designNotes": "",
+    "slideCount": 5,
+    "references": []
+  },
+  "method": "Slideit Jobs.enqueue with Chromium and local dist. End to end including project and request file. Up to two concurrent benchmarks."
+}

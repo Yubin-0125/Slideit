@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "source": {
+    "file": "references/blue.png",
+    "providedBy": "user",
+    "imagePx": [447,447],
+    "regions": "상단 표지 한 장과 하단 3열 2행의 본문 예시 6개를 분석했다. 원본 파일이나 글꼴 정보가 없는 축소 합성 이미지다.",
+    "coverCropXYWH": [28,31,392,220],
+    "exclude": "바깥 파란 바탕은 합성 이미지의 배경으로 판단해 슬라이드 바깥과 구분한다. 브랜드, 예시 문구와 원본 QR은 복사하지 않는다."
+  },
+  "canvas": {"width": 1920, "height": 1080, "units": "px"},
+  "palette": {
+    "paper": "#FFFFFF",
+    "blue": "#1456D1",
+    "type": "#004FD0",
+    "ink": "#131B2C",
+    "wash": ["#F6FAFD", "#E1EEF7", "#F0F0FC"],
+    "usage": "진한 파랑은 프레임, 도식, 제목에 쓰고 작은 본문은 검정에 가깝게 둔다. 포인트가 필요한 레이블은 파란 면에 흰 글씨로 표현한다."
+  },
+  "typography": {
+    "inferred": "고딕 계열의 굵은 첫 줄과 가는 둘째 줄, 작은 안내문을 사용한다. 하단 예시의 본문 제목은 굵은 검정 또는 흰색이다.",
+    "korean": "Apple SD Gothic Neo",
+    "latin": "Arial",
+    "code": "Menlo",
+    "coverSize": [116,106],
+    "sectionTitleSize": [72,88],
+    "copySize": [40,56],
+    "weights": [400,700],
+    "lineHeight": [1.15,1.32]
+  },
+  "composition": {
+    "coverOuterXYWH": [108,82,1690,905],
+    "coverPaperXYWH": [172,228,1530,568],
+    "paperOffset": 14,
+    "outline": 4,
+    "baseline": "표지 제목은 왼쪽 약 13%에 정렬한다. 본문은 약 4~6% 여백을 두고, 상단 제목과 우측의 책갈피·종이비행기·메뉴 아이콘을 공통으로 사용한다.",
+    "hierarchy": "밝은 배경 위에 얇은 파란 선을 두른 문서 면을 겹쳐 앞뒤를 구분한다. 짙은 그림자 대신 작은 오프셋을 사용한다. 넓은 본문 안에는 사진과 질문, 코드와 설명, 세 항목 중 한 구성만 둔다."
+  },
+  "pages": [
+    {"page":1,"region":"상단 표지","application":"두께가 다른 두 줄 제목, 상단 QR, 포개진 A4 용지 모티프, 접힌 모서리, 하단 검색 표시와 떠 있는 아이콘"},
+    {"page":2,"region":"본문 1행 오른쪽","application":"왼쪽의 반전 제목 띠와 교실 사진, 옆의 두 줄 질문 및 우측 좁은 시각 자료 면"},
+    {"page":3,"region":"본문 1행 가운데","application":"중앙 정렬한 제목과 검색 막대, 접힌 종이 안에 폴더, 조건식과 질문을 수직 배치"},
+    {"page":4,"region":"본문 2행 가운데","application":"가로로 연결한 세 입력과 결과, 조건식 및 경계값 설명"},
+    {"page":5,"region":"본문 2행 왼쪽","application":"같은 폭의 세 문서에 파란 탭, 큰 그림, 짧은 행동 지침과 커밋 예시를 배치"}
+  ]
+}

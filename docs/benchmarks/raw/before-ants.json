@@ -1,0 +1,102 @@
+{
+  "slug": "ants",
+  "requirements": {
+    "topic": "개미의 생활",
+    "details": "직접 생성",
+    "designNotes": "진하면서도 밝은 톤의 블루 컬러",
+    "slideCount": 5,
+    "references": []
+  },
+  "method": "Legacy Slideit Jobs.enqueue, CLI --sandbox read-only, up to two isolated projects in parallel, Chromium against local dist",
+  "startTime": "2026-12-21T04:08:02.770Z",
+  "totalMs": 75274.96,
+  "state": "completed",
+  "callCount": 1,
+  "usage": {
+    "input_tokens": 16066,
+    "cached_input_tokens": 9216,
+    "output_tokens": 3927
+  },
+  "calls": [
+    {
+      "promptBytes": 6891,
+      "attachments": 1,
+      "items": {
+        "agent_message": 1
+      },
+      "usage": {
+        "input_tokens": 16066,
+        "cached_input_tokens": 9216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3927,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 12464,
+      "ms": 74147.01
+    }
+  ],
+  "spans": [
+    {
+      "stage": "initialize",
+      "ms": 2.89
+    },
+    {
+      "stage": "resolveInputs",
+      "ms": 2.15
+    },
+    {
+      "stage": "prepareVisuals",
+      "ms": 260.86
+    },
+    {
+      "stage": "promptSetup",
+      "ms": 3.25
+    },
+    {
+      "stage": "codex",
+      "ms": 74147.6
+    },
+    {
+      "stage": "parse",
+      "ms": 2.84
+    },
+    {
+      "stage": "resolveVisuals",
+      "ms": 0.21
+    },
+    {
+      "stage": "validate",
+      "ms": 1.95
+    },
+    {
+      "stage": "prepareAudit",
+      "ms": 1.04
+    },
+    {
+      "stage": "geometry",
+      "ms": 0.13
+    },
+    {
+      "stage": "browserStart",
+      "ms": 416.6
+    },
+    {
+      "stage": "render",
+      "ms": 417.37
+    },
+    {
+      "stage": "technicalReview",
+      "ms": 0.05
+    },
+    {
+      "stage": "auditEnd",
+      "ms": 15.45,
+      "rendered": true,
+      "issues": 0
+    },
+    {
+      "stage": "publish",
+      "ms": 2.58
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "mode": "creative",
+  "startTime": "2026-12-21T05:17:30.045Z",
+  "calls": [
+    {
+      "promptBytes": 2180,
+      "attachments": 0,
+      "tools": {},
+      "usage": {
+        "input_tokens": 11838,
+        "cached_input_tokens": 9216,
+        "output_tokens": 441,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 1515,
+      "ms": 14236.12
+    }
+  ],
+  "spans": [
+    {
+      "stage": "resolveInputs",
+      "atMs": 0.7,
+      "ms": 0.02
+    },
+    {
+      "stage": "prepareVisuals",
+      "atMs": 1.31,
+      "ms": 0.07
+    },
+    {
+      "stage": "codex",
+      "atMs": 3.02,
+      "ms": 14236.11
+    },
+    {
+      "stage": "parse",
+      "atMs": 14239.16,
+      "ms": 0.07
+    },
+    {
+      "stage": "layout",
+      "atMs": 14243.69,
+      "ms": 25.4
+    },
+    {
+      "stage": "localRepair",
+      "atMs": 14270.13,
+      "ms": 0.97
+    },
+    {
+      "stage": "geometry",
+      "atMs": 14271.23,
+      "ms": 0.21
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 14271.54,
+      "ms": 612.13
+    },
+    {
+      "stage": "render",
+      "atMs": 14883.67,
+      "ms": 188.46
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 15072.14,
+      "ms": 0.21
+    },
+    {
+      "stage": "designReview",
+      "atMs": 15090.38,
+      "ms": 0.24
+    },
+    {
+      "stage": "saveAssets",
+      "atMs": 15090.63,
+      "ms": 0.52
+    },
+    {
+      "stage": "publish",
+      "atMs": 15091.16,
+      "ms": 2.5
+    }
+  ],
+  "passes": [
+    {
+      "repairs": [],
+      "technical": 0,
+      "rendered": true,
+      "tightened": [],
+      "design": 0,
+      "revise": [],
+      "flags": []
+    }
+  ],
+  "candidates": 0,
+  "photoCacheHits": 0,
+  "selectedPass": 1,
+  "totalMs": 15093.72,
+  "callCount": 1,
+  "usage": {
+    "input_tokens": 11838,
+    "cached_input_tokens": 9216,
+    "output_tokens": 441
+  },
+  "state": "completed"
+}

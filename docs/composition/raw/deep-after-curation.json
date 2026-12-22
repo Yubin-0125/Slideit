@@ -1,0 +1,668 @@
+{
+  "queries": [
+    {
+      "q": "anglerfish",
+      "count": 4,
+      "hit": false
+    },
+    {
+      "q": "deep sea submersible",
+      "count": 4,
+      "hit": false
+    },
+    {
+      "q": "vampire squid",
+      "count": 2,
+      "hit": false
+    },
+    {
+      "q": "giant squid",
+      "count": 4,
+      "hit": false
+    },
+    {
+      "q": "giant tube worm",
+      "count": 4,
+      "hit": false
+    },
+    {
+      "q": "whale fall",
+      "count": 4,
+      "hit": false
+    },
+    {
+      "q": "deep sea submersible",
+      "count": 4,
+      "hit": true
+    },
+    {
+      "q": "deep sea anglerfish",
+      "count": 4,
+      "hit": false
+    },
+    {
+      "q": "vampire squid",
+      "count": 2,
+      "hit": true
+    },
+    {
+      "q": "giant squid",
+      "count": 4,
+      "hit": true
+    },
+    {
+      "q": "giant tube worm",
+      "count": 4,
+      "hit": true
+    }
+  ],
+  "decisions": [
+    {
+      "page": 0,
+      "query": "anglerfish",
+      "message": "심해에는 어떤 생물이 살고 있을까?",
+      "choice": "wm157799416",
+      "rationale": "15번은 실제 심해의 관벌레와 어두운 바다를 아름답게 담아 2번의 조리대 사진과 9번의 흰 배경 삽화보다 표지에 적합하다.",
+      "candidates": [
+        {
+          "id": "wm157799416",
+          "description": "Vers tubicoles géants (Riftia pachyptila) (Ifremer 00568-67973 - 32842).jpg",
+          "author": "null",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Vers_tubicoles_g%C3%A9ants_%28Riftia_pachyptila%29_%28Ifremer_00568-67973_-_32842%29.jpg/1920px-Vers_tubicoles_g%C3%A9ants_%28Riftia_pachyptila%29_%28Ifremer_00568-67973_-_32842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=157799416",
+          "provider": "Wikimedia Commons",
+          "order": 4,
+          "width": 1920,
+          "height": 1282,
+          "file": "f6f8dd1f7c8a5a678f84a3ee5a2868d7ecdc26b19840c0e5cdb95830134ba39e.jpg",
+          "sha256": "f6f8dd1f7c8a5a678f84a3ee5a2868d7ecdc26b19840c0e5cdb95830134ba39e",
+          "query": "giant tube worm",
+          "keywords": [
+            "giant tube worm"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 5,
+            "aesthetics": 5,
+            "composition": 5,
+            "background": 5,
+            "tone": 5,
+            "fit": 5,
+            "resolution": 5,
+            "license": true
+          },
+          "score": 50,
+          "rank": 1
+        },
+        {
+          "id": "wm84832444",
+          "description": "Anglerfish.jpg",
+          "author": "Randel Kreitsberg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Anglerfish.jpg/1920px-Anglerfish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=84832444",
+          "provider": "Wikimedia Commons",
+          "order": 5,
+          "width": 1920,
+          "height": 1280,
+          "file": "c55a622e0882cd5310578ad4f0f1218723576e776e09f4bab981f5a6ee6d0db0.jpg",
+          "sha256": "c55a622e0882cd5310578ad4f0f1218723576e776e09f4bab981f5a6ee6d0db0",
+          "query": "anglerfish",
+          "keywords": [
+            "anglerfish"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 4,
+            "aesthetics": 3,
+            "composition": 4,
+            "background": 3,
+            "tone": 3,
+            "fit": 3,
+            "resolution": 5,
+            "license": true
+          },
+          "score": 36,
+          "rank": 2
+        },
+        {
+          "id": "wm10269249",
+          "description": "Vampyroteuthis infernalis.jpg",
+          "author": "Carl Chun",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Vampyroteuthis_infernalis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "url": "https://commons.wikimedia.org/?curid=10269249",
+          "provider": "Wikimedia Commons",
+          "order": 2,
+          "width": 1701,
+          "height": 1149,
+          "file": "72bd119e63833f9337f7c94e752b0bda4ab77d15b71603b99cfb798a3bdd9fd3.jpg",
+          "sha256": "72bd119e63833f9337f7c94e752b0bda4ab77d15b71603b99cfb798a3bdd9fd3",
+          "query": "vampire squid",
+          "keywords": [
+            "vampire squid"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 5,
+            "aesthetics": 4,
+            "composition": 4,
+            "background": 5,
+            "tone": 3,
+            "fit": 3,
+            "resolution": 5,
+            "license": true
+          },
+          "score": 43,
+          "rank": 3
+        }
+      ],
+      "framing": {
+        "box": [
+          0.12,
+          0.07,
+          0.72,
+          1
+        ],
+        "scene": true,
+        "matte": false,
+        "pin": null
+      }
+    },
+    {
+      "page": 1,
+      "query": "deep sea submersible",
+      "message": "빛이 닿지 않는 바다",
+      "choice": null,
+      "reason": "사진 검수에서 장면과 일치하는 고품질 후보를 찾지 못함",
+      "declined": []
+    },
+    {
+      "page": 2,
+      "query": "초롱아귀 펠리컨장어 심해",
+      "message": "어둠과 먹이 부족을 견디는 법",
+      "choice": null,
+      "reason": "도식 또는 활자"
+    },
+    {
+      "page": 3,
+      "query": "deep sea anglerfish",
+      "message": "빛으로 먹이를 부르는 아귀",
+      "choice": "wm762761",
+      "rationale": "7번은 학술 삽화에서 초롱아귀의 미끼와 몸 전체가 선명하며, 8번보다 형태를 읽기 쉽고 5번보다 배경이 정돈되어 있다.",
+      "candidates": [
+        {
+          "id": "wm762761",
+          "description": "Melanocetus murrayi (Murrays abyssal anglerfish).jpg",
+          "author": "R. Mintern",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Melanocetus_murrayi_%28Murrays_abyssal_anglerfish%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "url": "https://commons.wikimedia.org/?curid=762761",
+          "provider": "Wikimedia Commons",
+          "order": 3,
+          "width": 1483,
+          "height": 887,
+          "file": "63f8d50b6b193070afb2a3bda152e82b9e3269063be4c411e43583ae4109dc4d.jpg",
+          "sha256": "63f8d50b6b193070afb2a3bda152e82b9e3269063be4c411e43583ae4109dc4d",
+          "query": "deep sea anglerfish",
+          "keywords": [
+            "deep sea anglerfish"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 5,
+            "aesthetics": 4,
+            "composition": 5,
+            "background": 5,
+            "tone": 4,
+            "fit": 5,
+            "resolution": 4,
+            "license": true
+          },
+          "score": 46,
+          "rank": 1
+        },
+        {
+          "id": "wm15326911",
+          "description": "MelanocetusJohnsoniiFord.jpg",
+          "author": "G. H. Ford",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/MelanocetusJohnsoniiFord.jpg/1920px-MelanocetusJohnsoniiFord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=15326911",
+          "provider": "Wikimedia Commons",
+          "order": 4,
+          "width": 1920,
+          "height": 1477,
+          "file": "d06bbb33efff10492db15c656fe2c1947cb9754393aed6e01083c78be389eddb.jpg",
+          "sha256": "d06bbb33efff10492db15c656fe2c1947cb9754393aed6e01083c78be389eddb",
+          "query": "deep sea anglerfish",
+          "keywords": [
+            "deep sea anglerfish"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 5,
+            "aesthetics": 4,
+            "composition": 4,
+            "background": 5,
+            "tone": 4,
+            "fit": 4,
+            "resolution": 5,
+            "license": true
+          },
+          "score": 45,
+          "rank": 2
+        },
+        {
+          "id": "wm29966764",
+          "description": "Prickly anglerfish.jpg",
+          "author": "Canley",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Prickly_anglerfish.jpg/1920px-Prickly_anglerfish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=29966764",
+          "provider": "Wikimedia Commons",
+          "order": 1,
+          "width": 1920,
+          "height": 1440,
+          "file": "f556cf065c1e6aca78d70c0f30bf2102dca11dda84c9ae789514ff8dceddebbf.jpg",
+          "sha256": "f556cf065c1e6aca78d70c0f30bf2102dca11dda84c9ae789514ff8dceddebbf",
+          "query": "deep sea anglerfish",
+          "keywords": [
+            "deep sea anglerfish"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 3,
+            "aesthetics": 2,
+            "composition": 3,
+            "background": 2,
+            "tone": 2,
+            "fit": 2,
+            "resolution": 5,
+            "license": true
+          },
+          "score": 27,
+          "rank": 3
+        }
+      ],
+      "framing": {
+        "box": [
+          0.06,
+          0.08,
+          0.92,
+          0.88
+        ],
+        "scene": false,
+        "matte": true,
+        "pin": [
+          0.598,
+          0.101,
+          "빛을 내는 미끼"
+        ]
+      }
+    },
+    {
+      "page": 4,
+      "query": "vampire squid",
+      "message": "줍는 먹이와 붙잡는 먹이",
+      "choice": "wm10269249",
+      "rationale": "9번은 흡혈오징어의 특징적인 막과 몸을 보여 주는 삽화이며, 10번은 종의 형태가 불명확하고 7번은 다른 생물이다.",
+      "candidates": [
+        {
+          "id": "wm10269249",
+          "description": "Vampyroteuthis infernalis.jpg",
+          "author": "Carl Chun",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Vampyroteuthis_infernalis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "url": "https://commons.wikimedia.org/?curid=10269249",
+          "provider": "Wikimedia Commons",
+          "order": 2,
+          "width": 1701,
+          "height": 1149,
+          "file": "72bd119e63833f9337f7c94e752b0bda4ab77d15b71603b99cfb798a3bdd9fd3.jpg",
+          "sha256": "72bd119e63833f9337f7c94e752b0bda4ab77d15b71603b99cfb798a3bdd9fd3",
+          "query": "vampire squid",
+          "keywords": [
+            "vampire squid"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 5,
+            "aesthetics": 5,
+            "composition": 5,
+            "background": 5,
+            "tone": 4,
+            "fit": 5,
+            "resolution": 5,
+            "license": true
+          },
+          "score": 49,
+          "rank": 1
+        },
+        {
+          "id": "wm100328909",
+          "description": "Vampire squid vintage poster.jpg",
+          "author": "Free Public Domain Illustrations by rawpixel",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Vampire_squid_vintage_poster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "url": "https://commons.wikimedia.org/?curid=100328909",
+          "provider": "Wikimedia Commons",
+          "order": 3,
+          "width": 1667,
+          "height": 2500,
+          "file": "3bdba00e28cc9431c8b1eea43472a7617a7aba2bd6ea36fc84ca7b00e00de6f6.jpg",
+          "sha256": "3bdba00e28cc9431c8b1eea43472a7617a7aba2bd6ea36fc84ca7b00e00de6f6",
+          "query": "vampire squid",
+          "keywords": [
+            "vampire squid"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 3,
+            "aesthetics": 3,
+            "composition": 3,
+            "background": 5,
+            "tone": 3,
+            "fit": 2,
+            "resolution": 5,
+            "license": true
+          },
+          "score": 33,
+          "rank": 2
+        },
+        {
+          "id": "wm762761",
+          "description": "Melanocetus murrayi (Murrays abyssal anglerfish).jpg",
+          "author": "R. Mintern",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Melanocetus_murrayi_%28Murrays_abyssal_anglerfish%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "url": "https://commons.wikimedia.org/?curid=762761",
+          "provider": "Wikimedia Commons",
+          "order": 3,
+          "width": 1483,
+          "height": 887,
+          "file": "63f8d50b6b193070afb2a3bda152e82b9e3269063be4c411e43583ae4109dc4d.jpg",
+          "sha256": "63f8d50b6b193070afb2a3bda152e82b9e3269063be4c411e43583ae4109dc4d",
+          "query": "deep sea anglerfish",
+          "keywords": [
+            "deep sea anglerfish"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 1,
+            "aesthetics": 4,
+            "composition": 5,
+            "background": 5,
+            "tone": 4,
+            "fit": 1,
+            "resolution": 4,
+            "license": true
+          },
+          "score": 30,
+          "rank": 3
+        }
+      ],
+      "framing": {
+        "box": [
+          0.1,
+          0.16,
+          0.89,
+          0.82
+        ],
+        "scene": false,
+        "matte": true,
+        "pin": null
+      }
+    },
+    {
+      "page": 5,
+      "query": "giant tube worm",
+      "message": "뜨거운 샘 곁의 관벌레",
+      "choice": "wm157799403",
+      "rationale": "16번은 붉은 아가미와 흰 관이 어두운 바다에서 선명하게 드러나며, 17번보다 구도가 안정적이고 15번보다 관찰 부위가 명확하다.",
+      "candidates": [
+        {
+          "id": "wm157799403",
+          "description": "Vers tubicoles géants (Riftia pachyptila) (Ifremer 00568-67973 - 25086).jpg",
+          "author": "null",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Vers_tubicoles_g%C3%A9ants_%28Riftia_pachyptila%29_%28Ifremer_00568-67973_-_25086%29.jpg/1920px-Vers_tubicoles_g%C3%A9ants_%28Riftia_pachyptila%29_%28Ifremer_00568-67973_-_25086%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=157799403",
+          "provider": "Wikimedia Commons",
+          "order": 6,
+          "width": 1920,
+          "height": 1282,
+          "file": "849bd2309055431eb65d58b98867a2e7dd85c444f69436c15f38a5a67d72a644.jpg",
+          "sha256": "849bd2309055431eb65d58b98867a2e7dd85c444f69436c15f38a5a67d72a644",
+          "query": "giant tube worm",
+          "keywords": [
+            "giant tube worm"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 5,
+            "aesthetics": 5,
+            "composition": 5,
+            "background": 5,
+            "tone": 5,
+            "fit": 5,
+            "resolution": 5,
+            "license": true
+          },
+          "score": 50,
+          "rank": 1
+        },
+        {
+          "id": "wm157799397",
+          "description": "Vers tubicoles géants (Riftia pachyptila) (Ifremer 00568-67973 - 25085).jpg",
+          "author": "null",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Vers_tubicoles_g%C3%A9ants_%28Riftia_pachyptila%29_%28Ifremer_00568-67973_-_25085%29.jpg/1920px-Vers_tubicoles_g%C3%A9ants_%28Riftia_pachyptila%29_%28Ifremer_00568-67973_-_25085%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=157799397",
+          "provider": "Wikimedia Commons",
+          "order": 7,
+          "width": 1920,
+          "height": 1282,
+          "file": "5f38872b1cfdfaa05678c5deb4c68f99b24af7baf9b5e69a9013d198ebcad39a.jpg",
+          "sha256": "5f38872b1cfdfaa05678c5deb4c68f99b24af7baf9b5e69a9013d198ebcad39a",
+          "query": "giant tube worm",
+          "keywords": [
+            "giant tube worm"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 5,
+            "aesthetics": 5,
+            "composition": 4,
+            "background": 5,
+            "tone": 5,
+            "fit": 5,
+            "resolution": 5,
+            "license": true
+          },
+          "score": 49,
+          "rank": 2
+        },
+        {
+          "id": "wm157799390",
+          "description": "Vers tubicoles géants (Riftia pachyptila) (Ifremer 00568-67973 - 32843).jpg",
+          "author": "null",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Vers_tubicoles_g%C3%A9ants_%28Riftia_pachyptila%29_%28Ifremer_00568-67973_-_32843%29.jpg/1920px-Vers_tubicoles_g%C3%A9ants_%28Riftia_pachyptila%29_%28Ifremer_00568-67973_-_32843%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=157799390",
+          "provider": "Wikimedia Commons",
+          "order": 5,
+          "width": 1920,
+          "height": 1282,
+          "file": "c93155e7428b2f8fe43ca24022a823cd4a74eab5c4d5dba6da9be59c86763d77.jpg",
+          "sha256": "c93155e7428b2f8fe43ca24022a823cd4a74eab5c4d5dba6da9be59c86763d77",
+          "query": "giant tube worm",
+          "keywords": [
+            "giant tube worm"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 5,
+            "aesthetics": 4,
+            "composition": 4,
+            "background": 4,
+            "tone": 5,
+            "fit": 4,
+            "resolution": 5,
+            "license": true
+          },
+          "score": 45,
+          "rank": 3
+        }
+      ],
+      "framing": {
+        "box": [
+          0.12,
+          0.11,
+          0.75,
+          1
+        ],
+        "scene": true,
+        "matte": false,
+        "pin": [
+          0.225,
+          0.392,
+          "붉은 아가미"
+        ]
+      }
+    },
+    {
+      "page": 6,
+      "query": "whale fall",
+      "message": "한 마리의 고래가 남긴 먹이",
+      "choice": "wm16243613",
+      "rationale": "20번은 심해 바닥의 고래 사체와 주변 생물을 보여 주며 분포 지도인 19번과 육상의 사고 사진인 21번보다 적합하다.",
+      "candidates": [
+        {
+          "id": "wm16243613",
+          "description": "Whalefall hires.jpg",
+          "author": "Craig Smith NOAA",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Whalefall_hires.jpg/1920px-Whalefall_hires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=16243613",
+          "provider": "Wikimedia Commons",
+          "order": 4,
+          "width": 1920,
+          "height": 1440,
+          "file": "1119baa6980f9e37b99ae73cd6324539f508e9da70984b14bce3b00810682955.jpg",
+          "sha256": "1119baa6980f9e37b99ae73cd6324539f508e9da70984b14bce3b00810682955",
+          "query": "whale fall",
+          "keywords": [
+            "whale fall"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 5,
+            "aesthetics": 4,
+            "composition": 4,
+            "background": 4,
+            "tone": 4,
+            "fit": 5,
+            "resolution": 5,
+            "license": true
+          },
+          "score": 45,
+          "rank": 1
+        },
+        {
+          "id": "wm118806615",
+          "description": "Distribution of known whale falls.jpg",
+          "author": "Li Qihui, Liu Yaping, Li Guo, Wang Zhikai, Zheng Zheng, Sun Yuyang, Lei Ningfei, Li Qi, Zhang Weizhen",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Distribution_of_known_whale_falls.jpg/1920px-Distribution_of_known_whale_falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=118806615",
+          "provider": "Wikimedia Commons",
+          "order": 3,
+          "width": 1920,
+          "height": 1016,
+          "file": "6f034037175d297072062f11db7056ba3e5ef53aa0dd21a88764a3a2e85618e2.jpg",
+          "sha256": "6f034037175d297072062f11db7056ba3e5ef53aa0dd21a88764a3a2e85618e2",
+          "query": "whale fall",
+          "keywords": [
+            "whale fall"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 2,
+            "aesthetics": 2,
+            "composition": 3,
+            "background": 3,
+            "tone": 3,
+            "fit": 2,
+            "resolution": 5,
+            "license": true
+          },
+          "score": 26,
+          "rank": 2
+        },
+        {
+          "id": "wm203662793",
+          "description": "Car damaged by falling blubber for exploding whale in Oregon 1970.jpg",
+          "author": "Larry Bacon",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Car_damaged_by_falling_blubber_for_exploding_whale_in_Oregon_1970.jpg/1920px-Car_damaged_by_falling_blubber_for_exploding_whale_in_Oregon_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "url": "https://commons.wikimedia.org/?curid=203662793",
+          "provider": "Wikimedia Commons",
+          "order": 9,
+          "width": 1920,
+          "height": 1123,
+          "file": "61d3d2f5712667b2f54adc8f90b1c6d487db9a5d18c524c7ea3ea3796b6327cc.jpg",
+          "sha256": "61d3d2f5712667b2f54adc8f90b1c6d487db9a5d18c524c7ea3ea3796b6327cc",
+          "query": "whale fall",
+          "keywords": [
+            "whale fall"
+          ],
+          "quality": 3,
+          "scores": {
+            "accuracy": 1,
+            "aesthetics": 2,
+            "composition": 2,
+            "background": 2,
+            "tone": 2,
+            "fit": 1,
+            "resolution": 5,
+            "license": true
+          },
+          "score": 19,
+          "rank": 3
+        }
+      ],
+      "framing": {
+        "box": [
+          0.01,
+          0.15,
+          0.99,
+          0.96
+        ],
+        "scene": true,
+        "matte": false,
+        "pin": [
+          0.41,
+          0.63,
+          "고래 뼈"
+        ]
+      }
+    }
+  ]
+}

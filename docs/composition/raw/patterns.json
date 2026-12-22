@@ -1,0 +1,84 @@
+{
+  "report": {
+    "issues": [],
+    "rendered": true
+  },
+  "layout": [
+    "full-bleed",
+    "split",
+    "annotated",
+    "cutout",
+    "editorial-grid",
+    "collage",
+    "asymmetric",
+    "framed"
+  ],
+  "credits": [
+    [
+      {
+        "url": "https://unsplash.com/photos/gray-spacecraft-taking-off-during-daytime-OHOU-5UVIYQ",
+        "author": "SpaceX",
+        "licenseUrl": "https://unsplash.com/license"
+      }
+    ],
+    [
+      {
+        "url": "https://unsplash.com/photos/astronaut-in-spacesuit-floating-in-space-Yj1M5riCKk4",
+        "author": "NASA",
+        "licenseUrl": "https://unsplash.com/license"
+      }
+    ],
+    [
+      {
+        "url": "https://unsplash.com/photos/earth-above-the-lunar-surface-xFO2Xt33xgI",
+        "author": "NASA",
+        "licenseUrl": "https://unsplash.com/license"
+      }
+    ],
+    [
+      {
+        "url": "https://unsplash.com/photos/earth-with-clouds-above-the-african-continent-vhSz50AaFAs",
+        "author": "NASA",
+        "licenseUrl": "https://unsplash.com/license"
+      }
+    ],
+    [
+      {
+        "url": "https://unsplash.com/photos/gray-spacecraft-taking-off-during-daytime-OHOU-5UVIYQ",
+        "author": "SpaceX",
+        "licenseUrl": "https://unsplash.com/license"
+      },
+      {
+        "url": "https://unsplash.com/photos/earth-above-the-lunar-surface-xFO2Xt33xgI",
+        "author": "NASA",
+        "licenseUrl": "https://unsplash.com/license"
+      }
+    ],
+    [
+      {
+        "url": "https://unsplash.com/photos/gray-spacecraft-taking-off-during-daytime-OHOU-5UVIYQ",
+        "author": "SpaceX",
+        "licenseUrl": "https://unsplash.com/license"
+      },
+      {
+        "url": "https://unsplash.com/photos/astronaut-in-spacesuit-floating-in-space-Yj1M5riCKk4",
+        "author": "NASA",
+        "licenseUrl": "https://unsplash.com/license"
+      }
+    ],
+    [
+      {
+        "url": "https://unsplash.com/photos/view-of-earth-and-satellite-yZygONrUBe8",
+        "author": "NASA",
+        "licenseUrl": "https://unsplash.com/license"
+      }
+    ],
+    [
+      {
+        "url": "https://unsplash.com/photos/earth-above-the-lunar-surface-xFO2Xt33xgI",
+        "author": "NASA",
+        "licenseUrl": "https://unsplash.com/license"
+      }
+    ]
+  ]
+}

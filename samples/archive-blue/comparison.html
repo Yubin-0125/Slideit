@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slideit · 파란 문서 디자인 검수</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1800px;background:#f4f8ff;color:#121d35;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;padding:4vw}h1{font-size:clamp(28px,3vw,48px);line-height:1.3;margin:8px 0;color:#004fd0;letter-spacing:-.04em}header{padding-bottom:20px}a{color:#1456d1;text-decoration:none}a:hover{text-decoration:underline}p{margin:6px 0}section{border-top:1px solid #b6ccef;padding:20px 0 28px}
+h2{font-size:20px;margin:0 0 12px}article{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}article a{font-size:13px;font-weight:650}figure{margin:6px 0 12px;aspect-ratio:16/9;overflow:hidden;position:relative;background:white;box-shadow:0 1px 10px #2345aa12}img{display:block;width:100%;height:100%;position:absolute}article a:hover figure{outline:2px solid #1456d1}small{font-size:14px;color:#3d5273}
+@media(max-width:800px){article{grid-template-columns:1fr}article a{max-width:600px}body{padding:20px}}
+</style>
+<header><a href="references/blue.png">첨부 이미지</a>　 <a href="AI-Developer-Blue.pptx">PPTX</a>　 <a href="AI-Developer-Blue.pdf">PDF</a>
+<h1>AI 시대에 개발자로 살아남는 법</h1>
+<p>왼쪽은 첨부 이미지에서 해당 레이아웃을 확대한 모습입니다. 각 화면을 누르면 원본을 볼 수 있습니다.</p></header>
+<main></main>
+<script>
+const ref='references/blue.png'
+const sections=[
+['표지',[28,31,392,220],'파란 문서 프레임과 포개진 종이, 두께가 다른 제목 두 줄을 적용했습니다. QR은 발표의 첫 질문을 담고 있습니다.'],
+['동아리 신청 앱',[291,267,124,70],'파란 띠 아래에 사진과 질문을 배치하고 오른쪽에 정원 30명을 5열 6행으로 나타냈습니다.'],
+['AI의 제안 검토',[161,267,124,70],'중앙 폴더 아래에 검토할 코드를 배치했습니다. 다음 장의 수정식과 비교할 수 있습니다.'],
+['경계값 테스트',[161,344,124,70],'가로 단계 표시를 세 입력값에 맞게 나누고 마감 기준이 되는 30명을 강조했습니다.'],
+['다음 프로젝트에서 해 볼 일',[31,344,124,70],'세 개의 문서 탭과 원형 삽화에 조건 작성, 경계값 테스트, 커밋 기록을 대응시켰습니다.']]
+document.querySelector('main').innerHTML=sections.map(([title,[x,y,w,h],caption],j)=>{
+ const i=j+1
+ const crop='left:'+(-100*x/w)+'%;top:'+(-100*y/h)+'%;width:'+(44700/w)+'%;height:'+(44700/h)+'%'
+ return '<section><h2>0'+i+'　'+title+'</h2><article>'+[[ref,'첨부 레퍼런스',crop],['screenshots/browser/'+i+'.png','Slideit · Chromium',''],['screenshots/pptx/'+i+'.png','PPTX · LibreOffice PDF','']].map(([url,label,style])=>'<a href="'+url+'" target="_blank">'+label+'<figure><img style="'+style+'" src="'+url+'" alt="'+label+' '+title+'"></figure></a>').join('')+'</article><small>'+caption+'</small></section>'
+}).join('')
+</script></html>

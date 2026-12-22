@@ -1,0 +1,102 @@
+{
+  "slug": "architecture",
+  "requirements": {
+    "topic": "도시를 바꾸는 건축",
+    "details": "",
+    "designNotes": "",
+    "slideCount": 5,
+    "references": []
+  },
+  "method": "Legacy Slideit Jobs.enqueue, CLI --sandbox read-only, up to two isolated projects in parallel, Chromium against local dist",
+  "startTime": "2026-12-21T04:08:02.774Z",
+  "totalMs": 60602.87,
+  "state": "completed",
+  "callCount": 1,
+  "usage": {
+    "input_tokens": 16051,
+    "cached_input_tokens": 8960,
+    "output_tokens": 3061
+  },
+  "calls": [
+    {
+      "promptBytes": 6845,
+      "attachments": 1,
+      "items": {
+        "agent_message": 1
+      },
+      "usage": {
+        "input_tokens": 16051,
+        "cached_input_tokens": 8960,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3061,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 9754,
+      "ms": 59738.7
+    }
+  ],
+  "spans": [
+    {
+      "stage": "initialize",
+      "ms": 1.54
+    },
+    {
+      "stage": "resolveInputs",
+      "ms": 1.64
+    },
+    {
+      "stage": "prepareVisuals",
+      "ms": 261.03
+    },
+    {
+      "stage": "promptSetup",
+      "ms": 0.71
+    },
+    {
+      "stage": "codex",
+      "ms": 59739.27
+    },
+    {
+      "stage": "parse",
+      "ms": 4.18
+    },
+    {
+      "stage": "resolveVisuals",
+      "ms": 1.09
+    },
+    {
+      "stage": "validate",
+      "ms": 5.53
+    },
+    {
+      "stage": "prepareAudit",
+      "ms": 1.71
+    },
+    {
+      "stage": "geometry",
+      "ms": 0.32
+    },
+    {
+      "stage": "browserStart",
+      "ms": 379.22
+    },
+    {
+      "stage": "render",
+      "ms": 188.73
+    },
+    {
+      "stage": "technicalReview",
+      "ms": 0.18
+    },
+    {
+      "stage": "auditEnd",
+      "ms": 14.54,
+      "rendered": true,
+      "issues": 0
+    },
+    {
+      "stage": "publish",
+      "ms": 3.15
+    }
+  ]
+}

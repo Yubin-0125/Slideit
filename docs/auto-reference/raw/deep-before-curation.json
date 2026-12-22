@@ -1,0 +1,320 @@
+{
+  "decisions": [
+    {
+      "page": 0,
+      "query": "심해 아귀 발광기관",
+      "message": "심해에는 어떤 생물이 살고 있을까?",
+      "choice": "fish",
+      "rationale": "물고기 일러스트 일치하는 시각 단서 생물 실제 관찰 장면과 일치하는 근접 사진",
+      "candidates": [
+        {
+          "id": "fish",
+          "keywords": [
+            "물고기",
+            "바다",
+            "생물",
+            "어류"
+          ],
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Fish/3D/fish_3d.png",
+          "sha256": "d219342f1f416f2a89b5f6d412743bc809ac75d3be3d8cff0bc0cf5af5e288fa",
+          "file": "fish.png",
+          "author": "Microsoft",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+          "width": 256,
+          "height": 256,
+          "kind": "illustration",
+          "quality": 5,
+          "focus": "center",
+          "tone": "mixed",
+          "description": "물고기 일러스트",
+          "score": 25,
+          "scores": {
+            "relevance": 1,
+            "composition": 4,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 4
+          },
+          "tags": [
+            "생물"
+          ]
+        },
+        {
+          "id": "airplane",
+          "keywords": [
+            "비행기",
+            "여행",
+            "항공"
+          ],
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Airplane/3D/airplane_3d.png",
+          "sha256": "dda8d8e9ccaca71973f4ee75fcab085dcffbb89f3987a9d2cc5401f186268fa1",
+          "file": "airplane.png",
+          "author": "Microsoft",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+          "width": 256,
+          "height": 256,
+          "kind": "illustration",
+          "quality": 5,
+          "focus": "center",
+          "tone": "mixed",
+          "description": "비행기 일러스트",
+          "score": 22,
+          "scores": {
+            "relevance": 0,
+            "composition": 4,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 4
+          },
+          "tags": []
+        },
+        {
+          "id": "alarm_clock",
+          "keywords": [
+            "기상",
+            "아침",
+            "시간",
+            "수면"
+          ],
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Alarm%20clock/3D/alarm_clock_3d.png",
+          "sha256": "1aa6929e1baa440db535fd321868dc76ddd888bf3e4f4333d37800ff2ec41c74",
+          "file": "alarm_clock.png",
+          "author": "Microsoft",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+          "width": 256,
+          "height": 256,
+          "kind": "illustration",
+          "quality": 5,
+          "focus": "center",
+          "tone": "mixed",
+          "description": "기상 일러스트",
+          "score": 22,
+          "scores": {
+            "relevance": 0,
+            "composition": 4,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 4
+          },
+          "tags": []
+        },
+        {
+          "id": "ant",
+          "keywords": [
+            "개미",
+            "곤충",
+            "개미집",
+            "일개미"
+          ],
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Ant/3D/ant_3d.png",
+          "sha256": "6c567df5af574862b30ad67f03133546089d4d5ad47db37670e01c62ece6e383",
+          "file": "ant.png",
+          "author": "Microsoft",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+          "width": 256,
+          "height": 256,
+          "kind": "illustration",
+          "quality": 5,
+          "focus": "center",
+          "tone": "mixed",
+          "description": "개미 일러스트",
+          "score": 22,
+          "scores": {
+            "relevance": 0,
+            "composition": 4,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 4
+          },
+          "tags": []
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "query": "심해 해저 잠수정 어둠",
+      "message": "햇빛이 닿지 않는 바다",
+      "choice": "sun",
+      "rationale": "태양 일러스트 일치하는 시각 단서 햇빛 실제 관찰 장면과 일치하는 근접 사진",
+      "candidates": [
+        {
+          "id": "sun",
+          "keywords": [
+            "태양",
+            "햇빛",
+            "태양열",
+            "태양광"
+          ],
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sun/3D/sun_3d.png",
+          "sha256": "c9bb15d03d4b1e6151d97e12119ac93bbd2bcb5e713a49c1fcfc11ece54caec1",
+          "file": "sun.png",
+          "author": "Microsoft",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+          "width": 256,
+          "height": 256,
+          "kind": "illustration",
+          "quality": 5,
+          "focus": "center",
+          "tone": "mixed",
+          "description": "태양 일러스트",
+          "score": 25,
+          "scores": {
+            "relevance": 1,
+            "composition": 3,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 5
+          },
+          "tags": [
+            "햇빛"
+          ]
+        },
+        {
+          "id": "fish",
+          "keywords": [
+            "물고기",
+            "바다",
+            "생물",
+            "어류"
+          ],
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Fish/3D/fish_3d.png",
+          "sha256": "d219342f1f416f2a89b5f6d412743bc809ac75d3be3d8cff0bc0cf5af5e288fa",
+          "file": "fish.png",
+          "author": "Microsoft",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+          "width": 256,
+          "height": 256,
+          "kind": "illustration",
+          "quality": 5,
+          "focus": "center",
+          "tone": "mixed",
+          "description": "물고기 일러스트",
+          "score": 28,
+          "scores": {
+            "relevance": 2,
+            "composition": 3,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 5
+          },
+          "tags": [
+            "바다",
+            "생물"
+          ]
+        },
+        {
+          "id": "water_wave",
+          "keywords": [
+            "파도",
+            "바다",
+            "해양",
+            "수력"
+          ],
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Water%20wave/3D/water_wave_3d.png",
+          "sha256": "b9e2164113966a33f547f336ba5e8b3517bdc28dca7a6646fc3ade9d99e2454c",
+          "file": "water_wave.png",
+          "author": "Microsoft",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+          "width": 256,
+          "height": 256,
+          "kind": "illustration",
+          "quality": 5,
+          "focus": "center",
+          "tone": "mixed",
+          "description": "파도 일러스트",
+          "score": 25,
+          "scores": {
+            "relevance": 1,
+            "composition": 3,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 5
+          },
+          "tags": [
+            "바다"
+          ]
+        },
+        {
+          "id": "whale",
+          "keywords": [
+            "고래",
+            "바다",
+            "해양",
+            "생태계"
+          ],
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Whale/3D/whale_3d.png",
+          "sha256": "f5c6da4e8e26ffff443017efec37f881b41c81f08320488ffa62bcbd1031b9ce",
+          "file": "whale.png",
+          "author": "Microsoft",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+          "width": 256,
+          "height": 256,
+          "kind": "illustration",
+          "quality": 5,
+          "focus": "center",
+          "tone": "mixed",
+          "description": "고래 일러스트",
+          "score": 25,
+          "scores": {
+            "relevance": 1,
+            "composition": 3,
+            "clarity": 4,
+            "aesthetics": 5,
+            "tone": 5
+          },
+          "tags": [
+            "바다"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "message": "빛을 만드는 두 가지 이유",
+      "query": "초롱아귀 발광 오징어",
+      "choice": null,
+      "fallback": "항목 비교",
+      "reason": "충분한 관련 후보 없음"
+    },
+    {
+      "page": 3,
+      "message": "큰 입으로 놓치지 않는 먹이",
+      "query": "풍선장어 큰 입 심해",
+      "choice": null,
+      "fallback": "타이포그래피",
+      "reason": "충분한 관련 후보 없음"
+    },
+    {
+      "page": 4,
+      "message": "높은 수압을 견디는 몸",
+      "query": "심해 꼼치 해파리 잠수정",
+      "choice": null,
+      "fallback": "타이포그래피",
+      "reason": "충분한 관련 후보 없음"
+    },
+    {
+      "page": 5,
+      "message": "뜨거운 물 주변의 생명",
+      "query": "열수 분출구 대형 관벌레 심해",
+      "choice": null,
+      "fallback": "타이포그래피",
+      "reason": "충분한 관련 후보 없음"
+    },
+    {
+      "page": 6,
+      "message": "관벌레가 양분을 얻는 길",
+      "query": "열수 분출구 관벌레 세균",
+      "choice": null,
+      "fallback": "단계 도식",
+      "reason": "순서 관계를 직접 표시"
+    }
+  ]
+}

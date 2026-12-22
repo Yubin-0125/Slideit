@@ -1,0 +1,535 @@
+{
+  "original": {
+    "layout": [
+      "full-bleed",
+      "asymmetric",
+      "annotated",
+      "split",
+      "framed",
+      "editorial-grid",
+      "framed",
+      "index",
+      "matrix",
+      "full-bleed"
+    ],
+    "requirements": {
+      "webImages": true,
+      "topic": "악어 탐구",
+      "details": "내용은 악어 보고서 느낌",
+      "slideCount": 10,
+      "designNotes": "배경은 하얀색, 색감있는 텍스트 메인 색감은 파란색으로",
+      "references": []
+    },
+    "ms": 87544.76,
+    "tokens": {
+      "input_tokens": 29556,
+      "cached_input_tokens": 14720,
+      "output_tokens": 2950
+    },
+    "calls": [
+      {
+        "ms": 32964.27,
+        "role": "plan",
+        "usage": {
+          "input_tokens": 7844,
+          "cached_input_tokens": 4864,
+          "output_tokens": 1511,
+          "reasoning_output_tokens": 0
+        }
+      },
+      {
+        "ms": 25665.34,
+        "role": "curation",
+        "usage": {
+          "input_tokens": 11506,
+          "cached_input_tokens": 4992,
+          "output_tokens": 1010,
+          "reasoning_output_tokens": 0
+        }
+      },
+      {
+        "ms": 14272.35,
+        "role": "review",
+        "usage": {
+          "input_tokens": 10206,
+          "cached_input_tokens": 4864,
+          "output_tokens": 429,
+          "reasoning_output_tokens": 165
+        }
+      }
+    ],
+    "textColors": [
+      "#0C2745",
+      "#1769AA",
+      "#FFFFFF"
+    ],
+    "lineNames": [
+      "강조선",
+      "확대 연결선",
+      "강조선",
+      "구분선",
+      "구분선",
+      "구분선",
+      "강조선",
+      "구분선",
+      "강조선",
+      "구분선",
+      "구분선",
+      "구분선",
+      "구분선",
+      "구분선",
+      "구분선",
+      "구분선",
+      "구분선",
+      "강조선"
+    ],
+    "titleLines": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "page2": [
+      {
+        "x": 132,
+        "y": 420,
+        "width": 1457,
+        "height": 660
+      }
+    ],
+    "page4": [
+      "등에서 배로\n이어지는 피부",
+      "몸의 부위에 따라 비늘의 모양과\n두께가 달라 겉모습에도 차이가 난다.",
+      "등",
+      "두드러진 비늘이\n이어진다",
+      "옆구리",
+      "등보다 작은\n비늘이 보인다",
+      "배",
+      "비교적 납작한\n비늘이 놓인다"
+    ],
+    "page4Length": 79
+  },
+  "old": {
+    "layout": [
+      "full-bleed",
+      "asymmetric",
+      "annotated",
+      "editorial-grid",
+      "framed",
+      "editorial-grid",
+      "framed",
+      "index",
+      "matrix",
+      "full-bleed"
+    ],
+    "textColors": [
+      "#000000",
+      "#085ADD",
+      "#575757",
+      "#FFFFFF"
+    ],
+    "lineNames": [
+      "확대 연결선"
+    ],
+    "titleLines": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1
+    ],
+    "page2": [
+      {
+        "x": 225.5,
+        "y": 360,
+        "width": 1469,
+        "height": 656
+      }
+    ],
+    "page4": [
+      "등에서 배로 이어지는 피부",
+      "몸의 부위에 따라 비늘의 모양과\n두께가 달라 겉모습에도 차이가 난다.",
+      "등",
+      "두드러진 비늘이 이어진다",
+      "옆구리",
+      "등보다 작은 비늘이 보인다",
+      "배",
+      "비교적 납작한 비늘이 놓인다"
+    ],
+    "page4Length": 79,
+    "replayMs": 2698.7,
+    "issues": [],
+    "panels": [
+      {
+        "id": "p2-5",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      },
+      {
+        "id": "p3-3",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      },
+      {
+        "id": "p4-4",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      },
+      {
+        "id": "p5-3",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      },
+      {
+        "id": "p6-5",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      },
+      {
+        "id": "p6-8",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      },
+      {
+        "id": "p7-3",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      }
+    ],
+    "verifiedPptxImages": 10
+  },
+  "study": {
+    "layout": [
+      "full-bleed",
+      "asymmetric",
+      "annotated",
+      "editorial-grid",
+      "split",
+      "framed",
+      "editorial-grid",
+      "timeline",
+      "asymmetric",
+      "full-bleed"
+    ],
+    "requirements": {
+      "webImages": true,
+      "topic": "악어 탐구",
+      "details": "내용은 악어 보고서 느낌",
+      "slideCount": 10,
+      "designNotes": "배경은 하얀색, 색감있는 텍스트 메인 색감은 파란색으로",
+      "references": []
+    },
+    "ms": 81618.22,
+    "tokens": {
+      "input_tokens": 29234,
+      "cached_input_tokens": 14720,
+      "output_tokens": 2590
+    },
+    "calls": [
+      {
+        "ms": 30789.62,
+        "role": "plan",
+        "usage": {
+          "input_tokens": 7900,
+          "cached_input_tokens": 4864,
+          "output_tokens": 1278,
+          "reasoning_output_tokens": 0
+        }
+      },
+      {
+        "ms": 23815.61,
+        "role": "curation",
+        "usage": {
+          "input_tokens": 11152,
+          "cached_input_tokens": 4992,
+          "output_tokens": 971,
+          "reasoning_output_tokens": 0
+        }
+      },
+      {
+        "ms": 12661.76,
+        "role": "review",
+        "usage": {
+          "input_tokens": 10182,
+          "cached_input_tokens": 4864,
+          "output_tokens": 341,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "textColors": [
+      "#000000",
+      "#085ADD",
+      "#575757",
+      "#FFFFFF"
+    ],
+    "lineNames": [
+      "확대 연결선"
+    ],
+    "titleLines": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "page2": [
+      {
+        "x": 406.5,
+        "y": 360,
+        "width": 1107,
+        "height": 656
+      }
+    ],
+    "page4": [
+      "몸을 감싼 비늘",
+      "악어의 몸을 덮은 비늘은 부위에\n따라 모양과 두께가 다르다.",
+      "등",
+      "두껍고 도드라짐",
+      "배",
+      "비교적 평평함"
+    ],
+    "page4Length": 46,
+    "replayMs": 2465.8,
+    "issues": [],
+    "panels": [
+      {
+        "id": "p2-5",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      },
+      {
+        "id": "p3-3",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      },
+      {
+        "id": "p4-4",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      },
+      {
+        "id": "p6-3",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      },
+      {
+        "id": "p7-4",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      },
+      {
+        "id": "p9-5",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      }
+    ],
+    "verifiedPptxImages": 10
+  },
+  "space": {
+    "layout": [
+      "framed",
+      "index",
+      "asymmetric",
+      "timeline",
+      "full-bleed"
+    ],
+    "requirements": {
+      "webImages": true,
+      "topic": "우주 탐사의 역사",
+      "details": "과학 동아리 발표",
+      "slideCount": 5,
+      "designNotes": "검은 배경, 메인 색상 #F6AA40",
+      "references": []
+    },
+    "ms": 53633.56,
+    "tokens": {
+      "input_tokens": 27090,
+      "cached_input_tokens": 14720,
+      "output_tokens": 1343
+    },
+    "calls": [
+      {
+        "ms": 17222.92,
+        "role": "plan",
+        "usage": {
+          "input_tokens": 8092,
+          "cached_input_tokens": 4864,
+          "output_tokens": 637,
+          "reasoning_output_tokens": 0
+        }
+      },
+      {
+        "ms": 14773.78,
+        "role": "curation",
+        "usage": {
+          "input_tokens": 10235,
+          "cached_input_tokens": 4992,
+          "output_tokens": 338,
+          "reasoning_output_tokens": 0
+        }
+      },
+      {
+        "ms": 14263.86,
+        "role": "review",
+        "usage": {
+          "input_tokens": 8763,
+          "cached_input_tokens": 4864,
+          "output_tokens": 368,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "textColors": [
+      "#CCCCCC",
+      "#F6AA40",
+      "#FFFFFF"
+    ],
+    "lineNames": [],
+    "titleLines": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "replayMs": 983.6,
+    "issues": [],
+    "panels": [
+      {
+        "id": "p1-3",
+        "radius": 20,
+        "outline": 1,
+        "stroke": "#FFFFFF"
+      },
+      {
+        "id": "p3-5",
+        "radius": 20,
+        "outline": 1,
+        "stroke": "#FFFFFF"
+      }
+    ],
+    "verifiedPptxImages": 3
+  },
+  "bread": {
+    "layout": [
+      "full-bleed",
+      "asymmetric",
+      "paths",
+      "editorial-grid",
+      "framed"
+    ],
+    "requirements": {
+      "webImages": true,
+      "topic": "빵이 부푸는 원리",
+      "details": "처음 빵을 만드는 사람에게 설명",
+      "slideCount": 5,
+      "designNotes": "배경은 흰색, 메인 색상은 초록색",
+      "references": []
+    },
+    "ms": 54223.67,
+    "tokens": {
+      "input_tokens": 27463,
+      "cached_input_tokens": 14720,
+      "output_tokens": 1238
+    },
+    "calls": [
+      {
+        "ms": 15041,
+        "role": "plan",
+        "usage": {
+          "input_tokens": 7906,
+          "cached_input_tokens": 4864,
+          "output_tokens": 520,
+          "reasoning_output_tokens": 0
+        }
+      },
+      {
+        "ms": 13833.53,
+        "role": "curation",
+        "usage": {
+          "input_tokens": 10848,
+          "cached_input_tokens": 4992,
+          "output_tokens": 455,
+          "reasoning_output_tokens": 0
+        }
+      },
+      {
+        "ms": 13142.75,
+        "role": "review",
+        "usage": {
+          "input_tokens": 8709,
+          "cached_input_tokens": 4864,
+          "output_tokens": 263,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "textColors": [
+      "#000000",
+      "#008048",
+      "#575757",
+      "#FFFFFF"
+    ],
+    "lineNames": [],
+    "titleLines": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "replayMs": 1270.2,
+    "issues": [],
+    "panels": [
+      {
+        "id": "p2-5",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      },
+      {
+        "id": "p4-4",
+        "radius": 20,
+        "outline": 1,
+        "stroke": "#000000"
+      },
+      {
+        "id": "p5-3",
+        "radius": 20,
+        "outline": 0,
+        "stroke": null
+      }
+    ],
+    "verifiedPptxImages": 4
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "mode": "creative",
+  "preset": "자연 및 과학",
+  "audience": "커피의 생산과 추출 과정이 궁금한 일반 청중",
+  "goal": "커피 열매가 수확과 가공, 볶기와 추출을 거쳐 한 잔이 되는 과정을 이해한다",
+  "palette": [
+    "#F5F7ED",
+    "#122F29",
+    "#006750",
+    "#D9E9D6"
+  ],
+  "typography": "Apple SD Gothic Neo 144 / 86 / 42px",
+  "layout": [
+    "cover-photo",
+    "spread",
+    "steps",
+    "aside",
+    "plate"
+  ],
+  "margin": 112,
+  "density": 3,
+  "imagery": "실제 관찰 장면과 일치하는 근접 사진",
+  "messages": [
+    "커피 한 잔의 여정",
+    "붉은 열매를 고르는 손",
+    "열매 속 씨앗을 꺼내다",
+    "열로 깨어나는 커피 향",
+    "물과 만나는 마지막 순간"
+  ]
+}

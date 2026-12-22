@@ -1,0 +1,30 @@
+{
+  "mode": "creative",
+  "preset": "기술",
+  "audience": "협업하며 코드를 작성하는 개발자",
+  "goal": "코드의 의도와 위험을 확인하고 실행 가능한 피드백을 주는 방법을 익힌다",
+  "palette": [
+    "#F1F6FA",
+    "#101D30",
+    "#1A46CA",
+    "#DDE8F8"
+  ],
+  "typography": "Apple SD Gothic Neo 124 / 82 / 40px",
+  "layout": [
+    "cover-photo",
+    "spread",
+    "plate",
+    "aside",
+    "feature"
+  ],
+  "margin": 112,
+  "density": 3,
+  "imagery": "실제 작업 화면과 구체적인 전후 비교",
+  "messages": [
+    "코드 리뷰를 잘하는 방법",
+    "변경의 목적부터 확인하기",
+    "리뷰에서 확인할 세 가지",
+    "판단보다 근거를 전하기",
+    "경계 사례를 함께 살피기"
+  ]
+}

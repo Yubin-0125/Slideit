@@ -1,0 +1,59 @@
+{
+  "mode": "creative",
+  "preset": "교육",
+  "audience": "도자기 제작 과정을 처음 배우는 학생",
+  "goal": "흙이 도자기로 완성되는 과정과 각 단계의 역할을 이해한다",
+  "autoReference": {
+    "title": "Hotel Sales Strategy",
+    "key": "folio",
+    "source": "https://www.slidescarnival.com/template/hotel-sales-strategy-slides/341608",
+    "reason": "공예 재료와 제작 장면을 중심으로 도자기의 형태와 질감을 보여주기에 적합하다",
+    "typography": "고대비 세리프 제목, 줄 간격이 넓은 목록과 금색 포인트",
+    "pages": [
+      {
+        "id": "9-0",
+        "composition": "사진 위 왼쪽 짙은 패널과 얇은 금색 경계"
+      },
+      {
+        "id": "9-3",
+        "composition": "왼쪽 번호별 정보 열과 오른쪽 세로 사진"
+      },
+      {
+        "id": "9-6",
+        "composition": "상단 제목 아래 단계별 화살표와 설명 열"
+      },
+      {
+        "id": "9-4",
+        "composition": "왼쪽 주 피사체와 오른쪽 고객 설명"
+      },
+      {
+        "id": "9-3",
+        "composition": "왼쪽 번호별 정보 열과 오른쪽 세로 사진"
+      }
+    ]
+  },
+  "palette": [
+    "#263817",
+    "#FFF9E6",
+    "#F2C55C",
+    "#354B22"
+  ],
+  "typography": "AppleMyungjo / Apple SD Gothic Neo 128 / 84 / 46px",
+  "layout": [
+    "window",
+    "index",
+    "paths",
+    "left",
+    "index"
+  ],
+  "margin": 132,
+  "density": 3,
+  "imagery": "구체적인 사물과 짧은 단계별 도해",
+  "messages": [
+    "도자기는 어떻게 만들어질까?",
+    "흙을 반죽해 준비하기",
+    "손과 물레로 형태 빚기",
+    "천천히 말리는 까닭",
+    "불을 거쳐 그릇 완성"
+  ]
+}

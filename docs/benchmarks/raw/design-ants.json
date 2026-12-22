@@ -1,0 +1,30 @@
+{
+  "mode": "creative",
+  "preset": "자연 및 과학",
+  "audience": "개미의 생태를 처음 배우는 청중",
+  "goal": "개미의 둥지 생활과 협력 방식을 구체적인 장면으로 이해한다",
+  "palette": [
+    "#FAFBFD",
+    "#0B2A54",
+    "#1676E8",
+    "#E3EFFC"
+  ],
+  "typography": "Apple SD Gothic Neo 144 / 86 / 42px",
+  "layout": [
+    "cover-photo",
+    "aside",
+    "spread",
+    "feature",
+    "plate"
+  ],
+  "margin": 112,
+  "density": 3,
+  "imagery": "실제 관찰 장면과 일치하는 근접 사진",
+  "messages": [
+    "개미의 생활",
+    "개미들이 사는 둥지",
+    "함께 나누는 일",
+    "더듬이로 나누는 신호",
+    "혼자와 함께 옮기기"
+  ]
+}

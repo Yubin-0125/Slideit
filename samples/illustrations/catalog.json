@@ -1,0 +1,894 @@
+[
+  {
+    "id": "airplane",
+    "keywords": [
+      "비행기",
+      "여행",
+      "항공"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Airplane/3D/airplane_3d.png",
+    "sha256": "dda8d8e9ccaca71973f4ee75fcab085dcffbb89f3987a9d2cc5401f186268fa1"
+  },
+  {
+    "id": "alarm_clock",
+    "keywords": [
+      "기상",
+      "아침",
+      "시간",
+      "수면"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Alarm%20clock/3D/alarm_clock_3d.png",
+    "sha256": "1aa6929e1baa440db535fd321868dc76ddd888bf3e4f4333d37800ff2ec41c74"
+  },
+  {
+    "id": "ant",
+    "keywords": [
+      "개미",
+      "곤충",
+      "개미집",
+      "일개미"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Ant/3D/ant_3d.png",
+    "sha256": "6c567df5af574862b30ad67f03133546089d4d5ad47db37670e01c62ece6e383"
+  },
+  {
+    "id": "artist_palette",
+    "keywords": [
+      "미술",
+      "색",
+      "디자인",
+      "그림"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Artist%20palette/3D/artist_palette_3d.png",
+    "sha256": "147e62f6523e7e923add4ed5497bf90982d22e04eb2e65ab916b743de2dbe1d2"
+  },
+  {
+    "id": "automobile",
+    "keywords": [
+      "자동차",
+      "교통",
+      "차량",
+      "운전"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Automobile/3D/automobile_3d.png",
+    "sha256": "0fabb870cfe90fb7ba7cebfa689a0e62012ff5658fd6cab05898573d9d268b73"
+  },
+  {
+    "id": "backpack",
+    "keywords": [
+      "책가방",
+      "등교",
+      "학생",
+      "학교"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Backpack/3D/backpack_3d.png",
+    "sha256": "f4b1256cc163f2102984a34edffd8b3e7b9d833288e838d6f3423695a61953a6"
+  },
+  {
+    "id": "bar_chart",
+    "keywords": [
+      "분석",
+      "데이터",
+      "차트",
+      "통계"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bar%20chart/3D/bar_chart_3d.png",
+    "sha256": "0d83833e992b128aa00b85220fc2f777516bbdeb92e9e1e019a7b715ecc6ef97"
+  },
+  {
+    "id": "basketball",
+    "keywords": [
+      "농구",
+      "운동",
+      "경기",
+      "스포츠"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Basketball/3D/basketball_3d.png",
+    "sha256": "cdca1c9b81130ab7b1f8da385984bfaba3f577176bb84b927ad70cfe367cecff"
+  },
+  {
+    "id": "battery",
+    "keywords": [
+      "배터리",
+      "충전",
+      "전기",
+      "저장"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Battery/3D/battery_3d.png",
+    "sha256": "99af4c4b9f7ba0619c4692dafa8f64c0db46e5defc47932ff0fca25f4c707cbd"
+  },
+  {
+    "id": "beans",
+    "keywords": [
+      "콩",
+      "원두",
+      "커피"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Beans/3D/beans_3d.png",
+    "sha256": "63511015219fdcad64c1df0e03d48c9ce6e19538029fb158669a829699416716"
+  },
+  {
+    "id": "bicycle",
+    "keywords": [
+      "자전거",
+      "이동",
+      "교통"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bicycle/3D/bicycle_3d.png",
+    "sha256": "69f1b75015c8cbdff5fee66ec656e66697657bd56e63f05e0f2e7420cb38d1f7"
+  },
+  {
+    "id": "books",
+    "keywords": [
+      "책",
+      "도서관",
+      "독서",
+      "교육"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Books/3D/books_3d.png",
+    "sha256": "36f75eaa1e1a849fc950f43962b447c206d96244858468240a6a81beaa97f7be"
+  },
+  {
+    "id": "brain",
+    "keywords": [
+      "뇌",
+      "학습",
+      "기억",
+      "인지",
+      "신경"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Brain/3D/brain_3d.png",
+    "sha256": "37906c3f0b0495215df114d72565a389496dc4c5b2af02398abf9dc7dc5a2a43"
+  },
+  {
+    "id": "bread",
+    "keywords": [
+      "빵",
+      "음식",
+      "밀가루"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bread/3D/bread_3d.png",
+    "sha256": "648d935809d028ce4b583a77a2206d11c54ff981d392703c7fb68dd5c90f0315"
+  },
+  {
+    "id": "briefcase",
+    "keywords": [
+      "직업",
+      "취업",
+      "업무",
+      "회사"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Briefcase/3D/briefcase_3d.png",
+    "sha256": "b1cee11c4212de4d401109251f79ee875762b88d8b64d89a82847b8ebc0878e0"
+  },
+  {
+    "id": "building_construction",
+    "keywords": [
+      "공사",
+      "건물",
+      "건축",
+      "설계"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Building%20construction/3D/building_construction_3d.png",
+    "sha256": "eb5fefdc87925b3a86084672c3bfa9c25d4b41dab01d19a1c3877ec6f2213b2b"
+  },
+  {
+    "id": "bus",
+    "keywords": [
+      "버스",
+      "대중교통",
+      "통학"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bus/3D/bus_3d.png",
+    "sha256": "d34d9d19e0d9f2751f464905561a29e6c0031fb43f24b3af5ed8d56586a6ed5d"
+  },
+  {
+    "id": "butterfly",
+    "keywords": [
+      "나비",
+      "성장",
+      "변태",
+      "번데기"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Butterfly/3D/butterfly_3d.png",
+    "sha256": "2ee52f94c6383dafdd29f471d04c17141563d7fff790d33e16781a751f72b397"
+  },
+  {
+    "id": "calendar",
+    "keywords": [
+      "달력",
+      "날짜",
+      "일정",
+      "계획"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Calendar/3D/calendar_3d.png",
+    "sha256": "7c377466753d5c5062e60edec0258ac78c512df423add89b2dd359035592d8ef"
+  },
+  {
+    "id": "camera",
+    "keywords": [
+      "카메라",
+      "사진",
+      "촬영"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Camera/3D/camera_3d.png",
+    "sha256": "1b16f78a3feb212e66c0263b81d651347d702383e4a23f6e0211f83c79d3c7e3"
+  },
+  {
+    "id": "carrot",
+    "keywords": [
+      "당근",
+      "채소",
+      "영양"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Carrot/3D/carrot_3d.png",
+    "sha256": "add5179377b74ccfb6dc4bcf603aeb80fd8de23e1411bb63ce72db1286cea6a8"
+  },
+  {
+    "id": "chart_increasing",
+    "keywords": [
+      "증가",
+      "매출",
+      "성장",
+      "실적"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Chart%20increasing/3D/chart_increasing_3d.png",
+    "sha256": "dd5e6b29aa4067c5a4d9e152119497832d70e094b380998e5f5b0c51abbb3a64"
+  },
+  {
+    "id": "clapper_board",
+    "keywords": [
+      "영화",
+      "촬영",
+      "영상"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Clapper%20board/3D/clapper_board_3d.png",
+    "sha256": "1a6e2d6681865c8834b29576398f82045b170177e4e745d7bce210e80cc98561"
+  },
+  {
+    "id": "cloud",
+    "keywords": [
+      "구름",
+      "대기",
+      "기후",
+      "날씨"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cloud/3D/cloud_3d.png",
+    "sha256": "a4d4629711661a80f6b6b0081c0f84e65352518b2bf23f4c1bec55e297a9fafc"
+  },
+  {
+    "id": "cloud_with_rain",
+    "keywords": [
+      "비",
+      "빗물",
+      "강수량",
+      "강우"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cloud%20with%20rain/3D/cloud_with_rain_3d.png",
+    "sha256": "75dd1e6fc5f6b92cbc222ab0b9c10e60f889af2b82453ba784ba0517ffd690b4"
+  },
+  {
+    "id": "compass",
+    "keywords": [
+      "나침반",
+      "방향",
+      "여행"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Compass/3D/compass_3d.png",
+    "sha256": "146e39368bbeb95049ca200ba6fca3ded48f0883bc042230d9fa1939b6aec2e7"
+  },
+  {
+    "id": "construction",
+    "keywords": [
+      "건설",
+      "공사",
+      "건축"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Construction/3D/construction_3d.png",
+    "sha256": "935f7693f87b80f8aa62b4b5aa85639fef03b07a2c9b723c327aa27338f66531"
+  },
+  {
+    "id": "cooking",
+    "keywords": [
+      "요리",
+      "음식",
+      "조리",
+      "계란"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cooking/3D/cooking_3d.png",
+    "sha256": "bb6b8501b89493b8bf29209b87f14bfc0a347750ab693ce21fe81741c2128fe4"
+  },
+  {
+    "id": "coral",
+    "keywords": [
+      "산호",
+      "산호초",
+      "해양"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Coral/3D/coral_3d.png",
+    "sha256": "5155e159e72a019004966217eaba7849d0ef0be633827d60a47b658d235055a0"
+  },
+  {
+    "id": "crescent_moon",
+    "keywords": [
+      "달",
+      "밤",
+      "수면"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Crescent%20moon/3D/crescent_moon_3d.png",
+    "sha256": "0a5b5192390983789d430e37582dfda343be19bf8246feda73108484771ba09d"
+  },
+  {
+    "id": "deciduous_tree",
+    "keywords": [
+      "나무",
+      "산림",
+      "숲",
+      "녹지",
+      "생태계"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Deciduous%20tree/3D/deciduous_tree_3d.png",
+    "sha256": "3c13998c6b866d824703327296c0317de5f079c2b31a6c22defd49d819d6e7f9"
+  },
+  {
+    "id": "delivery_truck",
+    "keywords": [
+      "운송",
+      "배송",
+      "물류"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Delivery%20truck/3D/delivery_truck_3d.png",
+    "sha256": "98c0b6e596c7182890fe72bce725f3d9291040dd262b562a514307c5d1aec94e"
+  },
+  {
+    "id": "desktop_computer",
+    "keywords": [
+      "모니터",
+      "컴퓨터",
+      "화면",
+      "코드"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Desktop%20computer/3D/desktop_computer_3d.png",
+    "sha256": "f0ec12ccf1e9a2ff83f95cd8ba85e357e401d8dcdbc6bae596d23d77be7f74da"
+  },
+  {
+    "id": "droplet",
+    "keywords": [
+      "물",
+      "빗물",
+      "물방울",
+      "수자원",
+      "수분"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Droplet/3D/droplet_3d.png",
+    "sha256": "e5d71667f30307af984a42f204871b8eef0d3c3af7501e637b50472822c994da"
+  },
+  {
+    "id": "factory",
+    "keywords": [
+      "공장",
+      "제조",
+      "생산",
+      "산업"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Factory/3D/factory_3d.png",
+    "sha256": "4b2d8cb50ffd54b8958d33dc19c4a0164e0fba762384d108e3863bfa91633b22"
+  },
+  {
+    "id": "file_folder",
+    "keywords": [
+      "폴더",
+      "저장",
+      "파일",
+      "분류"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/File%20folder/3D/file_folder_3d.png",
+    "sha256": "d07ff91df2a4ad9f08e281e9b99ad66924b6db0c0afd2a938feca4dd6b7a9039"
+  },
+  {
+    "id": "fire",
+    "keywords": [
+      "불",
+      "가열",
+      "열",
+      "로스팅"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Fire/3D/fire_3d.png",
+    "sha256": "d56355132d73df1741edcf37cb4e21ad54f1c46eeb76fa17224607abf4128c3f"
+  },
+  {
+    "id": "fish",
+    "keywords": [
+      "물고기",
+      "바다",
+      "생물",
+      "어류"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Fish/3D/fish_3d.png",
+    "sha256": "d219342f1f416f2a89b5f6d412743bc809ac75d3be3d8cff0bc0cf5af5e288fa"
+  },
+  {
+    "id": "gear",
+    "keywords": [
+      "기어",
+      "설정",
+      "기계",
+      "자동화"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Gear/3D/gear_3d.png",
+    "sha256": "415296d4fadabc2e0f6593143ea632948fef20a1cd73fbbc3dbda571f0421988"
+  },
+  {
+    "id": "graduation_cap",
+    "keywords": [
+      "졸업",
+      "학교",
+      "학위",
+      "대학"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Graduation%20cap/3D/graduation_cap_3d.png",
+    "sha256": "af7b4d07c067b9cdb4fa7b717c1c2bcb716a893e6b134c0f33ddeefd86f0be55"
+  },
+  {
+    "id": "guitar",
+    "keywords": [
+      "기타",
+      "음악",
+      "연주",
+      "악기"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Guitar/3D/guitar_3d.png",
+    "sha256": "a993e9066855f890c1c89eaa0295e75fbc5a1accb17db41fcb3b05c888fb9b27"
+  },
+  {
+    "id": "headphone",
+    "keywords": [
+      "헤드폰",
+      "음악",
+      "듣기",
+      "청취"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Headphone/3D/headphone_3d.png",
+    "sha256": "e7c26d433340b1706f20c733558da412cbf70b1a95048d51a80eb0ed2c0a02c9"
+  },
+  {
+    "id": "herb",
+    "keywords": [
+      "허브",
+      "광합성",
+      "줄기",
+      "식물"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Herb/3D/herb_3d.png",
+    "sha256": "d3067e96989cb432c525c47c9e79f4facc3c85b1b52651737b698fe4131e9f92"
+  },
+  {
+    "id": "high_voltage",
+    "keywords": [
+      "전기",
+      "에너지",
+      "번개",
+      "전력"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/High%20voltage/3D/high_voltage_3d.png",
+    "sha256": "f8f9d3ed8a6f350f1e3f009fb8b3f3bcc20276c008b2ce391bef057ea062ca71"
+  },
+  {
+    "id": "honeybee",
+    "keywords": [
+      "꿀벌",
+      "벌집",
+      "수분",
+      "곤충"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Honeybee/3D/honeybee_3d.png",
+    "sha256": "7769854974b0fe9d75ccf16943f7f01773c87a1b1f2f84feb16327be46c69ef2"
+  },
+  {
+    "id": "hot_beverage",
+    "keywords": [
+      "커피",
+      "차",
+      "음료",
+      "추출"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hot%20beverage/3D/hot_beverage_3d.png",
+    "sha256": "edeaa3fca5eace5f2546efcd3b3e42ef1fd389a0c51d374dbf7863731db8f314"
+  },
+  {
+    "id": "house",
+    "keywords": [
+      "주택",
+      "건축",
+      "주거",
+      "집"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/House/3D/house_3d.png",
+    "sha256": "0279b073321551b55c86a10dc2fff5bf66c8dec895672004da43482c5a1de87c"
+  },
+  {
+    "id": "key",
+    "keywords": [
+      "열쇠",
+      "인증",
+      "보안"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Key/3D/key_3d.png",
+    "sha256": "ae59ce2b8dcfaa1afcdfe91bde7cc88cf06a8493686a6676706d1c891bb349eb"
+  },
+  {
+    "id": "keyboard",
+    "keywords": [
+      "키보드",
+      "타이핑",
+      "컴퓨터",
+      "입력"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Keyboard/3D/keyboard_3d.png",
+    "sha256": "448ea066381ca784676b617c9c76a3ea175e93a025d3b1103a685996496521c0"
+  },
+  {
+    "id": "lady_beetle",
+    "keywords": [
+      "무당벌레",
+      "곤충",
+      "생태"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Lady%20beetle/3D/lady_beetle_3d.png",
+    "sha256": "2aaf2b3e1147a19237fd0350d094e8260023a2d3058ee8872f48f716c694bca1"
+  },
+  {
+    "id": "laptop",
+    "keywords": [
+      "노트북",
+      "개발",
+      "코딩",
+      "컴퓨터",
+      "코드",
+      "프로그래밍"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png",
+    "sha256": "3b8a267f6c3d2721af925782bdbc11c4e1bc9ae806c5c875557b100393665aab"
+  },
+  {
+    "id": "leaf_fluttering_in_wind",
+    "keywords": [
+      "잎",
+      "나뭇잎",
+      "단풍",
+      "식물"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Leaf%20fluttering%20in%20wind/3D/leaf_fluttering_in_wind_3d.png",
+    "sha256": "5a7dfcacc94c57166dc2d7b0e7517981a35fcc6ed231eafa6719aee642c1d166"
+  },
+  {
+    "id": "light_bulb",
+    "keywords": [
+      "전구",
+      "조명",
+      "에너지",
+      "아이디어"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Light%20bulb/3D/light_bulb_3d.png",
+    "sha256": "df7b09aa18301507e6fb8c279df66d9afa465b6fed3e63d2efa84dacebdbbf79"
+  },
+  {
+    "id": "locked",
+    "keywords": [
+      "잠금",
+      "암호",
+      "보안",
+      "비밀번호"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Locked/3D/locked_3d.png",
+    "sha256": "8c8e9209b8420ac7caf8c94fde6586044d9b91e85728aaaf4b98c2482761ea16"
+  },
+  {
+    "id": "magnet",
+    "keywords": [
+      "자석",
+      "물리",
+      "자기장"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Magnet/3D/magnet_3d.png",
+    "sha256": "56687f679214a76166acd38ce1431f3de003733f0e0c58a3a83cc2acf9c7f7cf"
+  },
+  {
+    "id": "magnifying_glass_tilted_left",
+    "keywords": [
+      "돋보기",
+      "검색",
+      "확인",
+      "관찰",
+      "검토"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Magnifying%20glass%20tilted%20left/3D/magnifying_glass_tilted_left_3d.png",
+    "sha256": "e8fea91e4652a36486aa9392a67873c987a13389afdae06bbcdae78ab30b4f4f"
+  },
+  {
+    "id": "memo",
+    "keywords": [
+      "기록",
+      "메모",
+      "작성",
+      "필기",
+      "정리"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Memo/3D/memo_3d.png",
+    "sha256": "bddf602ea6a0988a77ef51187a3ac8b526791a614a8bb7123705359319a81dcd"
+  },
+  {
+    "id": "metro",
+    "keywords": [
+      "지하철",
+      "대중교통",
+      "도시"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Metro/3D/metro_3d.png",
+    "sha256": "a886509a8344ca2f74d05849c081873c7bc6e1f4de47b02dcdd7d5345a0a83cb"
+  },
+  {
+    "id": "microscope",
+    "keywords": [
+      "현미경",
+      "실험",
+      "관찰",
+      "과학"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Microscope/3D/microscope_3d.png",
+    "sha256": "cc4a8810c02f7cadd4687434d651733dded62579d5a9fadfda6163793ffcb913"
+  },
+  {
+    "id": "mobile_phone",
+    "keywords": [
+      "스마트폰",
+      "앱",
+      "모바일",
+      "휴대폰"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Mobile%20phone/3D/mobile_phone_3d.png",
+    "sha256": "c72cf9f888cb74cb8852679184e0dac945ed0340839c98a86c653f51e1e3504d"
+  },
+  {
+    "id": "musical_notes",
+    "keywords": [
+      "음악",
+      "소리",
+      "음표",
+      "노래"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Musical%20notes/3D/musical_notes_3d.png",
+    "sha256": "72bd5c2870b7bcad31bb591a789107c92825b7dd844006366e6fc4e1fa31ab36"
+  },
+  {
+    "id": "office_building",
+    "keywords": [
+      "사무실",
+      "회사",
+      "업무",
+      "건물",
+      "건축"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Office%20building/3D/office_building_3d.png",
+    "sha256": "a7bb5b154e6ea40eb22c2221333d51522c65ae0021320801383fe50ae32b0649"
+  },
+  {
+    "id": "open_book",
+    "keywords": [
+      "책",
+      "읽기",
+      "독서",
+      "학습",
+      "교과서"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Open%20book/3D/open_book_3d.png",
+    "sha256": "c6b7de9724d8ca47f900238d8cb34c2ac7346a12c8cea91c176b30f8a39d628d"
+  },
+  {
+    "id": "package",
+    "keywords": [
+      "포장",
+      "배송",
+      "상품",
+      "물류"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Package/3D/package_3d.png",
+    "sha256": "9c7c74bb551e7f0a3a088791ac715c4ece8c45b2d1910915bc34159f148dee0e"
+  },
+  {
+    "id": "red_apple",
+    "keywords": [
+      "사과",
+      "과일",
+      "영양"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Red%20apple/3D/red_apple_3d.png",
+    "sha256": "7e37f4ad4d227d283f9afad0605fcddf67406bf8c6c4964419efbd23de7ad60c"
+  },
+  {
+    "id": "ringed_planet",
+    "keywords": [
+      "행성",
+      "토성",
+      "태양계",
+      "우주"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Ringed%20planet/3D/ringed_planet_3d.png",
+    "sha256": "e810d03a3d347da5d0cf50cace209c413c963bae9a3c72d7e396ef858574087d"
+  },
+  {
+    "id": "robot",
+    "keywords": [
+      "로봇",
+      "인공지능",
+      "머신러닝",
+      "AI"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Robot/3D/robot_3d.png",
+    "sha256": "3f9b5a00b53c8bddda36b6a3f68d00718d9d7d8c04f986a3248e55ae93a7961b"
+  },
+  {
+    "id": "rocket",
+    "keywords": [
+      "로켓",
+      "발사",
+      "우주",
+      "탐사"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png",
+    "sha256": "4636925a1dfc76a45dc83c08b983699d39143a0978f794a4e2dfb6cbffdcd7ab"
+  },
+  {
+    "id": "running_shoe",
+    "keywords": [
+      "달리기",
+      "운동",
+      "러닝",
+      "신발"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Running%20shoe/3D/running_shoe_3d.png",
+    "sha256": "33cdf4673e2a909e096dd6301ba50903e0d3507429bb4bc8e219211a825ca2c6"
+  },
+  {
+    "id": "satellite",
+    "keywords": [
+      "위성",
+      "통신",
+      "궤도"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Satellite/3D/satellite_3d.png",
+    "sha256": "65e048cebea29abbac22e1b378184364ef59c3a345bd02c62e31bc0300d34769"
+  },
+  {
+    "id": "school",
+    "keywords": [
+      "학교",
+      "교실",
+      "학생",
+      "교육"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/School/3D/school_3d.png",
+    "sha256": "fdbd89cc0e4e7a80b776fd12275bb1c7867e364b3017aee7e5a0b736e332ec24"
+  },
+  {
+    "id": "seedling",
+    "keywords": [
+      "새싹",
+      "씨앗",
+      "발아",
+      "생장",
+      "성장"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Seedling/3D/seedling_3d.png",
+    "sha256": "b16c51b1b36c68b87bc05b92841d3cbd25d93919911057bb0eb3648717615cc1"
+  },
+  {
+    "id": "shield",
+    "keywords": [
+      "보호",
+      "방어",
+      "보안",
+      "예방"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Shield/3D/shield_3d.png",
+    "sha256": "3c1cc1b14f8dd43e8532f9fb751769cd68382a9f25c012b0549e352a8d953a94"
+  },
+  {
+    "id": "shopping_cart",
+    "keywords": [
+      "구매",
+      "장바구니",
+      "쇼핑",
+      "고객"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Shopping%20cart/3D/shopping_cart_3d.png",
+    "sha256": "d91cf9705bc1dd6de0bb975d20ca48322082c982f9473cf206cf99675bd416e1"
+  },
+  {
+    "id": "soccer_ball",
+    "keywords": [
+      "축구",
+      "운동",
+      "경기",
+      "스포츠"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Soccer%20ball/3D/soccer_ball_3d.png",
+    "sha256": "bf8597110e987c13b8a3ac0c317d6903cef29499faa04de695b5fc37dbb5a053"
+  },
+  {
+    "id": "stopwatch",
+    "keywords": [
+      "시간",
+      "측정",
+      "속도",
+      "운동"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Stopwatch/3D/stopwatch_3d.png",
+    "sha256": "8dc8f855072855723fde9ef8d6ce5b25db19102222b4a838bceea1e442bd78cf"
+  },
+  {
+    "id": "sun",
+    "keywords": [
+      "태양",
+      "햇빛",
+      "태양열",
+      "태양광"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sun/3D/sun_3d.png",
+    "sha256": "c9bb15d03d4b1e6151d97e12119ac93bbd2bcb5e713a49c1fcfc11ece54caec1"
+  },
+  {
+    "id": "telescope",
+    "keywords": [
+      "망원경",
+      "우주",
+      "관측"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Telescope/3D/telescope_3d.png",
+    "sha256": "b4b243dae2a73f8b3da3d6b5089494baa5ee93709497241373443dddbb490551"
+  },
+  {
+    "id": "test_tube",
+    "keywords": [
+      "시험관",
+      "실험",
+      "화학",
+      "연구"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Test%20tube/3D/test_tube_3d.png",
+    "sha256": "60dc2ba1c1dd275624dc27a1a63548af6264c4288733b838af46e1ee31233668"
+  },
+  {
+    "id": "water_wave",
+    "keywords": [
+      "파도",
+      "바다",
+      "해양",
+      "수력"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Water%20wave/3D/water_wave_3d.png",
+    "sha256": "b9e2164113966a33f547f336ba5e8b3517bdc28dca7a6646fc3ade9d99e2454c"
+  },
+  {
+    "id": "whale",
+    "keywords": [
+      "고래",
+      "바다",
+      "해양",
+      "생태계"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Whale/3D/whale_3d.png",
+    "sha256": "f5c6da4e8e26ffff443017efec37f881b41c81f08320488ffa62bcbd1031b9ce"
+  },
+  {
+    "id": "world_map",
+    "keywords": [
+      "지도",
+      "지리",
+      "여행",
+      "세계"
+    ],
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/World%20map/3D/world_map_3d.png",
+    "sha256": "f170580a2a2f70662e1de8c76d8263c33202f66f4002e57ad89c997a1b3dc488"
+  }
+]

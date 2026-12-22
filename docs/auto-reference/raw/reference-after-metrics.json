@@ -1,0 +1,142 @@
+{
+  "mode": "reference",
+  "startTime": "2026-12-21T05:13:31.705Z",
+  "calls": [
+    {
+      "promptBytes": 5332,
+      "attachments": 2,
+      "tools": {},
+      "usage": {
+        "input_tokens": 16193,
+        "cached_input_tokens": 9216,
+        "output_tokens": 4219,
+        "reasoning_output_tokens": 29
+      },
+      "responseBytes": 11637,
+      "ms": 81231.16
+    },
+    {
+      "promptBytes": 5501,
+      "attachments": 2,
+      "tools": {},
+      "usage": {
+        "input_tokens": 16229,
+        "cached_input_tokens": 16128,
+        "output_tokens": 3666,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 10484,
+      "ms": 71498.24
+    }
+  ],
+  "spans": [
+    {
+      "stage": "resolveInputs",
+      "atMs": 0.77,
+      "ms": 0.11
+    },
+    {
+      "stage": "prepareVisuals",
+      "atMs": 0.89,
+      "ms": 240.32
+    },
+    {
+      "stage": "codex",
+      "atMs": 241.86,
+      "ms": 81231.12
+    },
+    {
+      "stage": "parse",
+      "atMs": 81473.05,
+      "ms": 0.33
+    },
+    {
+      "stage": "resolveVisuals",
+      "atMs": 81475.34,
+      "ms": 329.14
+    },
+    {
+      "stage": "codex",
+      "atMs": 81807.69,
+      "ms": 71498.21
+    },
+    {
+      "stage": "parse",
+      "atMs": 153305.97,
+      "ms": 0.27
+    },
+    {
+      "stage": "resolveVisuals",
+      "atMs": 153306.65,
+      "ms": 284.23
+    },
+    {
+      "stage": "localRepair",
+      "atMs": 153602.01,
+      "ms": 1.05
+    },
+    {
+      "stage": "geometry",
+      "atMs": 153603.19,
+      "ms": 0.08
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 153603.51,
+      "ms": 247.62
+    },
+    {
+      "stage": "render",
+      "atMs": 153851.14,
+      "ms": 702.8
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 154553.94,
+      "ms": 0.21
+    },
+    {
+      "stage": "designReview",
+      "atMs": 154574.17,
+      "ms": 0.79
+    },
+    {
+      "stage": "saveAssets",
+      "atMs": 154574.99,
+      "ms": 1.88
+    },
+    {
+      "stage": "publish",
+      "atMs": 154576.89,
+      "ms": 15.42
+    }
+  ],
+  "passes": [
+    {
+      "invalid": true
+    },
+    {
+      "repairs": [
+        {
+          "page": 0,
+          "action": "글자 대비 조정"
+        }
+      ],
+      "technical": 0,
+      "rendered": true,
+      "tightened": [],
+      "design": 0,
+      "revise": [],
+      "flags": []
+    }
+  ],
+  "selectedPass": 2,
+  "totalMs": 154592.32,
+  "callCount": 2,
+  "usage": {
+    "input_tokens": 32422,
+    "cached_input_tokens": 25344,
+    "output_tokens": 7885
+  },
+  "state": "completed"
+}

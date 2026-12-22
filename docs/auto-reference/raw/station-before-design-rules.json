@@ -1,0 +1,30 @@
+{
+  "mode": "creative",
+  "preset": "교육",
+  "audience": "도시와 교통의 관계를 배우는 청중",
+  "goal": "기차역이 도시의 이동과 상권, 공간 배치에 미친 영향을 이해한다",
+  "palette": [
+    "#FFFBF2",
+    "#212854",
+    "#5041BF",
+    "#EBE7FF"
+  ],
+  "typography": "Apple SD Gothic Neo 128 / 84 / 46px",
+  "layout": [
+    "cover-photo",
+    "steps",
+    "aside",
+    "spread",
+    "plate"
+  ],
+  "margin": 132,
+  "density": 3,
+  "imagery": "구체적인 사물과 짧은 단계별 도해",
+  "messages": [
+    "기차역은 도시를 어떻게 바꿨을까?",
+    "역을 따라 커진 도시",
+    "역 앞 공간의 두 얼굴",
+    "역은 보행 흐름의 중심",
+    "역 주변을 걷기 좋게"
+  ]
+}

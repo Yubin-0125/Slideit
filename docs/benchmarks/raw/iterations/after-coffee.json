@@ -1,0 +1,111 @@
+{
+  "mode": "creative",
+  "startTime": "2026-12-21T04:14:21.325Z",
+  "calls": [
+    {
+      "promptBytes": 1947,
+      "attachments": 0,
+      "tools": {},
+      "usage": {
+        "input_tokens": 11778,
+        "cached_input_tokens": 9216,
+        "output_tokens": 421,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 1472,
+      "ms": 10932.9
+    }
+  ],
+  "spans": [
+    {
+      "stage": "resolveInputs",
+      "atMs": 0.61,
+      "ms": 0
+    },
+    {
+      "stage": "prepareVisuals",
+      "atMs": 0.61,
+      "ms": 3.15
+    },
+    {
+      "stage": "codex",
+      "atMs": 4.05,
+      "ms": 10932.86
+    },
+    {
+      "stage": "parse",
+      "atMs": 10936.97,
+      "ms": 0.17
+    },
+    {
+      "stage": "layout",
+      "atMs": 10939.78,
+      "ms": 10.61
+    },
+    {
+      "stage": "geometry",
+      "atMs": 10951.39,
+      "ms": 0.13
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 10951.58,
+      "ms": 196.52
+    },
+    {
+      "stage": "render",
+      "atMs": 11148.11,
+      "ms": 793.93
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 11942.04,
+      "ms": 0.2
+    },
+    {
+      "stage": "designReview",
+      "atMs": 11958.24,
+      "ms": 0.58
+    },
+    {
+      "stage": "saveAssets",
+      "atMs": 11958.84,
+      "ms": 1.15
+    },
+    {
+      "stage": "publish",
+      "atMs": 11960,
+      "ms": 30.33
+    }
+  ],
+  "passes": [
+    {
+      "technical": 0,
+      "rendered": true,
+      "tightened": [
+        2
+      ],
+      "design": 0,
+      "revise": []
+    }
+  ],
+  "candidates": 10,
+  "photoCacheHits": 0,
+  "totalMs": 11992.07,
+  "callCount": 1,
+  "usage": {
+    "input_tokens": 11778,
+    "cached_input_tokens": 9216,
+    "output_tokens": 421
+  },
+  "state": "completed",
+  "slug": "coffee",
+  "requirements": {
+    "topic": "커피 한 잔의 여정",
+    "details": "",
+    "designNotes": "",
+    "slideCount": 5,
+    "references": []
+  },
+  "method": "Slideit Jobs.enqueue with Chromium and local dist. End to end including project and request file. Up to two concurrent benchmarks."
+}

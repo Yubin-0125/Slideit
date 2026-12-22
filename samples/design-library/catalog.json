@@ -1,0 +1,447 @@
+{
+  "author": "SlidesCarnival",
+  "terms": "https://www.slidescarnival.com/terms-of-use",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "families": [
+    {
+      "key": "atlas",
+      "title": "Tourism in Spain",
+      "source": "https://www.slidescarnival.com/template/tourism-in-spain/157840",
+      "fit": "여행, 지리, 문화 유산, 장소 소개",
+      "typography": "벽돌색 세리프 대제목과 가는 본문, 장 번호를 제목 크기로 강조",
+      "palette": [
+        "#F1E4CC",
+        "#322A24",
+        "#B23E2B",
+        "#EAD0AA"
+      ],
+      "slides": [
+        {
+          "id": "0-0",
+          "kind": "cover",
+          "layout": "banner",
+          "composition": "큰 제목 아래 가로 88% 파노라마와 붉은 바닥 띠",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Elegant-Minimal-Tourism-in-Spain-2.jpg",
+          "sha256": "70aaaf1bbf5e64f6d5a72b5015260a2bacea64f512b5c6e224fb20b985bc4a72"
+        },
+        {
+          "id": "0-1",
+          "kind": "list",
+          "layout": "rail",
+          "composition": "왼쪽 세로 사진 28%, 오른쪽 큰 숫자와 항목 열",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Elegant-Minimal-Tourism-in-Spain-3.jpg",
+          "sha256": "bd0ee2928db5547ae26bb2f0a500cca9af639cd70bca10efc44fb87cb3b16e49"
+        },
+        {
+          "id": "0-3",
+          "kind": "focus",
+          "layout": "window",
+          "composition": "붉은 지면 중앙 가로 사진과 양옆 좁은 제목과 번호",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Elegant-Minimal-Tourism-in-Spain-4.jpg",
+          "sha256": "da9e50f9ba6daba499ba7435681428b8c4af3f723ab47a7b30a2f70ac955cbad"
+        },
+        {
+          "id": "0-6",
+          "kind": "scene",
+          "layout": "right",
+          "composition": "오른쪽 절반을 채우는 세로 사진과 왼쪽 활자",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Elegant-Minimal-Tourism-in-Spain-7.jpg",
+          "sha256": "2756fdd19f8f0673b0b8a1acdb660f91813a7e786c0476e0d36ac62b6514bd2d"
+        },
+        {
+          "id": "0-8",
+          "kind": "compare",
+          "layout": "left",
+          "composition": "왼쪽 색면 안에 번호 목록, 오른쪽 도시 사진",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Elegant-Minimal-Tourism-in-Spain-9.jpg",
+          "sha256": "88ee19911f378422729487952600149dfe5e9f3958223ed5f875291f0bc99219"
+        }
+      ]
+    },
+    {
+      "key": "report",
+      "title": "Annual Report",
+      "source": "https://www.slidescarnival.com/template/annual-report-presentation/343099",
+      "fit": "수치 비교, 경영, 성과 보고, 근거 요약",
+      "typography": "가는 세리프 표제와 작은 산세리프 지표, 숫자를 크게 분리",
+      "palette": [
+        "#F1F7FE",
+        "#15243B",
+        "#5735C4",
+        "#CEE7FE"
+      ],
+      "slides": [
+        {
+          "id": "2-0",
+          "kind": "cover",
+          "layout": "offset",
+          "composition": "왼쪽 저채도 대형 숫자와 하단 사진, 오른쪽 제목",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Annual-Report-Presentation-1.jpg",
+          "sha256": "39a0e554492c423a631eade827acf00e25d57b9843d8fef89f3dea42461762a9"
+        },
+        {
+          "id": "2-1",
+          "kind": "list",
+          "layout": "index",
+          "composition": "짙은 바탕에 좌측 단어와 우측 정렬 목록",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Annual-Report-Presentation-2.jpg",
+          "sha256": "dbf5cc8c854d65cb9376f507ae6be0fff3bb6c382b2ae2fcb6c508f9286c47fe"
+        },
+        {
+          "id": "2-4",
+          "kind": "compare",
+          "layout": "matrix",
+          "composition": "상단 제목 아래 2열 지표, 밝은 글씨",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Annual-Report-Presentation-5.jpg",
+          "sha256": "9c3cef8a7f5a4cf3368252c6f5f3c6fe8f376d51c42b3d1de8e71d22fcd3eabe"
+        },
+        {
+          "id": "2-7",
+          "kind": "scene",
+          "layout": "banner",
+          "composition": "가로 사진 아래 제목과 설명을 좌우로 분리",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Annual-Report-Presentation-8.jpg",
+          "sha256": "9e867559caea5a3136d65eb34222d7310430c321419d218844044e3e26f17bde"
+        },
+        {
+          "id": "2-8",
+          "kind": "steps",
+          "layout": "ladder",
+          "composition": "왼쪽 표제와 수직으로 이어지는 3개 요점",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Annual-Report-Presentation-9.jpg",
+          "sha256": "3b32d9511d8de85c7a6d6096bc45cea2a8f03423a96277ff7bd97124c608f7ba"
+        }
+      ]
+    },
+    {
+      "key": "signal",
+      "title": "Metaverse Newsletter",
+      "source": "https://www.slidescarnival.com/template/metaverse-newsletter-2/53058",
+      "fit": "기술, 디지털 문화, 게임, 혁신 제안",
+      "typography": "형광색 굵은 대문자 표제와 백색 산세리프 본문",
+      "palette": [
+        "#100C30",
+        "#F7FCFF",
+        "#E3FF38",
+        "#261657"
+      ],
+      "slides": [
+        {
+          "id": "3-0",
+          "kind": "cover",
+          "layout": "bleed",
+          "composition": "이미지 전체를 깔고 좌측 중하단에 네온 제목",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Metaverse-Newsletter-Neon-Presentation-1.jpg",
+          "sha256": "af8386f9ce80abfb83e179a4de498a30f3ed58658956c4c3097abb0c6f876d1d"
+        },
+        {
+          "id": "3-2",
+          "kind": "scene",
+          "layout": "right",
+          "composition": "오른쪽 인물, 왼쪽 여백에 제목과 본문",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Metaverse-Newsletter-Neon-Presentation-3.jpg",
+          "sha256": "c9b90cc152947d08cb6d4a4864c023e69f72ed78195cb825582e2410da8d32e5"
+        },
+        {
+          "id": "3-6",
+          "kind": "compare",
+          "layout": "matrix",
+          "composition": "중앙 대제목 아래 수평선으로 구분한 2열",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Metaverse-Newsletter-Neon-Presentation-7.jpg",
+          "sha256": "2f6dd34bc5eb3e11cb665c2e1d65f9fd97c0045637458d1f70d34481035c1cc9"
+        },
+        {
+          "id": "3-8",
+          "kind": "focus",
+          "layout": "banner",
+          "composition": "중앙 상단 인용구와 하단 넓은 피사체",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Metaverse-Newsletter-Neon-Presentation-9.jpg",
+          "sha256": "8f8244e43928c17fdc972e8d648a73bfc249208ea7ec532aa48a94cbb4089a84"
+        },
+        {
+          "id": "3-11",
+          "kind": "steps",
+          "layout": "ladder",
+          "composition": "윗 제목 아래 중앙축에서 단계가 내려옴",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Metaverse-Newsletter-Neon-Presentation-12.jpg",
+          "sha256": "969b8c382f0d60ac3866ae807165f4255a9303a254e1cb6c1bfbb8f374a64585"
+        }
+      ]
+    },
+    {
+      "key": "archive",
+      "title": "History Report",
+      "source": "https://www.slidescarnival.com/template/history-report-presentation/343235",
+      "fit": "역사, 인문, 사회 변화, 연대기 수업",
+      "typography": "문장형 대제목과 작은 색인, 먹색 본문과 종이 질감 대비",
+      "palette": [
+        "#F2E8D9",
+        "#282721",
+        "#9C3723",
+        "#E5B197"
+      ],
+      "slides": [
+        {
+          "id": "6-0",
+          "kind": "cover",
+          "layout": "banner",
+          "composition": "상단 넓은 유물 장면과 아래 지면의 중앙 제목",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/history-report-presentation-0.jpg",
+          "sha256": "6f31d84f7ee9a5248cc2e39d8c7d1d65ff1616a0d327c9bc3574c3c930f2b3a4"
+        },
+        {
+          "id": "6-1",
+          "kind": "list",
+          "layout": "rail",
+          "composition": "왼쪽 제목과 자료, 오른쪽 간격 넓은 번호 목차",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/history-report-presentation-1.jpg",
+          "sha256": "5e11f1f776a44ead2e777551fca657d932de32fce26aa09142d3af93ce458fe8"
+        },
+        {
+          "id": "6-4",
+          "kind": "scene",
+          "layout": "window",
+          "composition": "넓은 지면에 낮은 시점의 풍경과 왼쪽 짧은 표제",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/history-report-presentation-4.jpg",
+          "sha256": "88702f567c2ab7469ae89bd84782f72fe4a13245772cee97c982e4a26b9bbf9b"
+        },
+        {
+          "id": "6-7",
+          "kind": "steps",
+          "layout": "timeline",
+          "composition": "좌측 현장 자료와 오른쪽 가로 연대기",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/history-report-presentation-7.jpg",
+          "sha256": "86aa4853fc8a9370de2f9d57b45bbcc6b9fb81793f247d09327e2c4986cd3d59"
+        },
+        {
+          "id": "6-9",
+          "kind": "compare",
+          "layout": "index",
+          "composition": "왼쪽 단일 자료와 오른쪽 분류별 주석",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/history-report-presentation-9.jpg",
+          "sha256": "14ac1fac532b04af764b069d70d62e0694e538e6a8a45d1f73b9f59a8726b00d"
+        }
+      ]
+    },
+    {
+      "key": "cinema",
+      "title": "Music Video",
+      "source": "https://www.slidescarnival.com/template/music-video-themed-slides/222733",
+      "fit": "영화, 시각예술, 인물 이야기, 다큐멘터리, 사진집",
+      "typography": "검정 띠 사이 좁고 묵직한 표제와 작은 크레디트",
+      "palette": [
+        "#F5F4F0",
+        "#161617",
+        "#A83921",
+        "#DCDAD6"
+      ],
+      "slides": [
+        {
+          "id": "8-0",
+          "kind": "cover",
+          "layout": "bleed",
+          "composition": "검정 상하 띠 사이 큰 사진, 중앙 흰 제목",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Aesthetic-Music-Video-Themed-Slides-1.jpg",
+          "sha256": "0676e06cbc02770f13061727c5ae802989d36b7129f42c947d2f7de5fc6ff37c"
+        },
+        {
+          "id": "8-1",
+          "kind": "list",
+          "layout": "index",
+          "composition": "백지에 번호별 2열, 오른쪽 큰 제목",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Aesthetic-Music-Video-Themed-Slides-2.jpg",
+          "sha256": "4f4266446e2983c412078489ebf1eefc76cf8367b515c393b49b889b16944683"
+        },
+        {
+          "id": "8-3",
+          "kind": "scene",
+          "layout": "right",
+          "composition": "왼쪽 표제와 설명, 오른쪽 세로형 클로즈업",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Aesthetic-Music-Video-Themed-Slides-4.jpg",
+          "sha256": "91cc3200caa2e88cc6b07cbd74fa2cab788fa1afbf7b389a21906b67aafaa1d0"
+        },
+        {
+          "id": "8-4",
+          "kind": "compare",
+          "layout": "matrix",
+          "composition": "어두운 장면 하단에 균등한 설명 열",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Aesthetic-Music-Video-Themed-Slides-5.jpg",
+          "sha256": "388b9818a778b9cb69b47d0557232b5de22d87e102b9e48ba27251c64bbbc075"
+        },
+        {
+          "id": "8-10",
+          "kind": "focus",
+          "layout": "left",
+          "composition": "왼쪽 사진을 삽입하고 오른쪽에 제목과 설명",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Aesthetic-Music-Video-Themed-Slides-11.jpg",
+          "sha256": "89fd24a68372d6d0a78bf7690648c2a2739e1cda96f9f850635f7f0617c26205"
+        }
+      ]
+    },
+    {
+      "key": "folio",
+      "title": "Hotel Sales Strategy",
+      "source": "https://www.slidescarnival.com/template/hotel-sales-strategy-slides/341608",
+      "fit": "브랜드, 디자인 포트폴리오, 공예, 음식, 환대 산업",
+      "typography": "고대비 세리프 제목, 줄 간격이 넓은 목록과 금색 포인트",
+      "palette": [
+        "#263817",
+        "#FFF9E6",
+        "#F2C55C",
+        "#354B22"
+      ],
+      "slides": [
+        {
+          "id": "9-0",
+          "kind": "cover",
+          "layout": "window",
+          "composition": "사진 위 왼쪽 짙은 패널과 얇은 금색 경계",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/hotel-sales-strategy-slides-0.jpg",
+          "sha256": "f1e755def7bbf1fbccf6f89acd9389d27e37184d4bbc865496fdacef25de568f"
+        },
+        {
+          "id": "9-2",
+          "kind": "scene",
+          "layout": "banner",
+          "composition": "제목과 설명 아래 가로 사진이 지면 절반",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/hotel-sales-strategy-slides-2.jpg",
+          "sha256": "2865f417cb3705c363456d51c46a848aedac35b237df8f0405fe7bcf5a3443c8"
+        },
+        {
+          "id": "9-3",
+          "kind": "list",
+          "layout": "rail",
+          "composition": "왼쪽 번호별 정보 열과 오른쪽 세로 사진",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/hotel-sales-strategy-slides-3.jpg",
+          "sha256": "243c0ef271dfbd958ac5e1b186d791c074ded374d911564005da6f2cc00cc7ef"
+        },
+        {
+          "id": "9-4",
+          "kind": "focus",
+          "layout": "left",
+          "composition": "왼쪽 주 피사체와 오른쪽 고객 설명",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/hotel-sales-strategy-slides-4.jpg",
+          "sha256": "fa045c8555fcf5eeda214223dcf549bb996a88377544ff238a9c8727b8fcc483"
+        },
+        {
+          "id": "9-6",
+          "kind": "steps",
+          "layout": "timeline",
+          "composition": "상단 제목 아래 단계별 화살표와 설명 열",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/hotel-sales-strategy-slides-6.jpg",
+          "sha256": "4a8ba4f76a1609e199aa7b477bbb43fd94babd7b0416992e552610e156af43b4"
+        }
+      ]
+    },
+    {
+      "key": "studio",
+      "title": "PR Consulting",
+      "source": "https://www.slidescarnival.com/template/pr-consulting/155246",
+      "fit": "기업 소개, 협업, 인터뷰, 미니멀 제품 소개",
+      "typography": "흰 여백에 검정 굵은 제목, 표지에서만 강한 노랑",
+      "palette": [
+        "#FFFFFF",
+        "#131517",
+        "#3452AD",
+        "#E8EDF7"
+      ],
+      "slides": [
+        {
+          "id": "10-1",
+          "kind": "cover",
+          "layout": "bleed",
+          "composition": "전체 화면 인물 상단에 노란색 제목",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Photo-Centric-PR-Consulting-2.jpg",
+          "sha256": "d5a1912623d33ad9e94866b821b734f95a793f9dbf16c920cf51fe2486e531ac"
+        },
+        {
+          "id": "10-2",
+          "kind": "list",
+          "layout": "right",
+          "composition": "좌측 목록과 우측 50% 사진",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Photo-Centric-PR-Consulting-3.jpg",
+          "sha256": "b78351b7bc364f9407dec8e636210b0ff49e2d82e31ccdc6c782d8bb64007875"
+        },
+        {
+          "id": "10-4",
+          "kind": "scene",
+          "layout": "left",
+          "composition": "왼쪽 42% 인물, 오른쪽 굵은 표제와 본문",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Photo-Centric-PR-Consulting-4.jpg",
+          "sha256": "b78ca1c2c856dc3640f0ad252ab5909dc7d16b7e83532ad1f01cfecd5cc1fae4"
+        },
+        {
+          "id": "10-6",
+          "kind": "focus",
+          "layout": "banner",
+          "composition": "왼쪽 정렬 제목 아래 가로 이미지 띠",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Photo-Centric-PR-Consulting-6.jpg",
+          "sha256": "aa5dafd1edcc8cc8983ac1c14599d8451d1f3c47da8c86d5ac60963cfe094723"
+        },
+        {
+          "id": "10-10",
+          "kind": "steps",
+          "layout": "ladder",
+          "composition": "좌측 사진, 우측 세로 진행선과 해설",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Photo-Centric-PR-Consulting-10.jpg",
+          "sha256": "993ec8ff44aecbca1743fff90b44da3c0e5f91abe2a6f16d44f3cdc98dfbdf26"
+        }
+      ]
+    },
+    {
+      "key": "specimen",
+      "title": "Dark Simple Traumatic Brain Injury",
+      "source": "https://www.slidescarnival.com/template/traumatic-brain-injury-slides/215659",
+      "fit": "과학, 생태, 어두운 환경, 의학, 구조와 작동 원리",
+      "typography": "암부 위 밝은 모노스페이스 레이블, 큰 백색 제목과 주황 숫자",
+      "palette": [
+        "#0B1016",
+        "#F2F6F7",
+        "#FF884B",
+        "#16232F"
+      ],
+      "slides": [
+        {
+          "id": "13-0",
+          "kind": "cover",
+          "layout": "specimen",
+          "composition": "검은 배경 중앙에 피사체를 크게 놓고 위아래 제목과 작은 주석",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Dark-Simple-Traumatic-Brain-Injury-Slides-1.jpg",
+          "sha256": "19208b0a234a64bbb98b2b2f1ca03176b2fcaac21ba91386b8da941abc776148"
+        },
+        {
+          "id": "13-3",
+          "kind": "scene",
+          "layout": "left",
+          "composition": "왼쪽 표본 확대 사진과 오른쪽 관찰 해설",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Dark-Simple-Traumatic-Brain-Injury-Slides-4.jpg",
+          "sha256": "fc1bfe716dca57af623b3e7bf6856f2c9e4da74b3789effeeda83f2b5f549bf8"
+        },
+        {
+          "id": "13-5",
+          "kind": "compare",
+          "layout": "rail",
+          "composition": "사진과 설명이 교차하는 관찰 그리드",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Dark-Simple-Traumatic-Brain-Injury-Slides-6.jpg",
+          "sha256": "2a38f74ef25393218a9c95a4bbff23202860ddf3ce46155493b086b97dffa14b"
+        },
+        {
+          "id": "13-6",
+          "kind": "focus",
+          "layout": "right",
+          "composition": "가운데 확대 자료와 가장자리의 짧은 번호 주석",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Dark-Simple-Traumatic-Brain-Injury-Slides-7.jpg",
+          "sha256": "63212927d7ef3dbdaa576c68ceddf9d43fef1e9512540bd44b604b314554f840"
+        },
+        {
+          "id": "13-7",
+          "kind": "steps",
+          "layout": "timeline",
+          "composition": "주황 번호와 연결선 아래 단계 해설을 균등 배치",
+          "preview": "https://www.slidescarnival.com/wp-content/uploads/Dark-Simple-Traumatic-Brain-Injury-Slides-8.jpg",
+          "sha256": "7b694fc3ca107b11d18ad571ad4cf99127aa9c3df6f7cd15ccba36cae1eda837"
+        }
+      ]
+    }
+  ]
+}

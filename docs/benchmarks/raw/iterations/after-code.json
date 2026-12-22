@@ -1,0 +1,111 @@
+{
+  "mode": "creative",
+  "startTime": "2026-12-21T04:14:33.333Z",
+  "calls": [
+    {
+      "promptBytes": 1956,
+      "attachments": 0,
+      "tools": {},
+      "usage": {
+        "input_tokens": 11773,
+        "cached_input_tokens": 9216,
+        "output_tokens": 451,
+        "reasoning_output_tokens": 0
+      },
+      "responseBytes": 1782,
+      "ms": 11680.59
+    }
+  ],
+  "spans": [
+    {
+      "stage": "resolveInputs",
+      "atMs": 0.76,
+      "ms": 0.01
+    },
+    {
+      "stage": "prepareVisuals",
+      "atMs": 0.76,
+      "ms": 1.65
+    },
+    {
+      "stage": "codex",
+      "atMs": 2.62,
+      "ms": 11680.56
+    },
+    {
+      "stage": "parse",
+      "atMs": 11683.24,
+      "ms": 0.08
+    },
+    {
+      "stage": "layout",
+      "atMs": 11685.93,
+      "ms": 7.53
+    },
+    {
+      "stage": "geometry",
+      "atMs": 11694.5,
+      "ms": 0.16
+    },
+    {
+      "stage": "browserStart",
+      "atMs": 11694.73,
+      "ms": 630.87
+    },
+    {
+      "stage": "render",
+      "atMs": 12325.6,
+      "ms": 629.82
+    },
+    {
+      "stage": "technicalReview",
+      "atMs": 12955.43,
+      "ms": 0.17
+    },
+    {
+      "stage": "designReview",
+      "atMs": 12989.56,
+      "ms": 0.79
+    },
+    {
+      "stage": "saveAssets",
+      "atMs": 12990.38,
+      "ms": 1.35
+    },
+    {
+      "stage": "publish",
+      "atMs": 12991.73,
+      "ms": 11.58
+    }
+  ],
+  "passes": [
+    {
+      "technical": 0,
+      "rendered": true,
+      "tightened": [
+        4
+      ],
+      "design": 0,
+      "revise": []
+    }
+  ],
+  "candidates": 6,
+  "photoCacheHits": 0,
+  "totalMs": 13005.57,
+  "callCount": 1,
+  "usage": {
+    "input_tokens": 11773,
+    "cached_input_tokens": 9216,
+    "output_tokens": 451
+  },
+  "state": "completed",
+  "slug": "code",
+  "requirements": {
+    "topic": "코드 리뷰를 잘하는 방법",
+    "details": "",
+    "designNotes": "",
+    "slideCount": 5,
+    "references": []
+  },
+  "method": "Slideit Jobs.enqueue with Chromium and local dist. End to end including project and request file. Up to two concurrent benchmarks."
+}

@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    {
+      "page": 0,
+      "message": "도자기는 어떻게 만들어질까?",
+      "query": "도예가 물레 점토 그릇",
+      "choice": null,
+      "fallback": "타이포그래피",
+      "reason": "충분한 관련 후보 없음"
+    },
+    {
+      "page": 1,
+      "message": "물레 위에서 빚는 그릇",
+      "query": "도예가 물레 젖은 손 점토",
+      "choice": null,
+      "fallback": "타이포그래피",
+      "reason": "충분한 관련 후보 없음"
+    },
+    {
+      "page": 2,
+      "message": "흙이 그릇이 되는 순서",
+      "query": "점토 그릇 건조대 가마",
+      "choice": null,
+      "fallback": "단계 도식",
+      "reason": "순서 관계를 직접 표시"
+    },
+    {
+      "page": 3,
+      "message": "두 번 굽는 까닭",
+      "query": "초벌 그릇 유약 도자기 가마",
+      "choice": null,
+      "fallback": "항목 비교",
+      "reason": "충분한 관련 후보 없음"
+    },
+    {
+      "page": 4,
+      "message": "유약으로 완성한 찻잔",
+      "query": "유약 찻잔 가마 차",
+      "choice": null,
+      "fallback": "타이포그래피",
+      "reason": "충분한 관련 후보 없음"
+    }
+  ]
+}

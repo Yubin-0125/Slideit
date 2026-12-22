@@ -1,0 +1,62 @@
+{
+  "stamp": {
+    "deck": "12a788a954651853c6e43c30d2abc29f984f7101bc65fcc5a5a6be64c6a1077b",
+    "plan": "9b184b5db1a079ce1588360485557c4b54fdc75ff811c2e73965ec4259915321",
+    "style": "68c36542e85ca966488f77e5bf825427e6063615ade966df636611d4dbf6626e",
+    "images": [
+      {
+        "id": "s1",
+        "browser": "71ae1d80f37276f26caaea7c101b1795eac971e6c6e2a7ec827a65e61ba664bd",
+        "pptx": "405ed1ed117ae2c29f35b2b1df05cd328ad9168ef1fa3e3fe4fdf7bb6c3a6649"
+      },
+      {
+        "id": "s2",
+        "browser": "075e3307728f792f0705958685389e9e31318d3a75c0224d5752cc160d896bb7",
+        "pptx": "a6676610fd5437ebea8a38172ca71eab9c143481a3e96450de529c5043fa000f"
+      },
+      {
+        "id": "s3",
+        "browser": "bd275ba8bc87b9f2a7bb36fcc960769633bb244946a79d911c754cc2c2f27e32",
+        "pptx": "9696a0c1fb6e61881ac6d0066f967bba704963ae2fe88c9bcf4cf2b3e0e8ad51"
+      },
+      {
+        "id": "s4",
+        "browser": "509119303c7d85689097980544e49750ed685dfba767edab55f07157917faa7c",
+        "pptx": "fb1a6e24972cbfea68426ef84d700401e09d71327a711191120417dd91c11d37"
+      },
+      {
+        "id": "s5",
+        "browser": "9ae492c88d61668ebdcef9042b4585fc55a36a7fe92f45572fc31d65cde8dad9",
+        "pptx": "ac1abcf6519d9f56f3f57835e0f2010885ecd9dab226880b4591fc1f8653c48f"
+      }
+    ]
+  },
+  "before": "../screenshots/browser",
+  "pages": [
+    {
+      "id": "s1",
+      "approved": true,
+      "observation": "흐린 화면과 선명한 옆얼굴이 코드를 읽는 시선을 보여 줍니다. 작은 삼각형이 귀에 닿아 보여 질문과 함께 오른쪽 위로 옮겼습니다."
+    },
+    {
+      "id": "s2",
+      "approved": true,
+      "observation": "빈자리가 줄지어 있는 실습실로 정원을 표현했습니다. 질문은 영사막 안으로 옮기고 밝은 바닥 위의 세로 글자는 어둡게 바꿨습니다."
+    },
+    {
+      "id": "s3",
+      "approved": true,
+      "observation": "커서가 한 줄을 가리킵니다. 보조 사진 후보는 비교 조건을 설명하지 못해 빼고, 조건식과 질문을 흰 면 중앙에 모았습니다."
+    },
+    {
+      "id": "s4",
+      "approved": true,
+      "observation": "세 입력값과 결과를 한눈에 비교할 수 있어 사진 없이 기존 배열을 유지했습니다. 등호가 바꾸는 결과는 가운데 열에서 확인할 수 있습니다."
+    },
+    {
+      "id": "s5",
+      "approved": true,
+      "observation": "펜 끝이 가리키는 버튼과 화면 연결선이 실습의 첫 단계와 이어집니다. 사선 모서리 아래로 손과 도안이 모두 보입니다."
+    }
+  ]
+}

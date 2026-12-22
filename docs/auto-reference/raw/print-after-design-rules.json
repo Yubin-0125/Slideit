@@ -1,0 +1,59 @@
+{
+  "mode": "creative",
+  "preset": "교육",
+  "audience": "인쇄술과 지식 확산의 관계를 배우는 학생",
+  "goal": "인쇄 기술의 발전이 책의 제작과 지식의 공유를 어떻게 바꾸었는지 이해한다",
+  "autoReference": {
+    "title": "History Report",
+    "key": "archive",
+    "source": "https://www.slidescarnival.com/template/history-report-presentation/343235",
+    "reason": "인쇄 기술의 역사와 사회 변화를 구체적인 유물과 함께 설명하기에 적합하다",
+    "typography": "문장형 대제목과 작은 색인, 먹색 본문과 종이 질감 대비",
+    "pages": [
+      {
+        "id": "6-0",
+        "composition": "상단 넓은 유물 장면과 아래 지면의 중앙 제목"
+      },
+      {
+        "id": "6-4",
+        "composition": "넓은 지면에 낮은 시점의 풍경과 왼쪽 짧은 표제"
+      },
+      {
+        "id": "6-9",
+        "composition": "왼쪽 단일 자료와 오른쪽 분류별 주석"
+      },
+      {
+        "id": "6-4",
+        "composition": "넓은 지면에 낮은 시점의 풍경과 왼쪽 짧은 표제"
+      },
+      {
+        "id": "6-1",
+        "composition": "왼쪽 제목과 자료, 오른쪽 간격 넓은 번호 목차"
+      }
+    ]
+  },
+  "palette": [
+    "#F2E8D9",
+    "#282721",
+    "#9C3723",
+    "#E5B197"
+  ],
+  "typography": "Apple SD Gothic Neo / Apple SD Gothic Neo 128 / 84 / 46px",
+  "layout": [
+    "banner",
+    "left",
+    "paths",
+    "right",
+    "rail"
+  ],
+  "margin": 132,
+  "density": 3,
+  "imagery": "구체적인 사물과 짧은 단계별 도해",
+  "messages": [
+    "인쇄술의 발명과 지식의 확산",
+    "나무판에 새긴 불경",
+    "목판과 활자의 차이",
+    "금속 활자로 찍은 직지",
+    "인쇄된 책이 넓힌 배움"
+  ]
+}

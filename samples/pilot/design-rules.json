@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "source": {
+    "brief": "alpine-requirements.md",
+    "images": "alpine-sources.md",
+    "baseline": "../Alpine-Journal.pptx",
+    "visualEvidence": "screenshots/reference/{1..5}.png",
+    "scope": "독립 레퍼런스 이미지가 없어 기존 Alpine Journal의 브라우저 화면과 원본 JSON에서 규칙을 추출했다. README의 사진 링크 네 개는 기존 JSON에 포함된 사진과 대응한다.",
+    "application": "Chasing Light — 알프스의 하루를 산악 사진가의 촬영 기록으로 재해석한다."
+  },
+  "canvas": {"width":1920,"height":1080,"units":"px","aspectRatio":"16:9"},
+  "colors": {
+    "paper":"#F7F6F1","ink":"#182437","reverse":"#FFFFFF",
+    "secondary":"#D5DCEA","time":"#FFC09C","connector":"#ABBBCC",
+    "photoOverlay":{"color":"#061126","observedOpacity":[0.24,0.29]},
+    "usage":"사진의 푸른 그림자와 따뜻한 빛을 남색 바탕과 살구색 시간 표식에 연결한다. 밝은 면은 미색을 사용한다."
+  },
+  "typography": {
+    "weight":400,"lineHeight":1.2,
+    "serif":"Times New Roman",
+    "cover":{"size":218,"letterSpacing":-6},
+    "sectionTitle":{"sizeRange":[120,166],"letterSpacing":0},
+    "routeStop":{"size":76},
+    "body":{"sizeRange":[44,60]},
+    "label":{"family":"Arial","size":28,"letterSpacing":5,"case":"uppercase"},
+    "hierarchy":"제목은 한 줄로 유지하고 짧은 산문과 자간이 넓은 표제로 구분한다. 크기와 여백으로 위계를 만든다."
+  },
+  "spacing": {
+    "edgeX":[86,110],"typicalEdge":100,"labelTop":[105,130],
+    "captionGutter":60,"footerY":[940,958],
+    "alignment":"사진 표지는 중앙, 내지는 좌측을 기준으로 삼는다. 내지에서 본문과 제목은 같은 축을 공유하고 발행 정보는 양쪽 끝에 정렬한다."
+  },
+  "density": {
+    "observedElements":[7,4,16,5,3],
+    "bodyLinesPerBlock":[1,4],
+    "principle":"한 장에 한 장면을 배치한다. 이동 경로만 세 지점으로 나눈다. 장식은 사진 위 색면과 짧은 선으로 한정한다."
+  },
+  "layouts":[
+    {"page":1,"observed":"전면 일출 사진, 중앙 제목, 하단 양끝 발행 정보","adaptation":"잡지명은 왼쪽 위, 권호는 오른쪽 아래에 둔다. 제목과 짧은 선은 운해의 왼쪽에 정렬한다."},
+    {"page":2,"observed":"오른쪽 920px 너비의 세로 사진과 왼쪽 기록","adaptation":"사진을 왼쪽에 놓고 오른쪽에 노출을 정한 이유를 쓴다."},
+    {"page":3,"observed":"590px 간격의 가로 3열, 24px 원과 4px 선","adaptation":"세 지점을 수직으로 연결하고 시간, 장소, 촬영 기록을 열로 정렬한다."},
+    {"page":4,"observed":"1240×620 사진 왼쪽, 오른쪽 4행 본문","adaptation":"가로 사진을 넓게 배치하고 아래에 제목과 2행 기록을 병렬 배치한다."},
+    {"page":5,"observed":"전면 밤하늘, 하단 좌측 제목과 한 줄 결말","adaptation":"작은 표제를 오른쪽 위로 옮겨 별과 산의 윤곽을 비우고 아래 어두운 부분에 제목과 마지막 문장을 중앙 정렬한다."}
+  ],
+  "review":{"allowOverlapFor":["full-bleed photo","photo overlay"],"maxBoundsViolations":0,"maxTextOverflows":0,"maxUnintendedOverlaps":0}
+}
